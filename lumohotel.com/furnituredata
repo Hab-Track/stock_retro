@@ -156800,18 +156800,20 @@
       {
         "id": 15520814,
         "classname": "wf_antenna1",
-        "name": "wf_antenna1_name",
+        "name": "WIRED Antenna",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 15520814
+        "offerid": 15520814,
+        "description": "Receives signals. Flashes every time a signal arrives."
       },
       {
         "id": 15520815,
         "classname": "wf_antenna2",
-        "name": "wf_antenna2_name",
+        "name": "WIRED Antenna",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 15520815
+        "offerid": 15520815,
+        "description": "Receives signals. Flashes every time a signal arrives."
       },
       {
         "id": 15520816,
@@ -182478,10 +182480,11 @@
       {
         "id": 23052803,
         "classname": "wf_act_neg_send_signal",
-        "name": "wf_act_neg_send_signal_name",
+        "name": "WIRED Effect: Negative Send Signal",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 23052803
+        "offerid": 23052803,
+        "description": "Sends a signal only when the conditions of its stack fail."
       },
       {
         "id": 23052804,
@@ -203811,26 +203814,29 @@
       {
         "id": 28408417,
         "classname": "wf_var_echo",
-        "name": "wf_var_echo",
+        "name": "WIRED Variable: Echo",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 28408417
+        "offerid": 28408417,
+        "description": "Gives another variable a second name."
       },
       {
         "id": 28408418,
         "classname": "wf_var_quest",
-        "name": "wf_var_quest",
+        "name": "WIRED Variable: Quest",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 28408418
+        "offerid": 28408418,
+        "description": "Defines a quest variable."
       },
       {
         "id": 28408419,
         "classname": "wf_var_quest_chain",
-        "name": "wf_var_quest_chain",
+        "name": "WIRED Variable: Quest Chain",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 28408419
+        "offerid": 28408419,
+        "description": "Defines a quest chain variable."
       },
       {
         "id": 28408420,
@@ -203844,18 +203850,20 @@
       {
         "id": 28408421,
         "classname": "wf_xtra_var_lvlup_system",
-        "name": "wf_xtra_var_lvlup_system",
+        "name": "WIRED Add-on: Level Up System",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 28408421
+        "offerid": 28408421,
+        "description": "Turns the variable on its tile into XP with levels."
       },
       {
         "id": 28408422,
         "classname": "wf_xtra_var_time_util",
-        "name": "wf_xtra_var_time_util",
+        "name": "WIRED Add-on: Time Utilities",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 28408422
+        "offerid": 28408422,
+        "description": "Reads dates and times from the variable on its tile."
       },
       {
         "id": 28426541,
@@ -210361,10 +210369,11 @@
       {
         "id": 32013613,
         "classname": "wf_act_change_var_val",
-        "name": "wf_act_change_var_val",
+        "name": "WIRED Effect: Change Variable Value",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 32013613
+        "offerid": 32013613,
+        "description": "Changes the value of a variable."
       },
       {
         "id": 32013614,
@@ -210377,10 +210386,11 @@
       {
         "id": 32013615,
         "classname": "wf_act_give_var",
-        "name": "wf_act_give_var",
+        "name": "WIRED Effect: Give Variable",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 32013615
+        "offerid": 32013615,
+        "description": "Gives a variable to users, furni or the running stack."
       },
       {
         "id": 32013616,
@@ -210434,10 +210444,11 @@
       {
         "id": 32013622,
         "classname": "wf_act_remove_var",
-        "name": "wf_act_remove_var",
+        "name": "WIRED Effect: Remove Variable",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 32013622
+        "offerid": 32013622,
+        "description": "Removes a variable from users, furni or the running stack."
       },
       {
         "id": 32013623,
@@ -210483,18 +210494,20 @@
       {
         "id": 32013628,
         "classname": "wf_cnd_has_var",
-        "name": "wf_cnd_has_var",
+        "name": "WIRED Condition: Has Variable",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 32013628
+        "offerid": 32013628,
+        "description": "Checks if users, furni or the room hold a variable."
       },
       {
         "id": 32013629,
         "classname": "wf_cnd_neg_has_var",
-        "name": "wf_cnd_neg_has_var",
+        "name": "WIRED Condition: Does Not Have Variable",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 32013629
+        "offerid": 32013629,
+        "description": "Checks if users, furni or the room do not hold a variable."
       },
       {
         "id": 32013630,
@@ -210555,18 +210568,20 @@
       {
         "id": 32013637,
         "classname": "wf_cnd_var_age_match",
-        "name": "wf_cnd_var_age_match",
+        "name": "WIRED Condition: Variable Age Match",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 32013637
+        "offerid": 32013637,
+        "description": "Checks how long ago a variable was given or changed."
       },
       {
         "id": 32013638,
         "classname": "wf_cnd_var_val_match",
-        "name": "wf_cnd_var_val_match",
+        "name": "WIRED Condition: Variable Value Match",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 32013638
+        "offerid": 32013638,
+        "description": "Compares the value of a variable."
       },
       {
         "id": 32013639,
@@ -210588,10 +210603,11 @@
       {
         "id": 32013641,
         "classname": "wf_trg_var_changed",
-        "name": "wf_trg_var_changed",
+        "name": "WIRED Trigger: Variable Changed",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 32013641
+        "offerid": 32013641,
+        "description": "Fires when a variable is given, changed or removed."
       },
       {
         "id": 32118626,
@@ -376299,7 +376315,8 @@
         "name": "WIRED Selector: Users With Variable",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 373654393
+        "offerid": 373654393,
+        "description": "Selects users that hold a variable."
       },
       {
         "id": 373665073,
@@ -377896,7 +377913,8 @@
         "name": "WIRED Selector: Furni From Signal",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 422001511
+        "offerid": 422001511,
+        "description": "Selects the furni forwarded with the received signal."
       },
       {
         "id": 422087968,
@@ -378847,7 +378865,8 @@
         "name": "WIRED Selector: Users From Signal",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 451817134
+        "offerid": 451817134,
+        "description": "Selects the users forwarded with the received signal."
       },
       {
         "id": 451838725,
@@ -399117,7 +399136,8 @@
         "name": "WIRED Selector: Furni With Variable",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 674941925
+        "offerid": 674941925,
+        "description": "Selects furni that hold a variable."
       },
       {
         "id": 675273874,
@@ -684430,18 +684450,20 @@
       {
         "id": 2000028765,
         "classname": "wf_xtra_filter_furni_by_var",
-        "name": "WIRED Filter: Furni with Highest/Lowest Variable",
+        "name": "WIRED Filter: Furni With Highest/Lowest Variable",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 2000028765
+        "offerid": 2000028765,
+        "description": "Keeps the selected furni with the highest or lowest variable."
       },
       {
         "id": 2000028766,
         "classname": "wf_xtra_filter_users_by_var",
-        "name": "WIRED Filter: Users with Highest/Lowest Variable",
+        "name": "WIRED Filter: Users With Highest/Lowest Variable",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 2000028766
+        "offerid": 2000028766,
+        "description": "Keeps the selected users with the highest or lowest variable."
       },
       {
         "id": 2000028767,
@@ -684449,7 +684471,8 @@
         "name": "WIRED Filter: Filter To X Furni",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 2000028767
+        "offerid": 2000028767,
+        "description": "Keeps a random amount of the selected furni."
       },
       {
         "id": 2000028768,
@@ -684575,10 +684598,11 @@
       {
         "id": 2000028783,
         "classname": "wf_xtra_text_output_variable",
-        "name": "WIRED Text Add-on: Variable placeholder",
+        "name": "WIRED Add-on: Variable Placeholder",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 2000028783
+        "offerid": 2000028783,
+        "description": "Shows variable values in wired texts with $(name)."
       },
       {
         "id": 2000028784,
@@ -684586,7 +684610,8 @@
         "name": "WIRED Variable: User Variable",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 2000028784
+        "offerid": 2000028784,
+        "description": "Defines a variable users can hold."
       },
       {
         "id": 2000028785,
@@ -684594,15 +684619,17 @@
         "name": "WIRED Variable: Context Variable",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 2000028785
+        "offerid": 2000028785,
+        "description": "Defines a variable that only lives while a stack runs."
       },
       {
         "id": 2000028786,
         "classname": "wf_xtra_var_text_connector",
-        "name": "Variable Add-on: Text Connector",
+        "name": "WIRED Add-on: Text Connector",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 2000028786
+        "offerid": 2000028786,
+        "description": "Gives variable values a text, like 1=Red."
       },
       {
         "id": 2000028787,
@@ -684610,7 +684637,8 @@
         "name": "WIRED Variable: Furni Variable",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 2000028787
+        "offerid": 2000028787,
+        "description": "Defines a variable furni can hold."
       },
       {
         "id": 2000028788,
@@ -684623,10 +684651,11 @@
       {
         "id": 2000028789,
         "classname": "wf_xtra_text_output_username",
-        "name": "WIRED Text Add-on: Username placeholder",
+        "name": "WIRED Add-on: Username Placeholder",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 2000028789
+        "offerid": 2000028789,
+        "description": "Shows usernames in wired texts with $(name)."
       },
       {
         "id": 2000028790,
@@ -684634,7 +684663,8 @@
         "name": "WIRED Variable: Global Variable",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 2000028790
+        "offerid": 2000028790,
+        "description": "Defines a variable that belongs to the room."
       },
       {
         "id": 2000028791,
@@ -687245,7 +687275,8 @@
         "name": "WIRED Variable: From Another Room",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 2000029123
+        "offerid": 2000029123,
+        "description": "Uses a shared variable from another one of your rooms."
       },
       {
         "id": 2000029124,
@@ -687253,7 +687284,8 @@
         "name": "WIRED Effect: Send Signal",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 2000029124
+        "offerid": 2000029124,
+        "description": "Sends a signal to antennas, optionally forwarding furni and users."
       },
       {
         "id": 2000029125,
@@ -687261,7 +687293,8 @@
         "name": "WIRED Trigger: Receive Signal",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 2000029125
+        "offerid": 2000029125,
+        "description": "Fires when a signal reaches one of its antennas."
       },
       {
         "id": 2000029128,
@@ -701500,6 +701533,398 @@
         "canstandon": false,
         "cansiton": false,
         "canlayon": false
+      },
+      {
+        "id": 19404,
+        "classname": "wf_var_pointer",
+        "name": "WIRED Variable: Pointer Variable",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 35259,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 15359,
+        "classname": "wf_xtra_text_input_variable",
+        "name": "WIRED Text Add-on: Variable capturer",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 29902,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 19407,
+        "classname": "wf_xtra_var_import",
+        "name": "Variable Add-on: Import",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 35262,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 19409,
+        "classname": "wf_xtra_var_share",
+        "name": "Variable Add-on: Share",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 35264,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 19408,
+        "classname": "wf_xtra_var_leaderboard",
+        "name": "Variable Add-on: Leaderboard",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 35263,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 19190,
+        "classname": "wf_xtra_var_web_api",
+        "name": "Variable Global Add-on: Web API",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34965,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 19195,
+        "classname": "wf_xtra_varfx_boss",
+        "name": "Variable FX: Boss Health Bar",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34995,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 19196,
+        "classname": "wf_xtra_varfx_hp",
+        "name": "Variable FX: Health Points",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34996,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 19197,
+        "classname": "wf_xtra_varfx_levelling",
+        "name": "Variable FX: Levelling Progress",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34997,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 19198,
+        "classname": "wf_xtra_varfx_number",
+        "name": "Variable FX: Number Display",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34998,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 19199,
+        "classname": "wf_xtra_varfx_prog",
+        "name": "Variable FX: Progress Bar",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34999,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 19200,
+        "classname": "wf_xtra_varfx_status",
+        "name": "Variable FX: Status Bar",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 35000,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 18486,
+        "classname": "wf_storage_coins1",
+        "name": "Credit Chest",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34014,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 18487,
+        "classname": "wf_storage_coins2",
+        "name": "Credit Chest",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 33981,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 18488,
+        "classname": "wf_storage_furni1",
+        "name": "Furni Chest",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 33982,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 18489,
+        "classname": "wf_storage_furni2",
+        "name": "Furni Chest",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34015,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 18490,
+        "classname": "wf_storage_furni_starter",
+        "name": "Starter Furni Chest",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": -1,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 18479,
+        "classname": "wf_act_give_furni",
+        "name": "WIRED Effect: Give Furni From Chest",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 33973,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 18482,
+        "classname": "wf_cnd_chest_has_items",
+        "name": "WIRED Condition: Chest Has X Items",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 33976,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 18481,
+        "classname": "wf_cnd_chest_has_item_type",
+        "name": "WIRED Condition: Chest Contains Furni Type",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 33975,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 18494,
+        "classname": "wf_xtra_scan_chest_furni_by_type",
+        "name": "WIRED Scanner Add-on: Chest Furni of Type",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 33988,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 18480,
+        "classname": "wf_act_init_transaction",
+        "name": "WIRED Effect: Initiate Transaction",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 33974,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 18477,
+        "classname": "wf_act_cancel_transaction",
+        "name": "WIRED Effect: Cancel Transaction",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 33971,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 18491,
+        "classname": "wf_trg_transaction_complete",
+        "name": "WIRED Trigger: Transaction Completed",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 33985,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 18492,
+        "classname": "wf_trg_transaction_fail",
+        "name": "WIRED Trigger: Transaction Failed",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 33986,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 14332,
+        "classname": "wf_xtra_filter_users",
+        "name": "WIRED Filter: Filter To X Users",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 28419,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 18495,
+        "classname": "wf_xtra_text_output_furni_name",
+        "name": "WIRED Text Add-on: Furni name placeholder",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 33989,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 19402,
+        "classname": "wf_trg_room_initializes",
+        "name": "WIRED Trigger: Room Initialized",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 35257,
+        "partcolors": {
+          "color": []
+        }
       }
     ]
   },
