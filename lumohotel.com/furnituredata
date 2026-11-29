@@ -701934,6 +701934,400 @@
         "partcolors": {
           "color": []
         }
+      },
+      {
+        "id": 18673,
+        "classname": "wf_act_click_conf",
+        "name": "WIRED Effect: Set Clicking Configurations",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34995,
+        "partcolors": {
+          "color": []
+        },
+        "description": "WIRED Effect: Set Clicking Configurations",
+        "revision": 0
+      },
+      {
+        "id": 14328,
+        "classname": "wf_act_furni_to_furni",
+        "name": "WIRED Effect: Move Furni To Furni",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34995,
+        "partcolors": {
+          "color": []
+        },
+        "description": "WIRED Effect: Move Furni To Furni",
+        "revision": 0
+      },
+      {
+        "id": 18783,
+        "classname": "wf_act_move_furni_as_group",
+        "name": "WIRED Effect: Move Furni As Group",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34995,
+        "partcolors": {
+          "color": []
+        },
+        "description": "WIRED Effect: Move Furni As Group",
+        "revision": 0
+      },
+      {
+        "id": 18784,
+        "classname": "wf_act_place_furni",
+        "name": "WIRED Effect: Place Temporary Furni",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34995,
+        "partcolors": {
+          "color": []
+        },
+        "description": "WIRED Effect: Place Temporary Furni",
+        "revision": 0
+      },
+      {
+        "id": 18785,
+        "classname": "wf_act_remove_furni",
+        "name": "WIRED Effect: Remove Temporary Furni",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34995,
+        "partcolors": {
+          "color": []
+        },
+        "description": "WIRED Effect: Remove Temporary Furni",
+        "revision": 0
+      },
+      {
+        "id": 15355,
+        "classname": "wf_act_user_to_furni",
+        "name": "WIRED Effect: Move User to Furni",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34995,
+        "partcolors": {
+          "color": []
+        },
+        "description": "WIRED Effect: Move User to Furni",
+        "revision": 0
+      },
+      {
+        "id": 14131,
+        "classname": "wf_xtra_anim_time",
+        "name": "WIRED Add-On: Animation Time",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34995,
+        "partcolors": {
+          "color": []
+        },
+        "description": "WIRED Add-On: Animation Time",
+        "revision": 0
+      },
+      {
+        "id": 18493,
+        "classname": "wf_xtra_custom_contract",
+        "name": "WIRED Add-on: Custom Contract",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34995,
+        "partcolors": {
+          "color": []
+        },
+        "description": "WIRED Add-on: Custom Contract",
+        "revision": 0
+      },
+      {
+        "id": 18674,
+        "classname": "wf_xtra_mov_curve",
+        "name": "WIRED Add-on: Movement Curve",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34995,
+        "partcolors": {
+          "color": []
+        },
+        "description": "WIRED Add-on: Movement Curve",
+        "revision": 0
+      },
+      {
+        "id": 14086,
+        "classname": "wf_xtra_mov_physics",
+        "name": "WIRED Add-on: Movement Physics",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34995,
+        "partcolors": {
+          "color": []
+        },
+        "description": "WIRED Add-on: Movement Physics",
+        "revision": 0
+      },
+      {
+        "id": 18675,
+        "classname": "wf_xtra_rotate_to_dir",
+        "name": "WIRED Add-on: Projectile",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34995,
+        "partcolors": {
+          "color": []
+        },
+        "description": "WIRED Add-on: Projectile",
+        "revision": 0
+      },
+      {
+        "id": 19393,
+        "classname": "wf_act_progress_ach",
+        "name": "WIRED Effect: Progress Achievement",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34995,
+        "partcolors": {
+          "color": []
+        },
+        "description": "WIRED Effect: Progress Achievement",
+        "revision": 0
+      },
+      {
+        "id": 19394,
+        "classname": "wf_act_send_dataframe",
+        "name": "WIRED Effect: Send Link Dataframe",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34995,
+        "partcolors": {
+          "color": []
+        },
+        "description": "WIRED Effect: Send Link Dataframe",
+        "revision": 0
+      },
+      {
+        "id": 19395,
+        "classname": "wf_act_send_message",
+        "name": "WIRED Effect: Send Link Message",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34995,
+        "partcolors": {
+          "color": []
+        },
+        "description": "WIRED Effect: Send Link Message",
+        "revision": 0
+      },
+      {
+        "id": 19396,
+        "classname": "wf_act_set_highlight",
+        "name": "WIRED Effect: Set Highlight",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34995,
+        "partcolors": {
+          "color": []
+        },
+        "description": "WIRED Effect: Set Highlight",
+        "revision": 0
+      },
+      {
+        "id": 19397,
+        "classname": "wf_act_set_visibility",
+        "name": "WIRED Effect: Set Visibility",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34995,
+        "partcolors": {
+          "color": []
+        },
+        "description": "WIRED Effect: Set Visibility",
+        "revision": 0
+      },
+      {
+        "id": 19400,
+        "classname": "wf_trg_receive_dataframe",
+        "name": "WIRED Trigger: Receive Link Dataframe",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34995,
+        "partcolors": {
+          "color": []
+        },
+        "description": "WIRED Trigger: Receive Link Dataframe",
+        "revision": 0
+      },
+      {
+        "id": 19401,
+        "classname": "wf_trg_receive_message",
+        "name": "WIRED Trigger: Receive Link Message",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34995,
+        "partcolors": {
+          "color": []
+        },
+        "description": "WIRED Trigger: Receive Link Message",
+        "revision": 0
+      },
+      {
+        "id": 19403,
+        "classname": "wf_var_dailytask",
+        "name": "WIRED Variable: Daily Task",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34995,
+        "partcolors": {
+          "color": []
+        },
+        "description": "WIRED Variable: Daily Task",
+        "revision": 0
+      },
+      {
+        "id": 19405,
+        "classname": "wf_xtra_achievement_enabler",
+        "name": "WIRED Add-on: Achievement Enabler",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34995,
+        "partcolors": {
+          "color": []
+        },
+        "description": "WIRED Add-on: Achievement Enabler",
+        "revision": 0
+      },
+      {
+        "id": 19406,
+        "classname": "wf_xtra_link_speaker",
+        "name": "WIRED Link Speaker",
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "offerid": 34995,
+        "partcolors": {
+          "color": []
+        },
+        "description": "WIRED Link Speaker",
+        "revision": 0
+      },
+      {
+        "id": 14093,
+        "classname": "wf_cnd_has_altitude",
+        "revision": 69540,
+        "category": "wired",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "WIRED Condition: Furni Altitude Matches",
+        "description": "WIRED Condition: Furni Altitude Matches",
+        "adurl": "",
+        "offerid": 28111,
+        "buyout": true,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": true,
+        "excludeddynamic": false,
+        "customparams": "36",
+        "specialtype": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "wired",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 14127,
+        "classname": "wf_act_rel_mov",
+        "revision": 69865,
+        "category": "wired",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "WIRED Effect: Relative Furni Movement",
+        "description": "WIRED Effect: Relative Furni Movement",
+        "adurl": "",
+        "offerid": 28194,
+        "buyout": true,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": true,
+        "excludeddynamic": false,
+        "customparams": "33",
+        "specialtype": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "wired",
+        "environment": "",
+        "rare": false
       }
     ]
   },
