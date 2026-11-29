@@ -93326,7 +93326,7 @@
       {
         "id": 765760,
         "classname": "wf_trg_afkkkdormeur",
-        "name": "wf_trg_afkkkdormeur_name",
+        "name": "WIRED Trigger: AFK",
         "xdim": 1,
         "ydim": 1
       },
@@ -94770,7 +94770,7 @@
       {
         "id": 980729,
         "classname": "wf_touw1",
-        "name": "wf_touw1_name",
+        "name": "WIRED Rope 1",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -94779,7 +94779,7 @@
       {
         "id": 980730,
         "classname": "wf_touw2",
-        "name": "wf_touw2_name",
+        "name": "WIRED Rope 2",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -94788,7 +94788,7 @@
       {
         "id": 980731,
         "classname": "wf_touw3",
-        "name": "wf_touw3_name",
+        "name": "WIRED Rope 3",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -126597,7 +126597,7 @@
       {
         "id": 4490563,
         "classname": "wf_act_set_altitude",
-        "name": "wf_act_set_altitude",
+        "name": "WIRED Effect: Set Furni Altitude",
         "xdim": 1,
         "ydim": 1,
         "offerid": 4490563
@@ -126605,7 +126605,7 @@
       {
         "id": 4490565,
         "classname": "wf_trg_stuff_state",
-        "name": "wf_trg_stuff_state",
+        "name": "WIRED Trigger: Furni State Is Changed",
         "xdim": 1,
         "ydim": 1,
         "offerid": 4490565
@@ -126613,7 +126613,7 @@
       {
         "id": 4490566,
         "classname": "wf_trg_user_performs_action",
-        "name": "wf_trg_user_performs_action",
+        "name": "WIRED Trigger: User Performs Action",
         "xdim": 1,
         "ydim": 1,
         "offerid": 4490566
@@ -133852,7 +133852,7 @@
       {
         "id": 6660109,
         "classname": "wf_act_toggle_state_down",
-        "name": "wf_act_toggle_state_down",
+        "name": "WIRED Effect: Toggle State Backwards",
         "xdim": 1,
         "ydim": 1
       },
@@ -134272,7 +134272,7 @@
       {
         "id": 6660164,
         "classname": "wf_act_plus_match_furni_state*2",
-        "name": "wf_act_plus_match_furni_state",
+        "name": "WIRED Effect: Match Furni State (Plus)",
         "xdim": 1,
         "ydim": 1
       },
@@ -134674,7 +134674,7 @@
       {
         "id": 6660218,
         "classname": "wf_arrowplate_black",
-        "name": "wf_arrowplate_black",
+        "name": "Arrow Plate Black",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -134683,7 +134683,7 @@
       {
         "id": 6660219,
         "classname": "wf_ringplate_black",
-        "name": "wf_ringplate_black",
+        "name": "Ring Plate Black",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -134692,7 +134692,7 @@
       {
         "id": 6660220,
         "classname": "wf_switch_white",
-        "name": "wf_switch_white",
+        "name": "Switch White",
         "xdim": 1,
         "ydim": 1,
         "offerid": 6660220
@@ -134700,7 +134700,7 @@
       {
         "id": 6660221,
         "classname": "wf_switch_black",
-        "name": "wf_switch_black",
+        "name": "Switch Black",
         "xdim": 1,
         "ydim": 1,
         "offerid": 6660221
@@ -134708,7 +134708,7 @@
       {
         "id": 6660222,
         "classname": "wf_arrowplate_white",
-        "name": "wf_arrowplate_white",
+        "name": "Arrow Plate White",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -134717,7 +134717,7 @@
       {
         "id": 6660223,
         "classname": "wf_ringplate_white",
-        "name": "wf_ringplate_white",
+        "name": "Ring Plate White",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -134726,7 +134726,7 @@
       {
         "id": 6660224,
         "classname": "wf_pressureplate_white",
-        "name": "wf_pressureplate_white",
+        "name": "Pressure Plate White",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -134735,7 +134735,7 @@
       {
         "id": 6660225,
         "classname": "wf_pressureplate_black",
-        "name": "wf_pressureplate_black",
+        "name": "Pressure Plate Black",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -134744,7 +134744,7 @@
       {
         "id": 6660226,
         "classname": "wf_d_glassdoor_white",
-        "name": "wf_d_glassdoor_white",
+        "name": "Glass Door White",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true
@@ -134752,7 +134752,7 @@
       {
         "id": 6660227,
         "classname": "wf_d_glassdoor_black",
-        "name": "wf_d_glassdoor_black",
+        "name": "Glass Door Black",
         "xdim": 1,
         "ydim": 1
       },
@@ -139688,7 +139688,7 @@
       {
         "id": 8975009,
         "classname": "wf_act_endgame_team",
-        "name": "wf_act_endgame_team",
+        "name": "WIRED Effect: End Game For Team",
         "xdim": 1,
         "ydim": 1,
         "offerid": 8975009
@@ -139696,7 +139696,7 @@
       {
         "id": 8975010,
         "classname": "wf_act_freeze_habbo",
-        "name": "wf_act_freeze_habbo",
+        "name": "WIRED Effect: Freeze User",
         "xdim": 1,
         "ydim": 1,
         "offerid": 8975010
@@ -139704,7 +139704,7 @@
       {
         "id": 8975012,
         "classname": "wf_act_teleport_tu",
-        "name": "wf_act_teleport_tu",
+        "name": "WIRED Effect: Teleport To User",
         "xdim": 1,
         "ydim": 1,
         "offerid": 8975012
@@ -139712,7 +139712,7 @@
       {
         "id": 8975013,
         "classname": "wf_act_tilss",
-        "name": "wf_act_tilss",
+        "name": "WIRED Effect: Tiles",
         "xdim": 1,
         "ydim": 1,
         "offerid": 8975013
@@ -139720,15 +139720,16 @@
       {
         "id": 8975014,
         "classname": "wf_act_toggle_to_rnd*2",
-        "name": "wf_act_toggle_to_rnd",
+        "name": "WIRED Effect: Toggle Furni to Random State",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 8975014
+        "offerid": 8975014,
+        "description": "This Effect changes the state of the chosen furni randomly."
       },
       {
         "id": 8975015,
         "classname": "wf_act_tour_ne_ava",
-        "name": "wf_act_tour_ne_ava",
+        "name": "WIRED Effect: Turn Towards Avatar",
         "xdim": 1,
         "ydim": 1,
         "offerid": 8975015
@@ -139736,7 +139737,7 @@
       {
         "id": 8975016,
         "classname": "wf_act_unfreeze_habbo*2",
-        "name": "wf_act_unfreeze_habbo",
+        "name": "WIRED Effect: Unfreeze User",
         "xdim": 1,
         "ydim": 1,
         "offerid": 8975016
@@ -139753,7 +139754,7 @@
       {
         "id": 8975018,
         "classname": "wf_shn_teleport_to",
-        "name": "wf_shn_teleport_to",
+        "name": "WIRED Effect: Teleport To",
         "xdim": 1,
         "ydim": 1,
         "offerid": 8975018
@@ -148649,7 +148650,7 @@
       {
         "id": 12786921,
         "classname": "wf_act_execute_for_furni",
-        "name": "wf_act_execute_for_furni",
+        "name": "WIRED Effect: Execute For Furni",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -156827,7 +156828,7 @@
       {
         "id": 15520817,
         "classname": "wf_upcounter2",
-        "name": "wf_upcounter2_name",
+        "name": "Hourglass Counter",
         "xdim": 1,
         "ydim": 1,
         "offerid": 15520817
@@ -181870,7 +181871,7 @@
       {
         "id": 22293357,
         "classname": "wf_numbertile1",
-        "name": "wf_numbertile1_name",
+        "name": "Number Tile Dark",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -181879,7 +181880,7 @@
       {
         "id": 22293358,
         "classname": "wf_numbertile2",
-        "name": "wf_numbertile2_name",
+        "name": "Number Tile Light",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -181888,7 +181889,7 @@
       {
         "id": 22293359,
         "classname": "wf_tile1",
-        "name": "wf_tile1_name",
+        "name": "Dark Tile",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -181897,7 +181898,7 @@
       {
         "id": 22293360,
         "classname": "wf_tile2",
-        "name": "wf_tile2_name",
+        "name": "Light Tile",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -182497,7 +182498,7 @@
       {
         "id": 23052805,
         "classname": "wf_cnd_valid_moves",
-        "name": "wf_cnd_valid_moves_name",
+        "name": "WIRED Condition: Can Perform Movements",
         "xdim": 1,
         "ydim": 1,
         "offerid": 23052805
@@ -202864,7 +202865,7 @@
       {
         "id": 27943966,
         "classname": "wf_trg_cls_user2",
-        "name": "wf_trg_cls_user2_name",
+        "name": "WIRED Trigger: Other User Collides with Triggerer of Collision",
         "xdim": 1,
         "ydim": 1,
         "offerid": 27943966
@@ -210395,7 +210396,7 @@
       {
         "id": 32013616,
         "classname": "wf_act_global_add_tag",
-        "name": "wf_act_global_add_tag",
+        "name": "WIRED Effect: Global Add Tag",
         "xdim": 1,
         "ydim": 1,
         "offerid": 32013616
@@ -210403,7 +210404,7 @@
       {
         "id": 32013617,
         "classname": "wf_act_global_arithmetic",
-        "name": "wf_act_global_arithmetic",
+        "name": "WIRED Effect: Global Arithmetic",
         "xdim": 1,
         "ydim": 1,
         "offerid": 32013617
@@ -210411,7 +210412,7 @@
       {
         "id": 32013618,
         "classname": "wf_act_global_remove_tag",
-        "name": "wf_act_global_remove_tag",
+        "name": "WIRED Effect: Global Remove Tag",
         "xdim": 1,
         "ydim": 1,
         "offerid": 32013618
@@ -210419,7 +210420,7 @@
       {
         "id": 32013619,
         "classname": "wf_act_global_set_state_t_t",
-        "name": "wf_act_global_set_state_t_t",
+        "name": "WIRED Effect: Global Set State From Tag",
         "xdim": 1,
         "ydim": 1,
         "offerid": 32013619
@@ -210427,7 +210428,7 @@
       {
         "id": 32013620,
         "classname": "wf_act_global_set_tag_from_s",
-        "name": "wf_act_global_set_tag_from_s",
+        "name": "WIRED Effect: Global Set Tag From State",
         "xdim": 1,
         "ydim": 1,
         "offerid": 32013620
@@ -210453,7 +210454,7 @@
       {
         "id": 32013623,
         "classname": "wf_act_set_state_from_tag",
-        "name": "wf_act_set_state_from_tag",
+        "name": "WIRED Effect: Set State From Tag",
         "xdim": 1,
         "ydim": 1,
         "offerid": 32013623
@@ -210461,7 +210462,7 @@
       {
         "id": 32013624,
         "classname": "wf_act_set_tag_from_state",
-        "name": "wf_act_set_tag_from_state",
+        "name": "WIRED Effect: Set Tag From State",
         "xdim": 1,
         "ydim": 1,
         "offerid": 32013624
@@ -210478,7 +210479,7 @@
       {
         "id": 32013626,
         "classname": "wf_cnd_compare_tag_with_tag",
-        "name": "wf_cnd_compare_tag_with_tag",
+        "name": "WIRED Condition: Compare Tag With Tag",
         "xdim": 1,
         "ydim": 1,
         "offerid": 32013626
@@ -210486,7 +210487,7 @@
       {
         "id": 32013627,
         "classname": "wf_cnd_global_compare_t_t",
-        "name": "wf_cnd_global_compare_t_t",
+        "name": "WIRED Condition: Global Compare Tag With Tag",
         "xdim": 1,
         "ydim": 1,
         "offerid": 32013627
@@ -210512,7 +210513,7 @@
       {
         "id": 32013630,
         "classname": "wf_cnd_not_triggerer_match",
-        "name": "wf_cnd_not_triggerer_match",
+        "name": "WIRED Negative Condition: Triggerer DOESN'T Match",
         "xdim": 1,
         "ydim": 1,
         "offerid": 32013630
@@ -210520,7 +210521,7 @@
       {
         "id": 32013631,
         "classname": "wf_cnd_not_user_performs_action",
-        "name": "wf_cnd_not_user_performs_action",
+        "name": "WIRED Negative Condition: User Is NOT Performing Action",
         "xdim": 1,
         "ydim": 1,
         "offerid": 32013631
@@ -210528,7 +210529,7 @@
       {
         "id": 32013632,
         "classname": "wf_cnd_slc_quantity*2",
-        "name": "wf_cnd_slc_quantity",
+        "name": "WIRED Condition: Selector Quantity",
         "xdim": 1,
         "ydim": 1,
         "offerid": 32013632
@@ -210536,7 +210537,7 @@
       {
         "id": 32013633,
         "classname": "wf_cnd_team_has_rank",
-        "name": "wf_cnd_team_has_rank",
+        "name": "WIRED Condition: Team Is Winning",
         "xdim": 1,
         "ydim": 1,
         "offerid": 32013633
@@ -210544,7 +210545,7 @@
       {
         "id": 32013634,
         "classname": "wf_cnd_team_has_score",
-        "name": "wf_cnd_team_has_score",
+        "name": "WIRED Condition: Team Has Score",
         "xdim": 1,
         "ydim": 1,
         "offerid": 32013634
@@ -210552,7 +210553,7 @@
       {
         "id": 32013635,
         "classname": "wf_cnd_triggerer_match",
-        "name": "wf_cnd_triggerer_match",
+        "name": "WIRED Condition: Triggerer Matches",
         "xdim": 1,
         "ydim": 1,
         "offerid": 32013635
@@ -210560,7 +210561,7 @@
       {
         "id": 32013636,
         "classname": "wf_cnd_user_performs_action",
-        "name": "wf_cnd_user_performs_action",
+        "name": "WIRED Condition: User Is Performing Action",
         "xdim": 1,
         "ydim": 1,
         "offerid": 32013636
@@ -210586,7 +210587,7 @@
       {
         "id": 32013639,
         "classname": "wf_cnd_x_habbos_with_tag",
-        "name": "wf_cnd_x_habbos_with_tag",
+        "name": "WIRED Condition: X Users With Tag",
         "xdim": 1,
         "ydim": 1,
         "offerid": 32013639
@@ -217148,10 +217149,11 @@
       {
         "id": 34698180,
         "classname": "wf_box*2",
-        "name": "wf_box_name",
+        "name": "Puzzle Box",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 34698180
+        "offerid": 34698180,
+        "description": "Stand beside the box and double click to push it away from you."
       },
       {
         "id": 34706141,
@@ -217164,7 +217166,7 @@
       {
         "id": 34706142,
         "classname": "wf_act_execute_stack_custom",
-        "name": "wf_act_execute_stack_custom_name",
+        "name": "WIRED Effect: Execute Stack - OLD",
         "xdim": 1,
         "ydim": 1,
         "offerid": 34706142
@@ -217826,21 +217828,21 @@
       {
         "id": 34944128,
         "classname": "wf_cnd_dormir",
-        "name": "wf_cnd_dormir",
+        "name": "WIRED Condition: Sleeping",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 34944129,
         "classname": "wf_cnd_habbo_has_diamonds",
-        "name": "wf_cnd_habbo_has_diamonds",
+        "name": "WIRED Condition: User Has Diamonds",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 34944130,
         "classname": "wf_cnd_habbo_has_diamondz",
-        "name": "wf_cnd_habbo_has_diamondz",
+        "name": "WIRED Condition: User Has Diamonds (Alt)",
         "xdim": 1,
         "ydim": 1
       },
@@ -217855,7 +217857,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "wf_cnd_habbo_has_duckets",
+        "name": "WIRED Condition: User Has Duckets",
         "description": "",
         "adurl": "",
         "offerid": -1,
@@ -217874,35 +217876,35 @@
       {
         "id": 98851735,
         "classname": "wf_cnd_habbo_has_duckets",
-        "name": "wf_cnd_habbo_has_duckets_name",
+        "name": "WIRED Condition: User Has Duckets",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 34944132,
         "classname": "wf_cnd_has_team_amount_blue",
-        "name": "wf_cnd_has_team_amount_blue",
+        "name": "WIRED Condition: Team Blue Has Amount",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 34944133,
         "classname": "wf_cnd_has_team_amount_green",
-        "name": "wf_cnd_has_team_amount_green",
+        "name": "WIRED Condition: Team Green Has Amount",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 34944134,
         "classname": "wf_cnd_has_team_amount_red",
-        "name": "wf_cnd_has_team_amount_red",
+        "name": "WIRED Condition: Team Red Has Amount",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 34944135,
         "classname": "wf_cnd_has_team_amount_yellow",
-        "name": "wf_cnd_has_team_amount_yellow",
+        "name": "WIRED Condition: Team Yellow Has Amount",
         "xdim": 1,
         "ydim": 1
       },
@@ -217917,7 +217919,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "wf_cnd_motto_contns",
+        "name": "WIRED Condition: Motto Contains",
         "description": "",
         "adurl": "",
         "offerid": -1,
@@ -217944,14 +217946,14 @@
       {
         "id": 34944137,
         "classname": "wf_cnd_not_dormir",
-        "name": "wf_cnd_not_dormir",
+        "name": "WIRED Condition: Not Sleeping",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 34944138,
         "classname": "wf_cnd_not_habbo_has_credits",
-        "name": "wf_cnd_not_habbo_has_credits",
+        "name": "WIRED Condition: User Doesn't Have Credits",
         "xdim": 1,
         "ydim": 1
       },
@@ -217966,7 +217968,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "wf_cnd_not_habbo_has_diamonds",
+        "name": "WIRED Condition: User Doesn't Have Diamonds",
         "description": "",
         "adurl": "",
         "offerid": -1,
@@ -217985,63 +217987,63 @@
       {
         "id": 123457148,
         "classname": "wf_cnd_not_habbo_has_diamonds",
-        "name": "wf_cnd_not_habbo_has_diamonds",
+        "name": "WIRED Condition: User Doesn't Have Diamonds",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 34944140,
         "classname": "wf_cnd_not_habbo_has_duckets",
-        "name": "wf_cnd_not_habbo_has_duckets",
+        "name": "WIRED Condition: User Doesn't Have Duckets",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 34944141,
         "classname": "wf_cnd_not_has_team_blue",
-        "name": "wf_cnd_not_has_team_blue",
+        "name": "WIRED Condition: Not In Team Blue",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 34944142,
         "classname": "wf_cnd_not_has_team_green",
-        "name": "wf_cnd_not_has_team_green",
+        "name": "WIRED Condition: Not In Team Green",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 34944143,
         "classname": "wf_cnd_not_has_team_red",
-        "name": "wf_cnd_not_has_team_red",
+        "name": "WIRED Condition: Not In Team Red",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 34944144,
         "classname": "wf_cnd_not_has_team_yellow",
-        "name": "wf_cnd_not_has_team_yellow",
+        "name": "WIRED Condition: Not In Team Yellow",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 34944145,
         "classname": "wf_cnd_not_motto_ct",
-        "name": "wf_cnd_not_motto_ct",
+        "name": "WIRED Condition: Motto Doesn't Contain",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 34944146,
         "classname": "wf_cnd_not_user_is_dancin",
-        "name": "wf_cnd_not_user_is_dancin",
+        "name": "WIRED Condition: User Is Not Dancing",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 34944147,
         "classname": "wf_cnd_super_wiredecondicion",
-        "name": "wf_cnd_super_wiredecondicion",
+        "name": "WIRED Condition: Super Condition",
         "xdim": 1,
         "ydim": 1
       },
@@ -226980,7 +226982,7 @@
       {
         "id": 38357809,
         "classname": "wf_cnd_not_match_otit",
-        "name": "wf_cnd_not_match_otit",
+        "name": "WIRED Condition: Triggering Furni Has NO Habbos",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -239787,7 +239789,7 @@
       {
         "id": 43370928,
         "classname": "wf_glasdoo8",
-        "name": "wf_glasdoo8_name",
+        "name": "Glass Door 8",
         "xdim": 1,
         "ydim": 1,
         "offerid": 43370928
@@ -239795,7 +239797,7 @@
       {
         "id": 43370929,
         "classname": "wf_glassdoo2",
-        "name": "wf_glassdoo2_name",
+        "name": "Glass Door 2",
         "xdim": 1,
         "ydim": 1,
         "offerid": 43370929
@@ -239803,7 +239805,7 @@
       {
         "id": 43370930,
         "classname": "wf_glassdoo3",
-        "name": "wf_glassdoo3_name",
+        "name": "Glass Door 3",
         "xdim": 1,
         "ydim": 1,
         "offerid": 43370930
@@ -239811,7 +239813,7 @@
       {
         "id": 43370931,
         "classname": "wf_glassdoo4",
-        "name": "wf_glassdoo4_name",
+        "name": "Glass Door 4",
         "xdim": 1,
         "ydim": 1,
         "offerid": 43370931
@@ -239819,7 +239821,7 @@
       {
         "id": 43370932,
         "classname": "wf_glassdoo5",
-        "name": "wf_glassdoo5_name",
+        "name": "Glass Door 5",
         "xdim": 1,
         "ydim": 1,
         "offerid": 43370932
@@ -239827,7 +239829,7 @@
       {
         "id": 43370933,
         "classname": "wf_glassdoo6",
-        "name": "wf_glassdoo6_name",
+        "name": "Glass Door 6",
         "xdim": 1,
         "ydim": 1,
         "offerid": 43370933
@@ -239835,7 +239837,7 @@
       {
         "id": 43370934,
         "classname": "wf_glassdoo7",
-        "name": "wf_glassdoo7_name",
+        "name": "Glass Door 7",
         "xdim": 1,
         "ydim": 1,
         "offerid": 43370934
@@ -239843,7 +239845,7 @@
       {
         "id": 43370935,
         "classname": "wf_glassdoor_black",
-        "name": "wf_glassdoor_black_name",
+        "name": "Glass Door Black",
         "xdim": 1,
         "ydim": 1,
         "offerid": 43370935
@@ -241520,7 +241522,7 @@
       {
         "id": 44245795,
         "classname": "wf_act_plus_match_furni_state_instant",
-        "name": "wf_act_plus_match_furni_state_instant_name",
+        "name": "WIRED Effect: Match Furni State (Instant)",
         "xdim": 1,
         "ydim": 1,
         "offerid": 44245795
@@ -242671,7 +242673,7 @@
       {
         "id": 44461078,
         "classname": "wf_act_add_tag*2",
-        "name": "wf_act_add_tag_name",
+        "name": "WIRED Effect: Add Tag",
         "xdim": 1,
         "ydim": 1
       },
@@ -252409,7 +252411,7 @@
       {
         "id": 50380143,
         "classname": "wf_cnd_not_battlebz",
-        "name": "wf_cnd_not_battlebz_name",
+        "name": "WIRED Condition: Not In Battle Banzai",
         "xdim": 1,
         "ydim": 1
       },
@@ -264032,15 +264034,16 @@
       {
         "id": 53118985,
         "classname": "wf_floor_switch2*2",
-        "name": "wf_floor_switch2_name",
+        "name": "Floor Switch 2",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 53118985
+        "offerid": 53118985,
+        "description": "Switch has four different states. Can only be operated from an adjacent tile."
       },
       {
         "id": 53118986,
         "classname": "wf_floor_switchs",
-        "name": "wf_floor_switchs_name",
+        "name": "Floor Switch Dark",
         "xdim": 1,
         "ydim": 1,
         "offerid": 53118986
@@ -264048,7 +264051,7 @@
       {
         "id": 53118987,
         "classname": "wf_floor_switchw",
-        "name": "wf_floor_switchw_name",
+        "name": "Floor Switch Light",
         "xdim": 1,
         "ydim": 1,
         "offerid": 53118987
@@ -264056,7 +264059,7 @@
       {
         "id": 53118988,
         "classname": "wf_switch_black*2",
-        "name": "wf_switch_black_name",
+        "name": "Switch Black",
         "xdim": 1,
         "ydim": 1,
         "offerid": 53118988
@@ -264064,7 +264067,7 @@
       {
         "id": 53118989,
         "classname": "wf_switch_white*2",
-        "name": "wf_switch_white_name",
+        "name": "Switch White",
         "xdim": 1,
         "ydim": 1,
         "offerid": 53118989
@@ -267343,7 +267346,7 @@
       {
         "id": 54451942,
         "classname": "wf_dice_name",
-        "name": "wf_dice_name",
+        "name": "WIRED Dice",
         "xdim": 1,
         "ydim": 1,
         "offerid": 54451942
@@ -281413,7 +281416,7 @@
       {
         "id": 59908428,
         "classname": "wf_act_deux_message",
-        "name": "wf_act_deux_message_name",
+        "name": "WIRED Effect: Double Message",
         "xdim": 1,
         "ydim": 1
       },
@@ -288192,10 +288195,11 @@
       {
         "id": 61642271,
         "classname": "wf_glowball*2",
-        "name": "wf_glowball_name",
+        "name": "Glow Ball",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 61642271
+        "offerid": 61642271,
+        "description": "Glowball rises and lights up."
       },
       {
         "id": 61692471,
@@ -289612,7 +289616,7 @@
       {
         "id": 62386817,
         "classname": "wf_baldemineur",
-        "name": "wf_baldemineur_name",
+        "name": "Minesweeper Tile",
         "xdim": 1,
         "ydim": 1,
         "offerid": 62386817
@@ -297729,7 +297733,7 @@
       {
         "id": 67390860,
         "classname": "wf_cnd_comparison_tag",
-        "name": "wf_cnd_comparison_tag_name",
+        "name": "WIRED Condition: Comparison Tag",
         "xdim": 1,
         "ydim": 1,
         "offerid": 67390860
@@ -301920,7 +301924,7 @@
       {
         "id": 69477603,
         "classname": "wf_trg_says_sycommand",
-        "name": "wf_trg_says_sycommand_name",
+        "name": "WIRED Trigger: User Executes Command",
         "xdim": 1,
         "ydim": 1,
         "offerid": 69477603
@@ -301928,7 +301932,7 @@
       {
         "id": 69484208,
         "classname": "wf_dragbal1",
-        "name": "wf_dragbal1_name",
+        "name": "Drag Ball 1",
         "xdim": 1,
         "ydim": 1,
         "offerid": 69484208
@@ -301936,7 +301940,7 @@
       {
         "id": 69484209,
         "classname": "wf_dragbal2",
-        "name": "wf_dragbal2_name",
+        "name": "Drag Ball 2",
         "xdim": 1,
         "ydim": 1,
         "offerid": 69484209
@@ -301944,7 +301948,7 @@
       {
         "id": 69484210,
         "classname": "wf_dragbal3",
-        "name": "wf_dragbal3_name",
+        "name": "Drag Ball 3",
         "xdim": 1,
         "ydim": 1,
         "offerid": 69484210
@@ -301952,7 +301956,7 @@
       {
         "id": 69484211,
         "classname": "wf_dragbal4",
-        "name": "wf_dragbal4_name",
+        "name": "Drag Ball 4",
         "xdim": 1,
         "ydim": 1,
         "offerid": 69484211
@@ -301960,7 +301964,7 @@
       {
         "id": 69484212,
         "classname": "wf_dragbal5",
-        "name": "wf_dragbal5_name",
+        "name": "Drag Ball 5",
         "xdim": 1,
         "ydim": 1,
         "offerid": 69484212
@@ -301968,7 +301972,7 @@
       {
         "id": 69484213,
         "classname": "wf_dragbal6",
-        "name": "wf_dragbal6_name",
+        "name": "Drag Ball 6",
         "xdim": 1,
         "ydim": 1,
         "offerid": 69484213
@@ -301976,7 +301980,7 @@
       {
         "id": 69484214,
         "classname": "wf_dragbal7",
-        "name": "wf_dragbal7_name",
+        "name": "Drag Ball 7",
         "xdim": 1,
         "ydim": 1,
         "offerid": 69484214
@@ -303765,16 +303769,17 @@
       {
         "id": 70889021,
         "classname": "wf_ringplate*2",
-        "name": "wf_ringplate_name",
+        "name": "Ring Plate",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
-        "offerid": 70889021
+        "offerid": 70889021,
+        "description": "Can be pressed down and lights up."
       },
       {
         "id": 70889022,
         "classname": "wf_ringplate_black*2",
-        "name": "wf_ringplate_black_name",
+        "name": "Ring Plate Black",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -303783,7 +303788,7 @@
       {
         "id": 70889023,
         "classname": "wf_ringplate_white*2",
-        "name": "wf_ringplate_white_name",
+        "name": "Ring Plate White",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -307329,7 +307334,7 @@
       {
         "id": 72740858,
         "classname": "wf_trg_period_short",
-        "name": "wf_trg_period_short_name",
+        "name": "WIRED Trigger: Repeat Effect (Short)",
         "xdim": 1,
         "ydim": 1,
         "offerid": 72740858
@@ -328608,10 +328613,11 @@
       {
         "id": 83372469,
         "classname": "wf_maze*2",
-        "name": "wf_maze_name",
+        "name": "Maze Divider",
         "xdim": 1,
         "ydim": 1,
-        "offerid": 83372469
+        "offerid": 83372469,
+        "description": "For use in your puzzle box maze games."
       },
       {
         "id": 83491655,
@@ -334048,16 +334054,17 @@
       {
         "id": 86390424,
         "classname": "wf_arrowplate*2",
-        "name": "wf_arrowplate_name",
+        "name": "Arrow Plate",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
-        "offerid": 86390424
+        "offerid": 86390424,
+        "description": "This way or that way?"
       },
       {
         "id": 86390425,
         "classname": "wf_arrowplate_black*2",
-        "name": "wf_arrowplate_black_name",
+        "name": "Arrow Plate Black",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -334066,7 +334073,7 @@
       {
         "id": 86390426,
         "classname": "wf_arrowplate_white*2",
-        "name": "wf_arrowplate_white_name",
+        "name": "Arrow Plate White",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -334514,7 +334521,7 @@
       {
         "id": 86415801,
         "classname": "wf_acidever",
-        "name": "wf_acidever_name",
+        "name": "Acid Pool Green",
         "xdim": 1,
         "ydim": 1,
         "offerid": 86415801
@@ -334522,7 +334529,7 @@
       {
         "id": 86415802,
         "classname": "wf_acidevrb",
-        "name": "wf_acidevrb_name",
+        "name": "Acid Pool Blue",
         "xdim": 1,
         "ydim": 1,
         "offerid": 86415802
@@ -334530,16 +334537,17 @@
       {
         "id": 86415803,
         "classname": "wf_firegate*2",
-        "name": "wf_firegate_name",
+        "name": "Wall Of Flame",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
-        "offerid": 86415803
+        "offerid": 86415803,
+        "description": "Acts as a fiery divider"
       },
       {
         "id": 86415804,
         "classname": "wf_firegate_blue",
-        "name": "wf_firegate_blue_name",
+        "name": "Wall Of Flame Blue",
         "xdim": 1,
         "ydim": 1,
         "offerid": 86415804
@@ -334547,7 +334555,7 @@
       {
         "id": 86415805,
         "classname": "wf_firegate_purple",
-        "name": "wf_firegate_purple_name",
+        "name": "Wall Of Flame Purple",
         "xdim": 1,
         "ydim": 1,
         "offerid": 86415805
@@ -334555,7 +334563,7 @@
       {
         "id": 86415806,
         "classname": "wf_firegteb",
-        "name": "wf_firegteb_name",
+        "name": "Wall Of Flame (Alt)",
         "xdim": 1,
         "ydim": 1,
         "offerid": 86415806
@@ -334563,7 +334571,7 @@
       {
         "id": 86415807,
         "classname": "wf_jetseaub",
-        "name": "wf_jetseaub_name",
+        "name": "Water Jet Blue",
         "xdim": 1,
         "ydim": 1,
         "offerid": 86415807
@@ -363315,14 +363323,14 @@
       {
         "id": 98851734,
         "classname": "wf_cnd_habbo_has_credits",
-        "name": "wf_cnd_habbo_has_credits_name",
+        "name": "WIRED Condition: User Has Credits",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 98851736,
         "classname": "wf_give_user_xpoints",
-        "name": "wf_give_user_xpoints_name",
+        "name": "WIRED Effect: Give User Points",
         "xdim": 1,
         "ydim": 1
       },
@@ -364728,7 +364736,7 @@
       {
         "id": 99484107,
         "classname": "wf_cnd_not_users_x_points_cstm",
-        "name": "wf_cnd_not_users_x_points_cstm_name",
+        "name": "WIRED Condition: User DOES NOT HAVE (x) Points on Scoreboard",
         "xdim": 1,
         "ydim": 1,
         "offerid": 99484107
@@ -368638,7 +368646,7 @@
       {
         "id": 123457145,
         "classname": "wf_cnd_habbo_owns_furni",
-        "name": "wf_cnd_habbo_owns_furni",
+        "name": "WIRED Condition: Owns Furni",
         "xdim": 1,
         "ydim": 1,
         "offerid": 123457145
@@ -368646,7 +368654,7 @@
       {
         "id": 123457146,
         "classname": "wf_cnd_habbo_not_owns_furni",
-        "name": "wf_cnd_habbo_not_owns_furni",
+        "name": "WIRED Condition: Does Not Own Furni",
         "xdim": 1,
         "ydim": 1,
         "offerid": 123457146
@@ -368654,7 +368662,7 @@
       {
         "id": 123457147,
         "classname": "wf_cnd_habbo_is_dancing",
-        "name": "wf_cnd_habbo_is_dancing",
+        "name": "WIRED Condition: User Is Dancing",
         "xdim": 1,
         "ydim": 1
       },
@@ -368678,28 +368686,28 @@
       {
         "id": 123457151,
         "classname": "wf_cnd_not_freeze",
-        "name": "wf_cnd_not_freeze",
+        "name": "WIRED Condition: User Is Not Frozen",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 123457152,
         "classname": "wf_cnd_freeze",
-        "name": "wf_cnd_freeze",
+        "name": "WIRED Condition: User Is Frozen",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 123457153,
         "classname": "wf_cnd_not_battlebanzai",
-        "name": "wf_cnd_not_battlebanzai",
+        "name": "WIRED Condition: Not In Battle Banzai",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 123457154,
         "classname": "wf_cnd_motto_contains",
-        "name": "wf_cnd_motto_contains",
+        "name": "WIRED Condition: Motto Contains",
         "xdim": 1,
         "ydim": 1
       },
@@ -368722,7 +368730,7 @@
       {
         "id": 123457157,
         "classname": "wf_act_raise_furni*2",
-        "name": "wf_act_raise_furni",
+        "name": "WIRED Effect: Raise Furni",
         "xdim": 1,
         "ydim": 1,
         "offerid": 123457157
@@ -368730,14 +368738,14 @@
       {
         "id": 123457158,
         "classname": "wf_act_toggle_moodlight*2",
-        "name": "wf_act_toggle_moodlight",
+        "name": "WIRED Effect: Toggle Moodlight",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 123457159,
         "classname": "wf_act_remove_badge*2",
-        "name": "wf_act_remove_badge",
+        "name": "WIRED Effect: Remove Badge",
         "xdim": 1,
         "ydim": 1,
         "offerid": 123457159
@@ -368745,14 +368753,14 @@
       {
         "id": 123457160,
         "classname": "wf_act_unfreeze_habbo*3",
-        "name": "wf_act_unfreeze_habbo",
+        "name": "WIRED Effect: Unfreeze User",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 123457161,
         "classname": "wf_act_freeze*3",
-        "name": "wf_act_freeze_habbo",
+        "name": "WIRED Effect: Freeze User",
         "xdim": 1,
         "ydim": 1
       },
@@ -368767,7 +368775,7 @@
       {
         "id": 123457164,
         "classname": "wf_act_forward_user",
-        "name": "wf_act_forward_user",
+        "name": "WIRED Effect: Forward User To Room",
         "xdim": 1,
         "ydim": 1,
         "offerid": 123457164
@@ -368775,7 +368783,7 @@
       {
         "id": 123457165,
         "classname": "wf_act_give_achievement*2",
-        "name": "wf_act_give_achievement",
+        "name": "WIRED Effect: Give Achievement",
         "xdim": 1,
         "ydim": 1,
         "offerid": 123457165
@@ -368783,21 +368791,21 @@
       {
         "id": 123457166,
         "classname": "wf_act_open_habbo_pages*2",
-        "name": "wf_act_open_habbo_pages",
+        "name": "WIRED Effect: Open Hotel Pages",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 123457167,
         "classname": "wf_act_roller_speed*2",
-        "name": "wf_act_roller_speed",
+        "name": "WIRED Effect: Set Roller Speed",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 123457168,
         "classname": "wf_act_give_badge*2",
-        "name": "wf_act_give_badge",
+        "name": "WIRED Effect: Give Badge",
         "xdim": 1,
         "ydim": 1,
         "offerid": 123457168
@@ -368805,21 +368813,21 @@
       {
         "id": 123457169,
         "classname": "wf_act_give_diamonds*2",
-        "name": "wf_act_give_diamonds",
+        "name": "WIRED Effect: Give Diamonds",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 123457170,
         "classname": "wf_act_give_duckets*2",
-        "name": "wf_act_give_duckets",
+        "name": "WIRED Effect: Give Duckets",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 123457171,
         "classname": "wf_act_give_credits*2",
-        "name": "wf_act_give_credits",
+        "name": "WIRED Effect: Give Credits",
         "xdim": 1,
         "ydim": 1
       },
@@ -368842,21 +368850,21 @@
       {
         "id": 123457174,
         "classname": "wf_trg_unidles*2",
-        "name": "wf_trg_unidles",
+        "name": "WIRED Trigger: User Is No Longer Idle",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 123457175,
         "classname": "wf_trg_idles*2",
-        "name": "wf_trg_idles",
+        "name": "WIRED Trigger: User Goes Idle",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 123457176,
         "classname": "wf_trg_says_cmd",
-        "name": "wf_trg_says_cmd",
+        "name": "WIRED Trigger: User Says Command",
         "xdim": 1,
         "ydim": 1
       },
@@ -370250,14 +370258,14 @@
       {
         "id": 123457561,
         "classname": "wf_act_give_score_pp",
-        "name": "wf_act_give_score_pp",
+        "name": "WIRED Effect: Give Score Per Player",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 123457562,
         "classname": "wf_act_give_enable",
-        "name": "wf_act_give_enable",
+        "name": "WIRED Effect: Give Effect",
         "xdim": 1,
         "ydim": 1
       },
@@ -370325,7 +370333,7 @@
       {
         "id": 123458402,
         "classname": "wf_act_remove_tag*2",
-        "name": "wf_act_remove_tag",
+        "name": "WIRED Effect: Remove Tag",
         "xdim": 1,
         "ydim": 1
       },
@@ -370340,7 +370348,7 @@
       {
         "id": 123458404,
         "classname": "wf_act_give_tag",
-        "name": "wf_act_give_tag",
+        "name": "WIRED Effect: Give Tag",
         "xdim": 1,
         "ydim": 1
       },
@@ -370661,14 +370669,14 @@
       {
         "id": 193457146,
         "classname": "wf_cnd_not_habbo_is_dancing",
-        "name": "wf_cnd_not_habbo_is_dancing",
+        "name": "WIRED Condition: User Is Not Dancing",
         "xdim": 1,
         "ydim": 1
       },
       {
         "id": 200002550,
         "classname": "wf_act_furni_color",
-        "name": "wf_act_furni_color",
+        "name": "WIRED Effect: Set Furni Color",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -402794,7 +402802,7 @@
       {
         "id": 787952442,
         "classname": "wf_cnd_furnis_co_nnect",
-        "name": "wf_cnd_furnis_co_nnect",
+        "name": "WIRED Condition: Furni Are Connected",
         "xdim": 1,
         "ydim": 1,
         "offerid": 787952442
@@ -423661,7 +423669,7 @@
       {
         "id": 996661604,
         "classname": "wired_block",
-        "name": "wired_block",
+        "name": "WIRED Block",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -423678,7 +423686,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "wired_block",
+        "name": "WIRED Block",
         "description": "",
         "adurl": "",
         "offerid": -1,
@@ -669814,7 +669822,7 @@
       {
         "id": 2000025609,
         "classname": "wf_trg_afkkkdormeur*2",
-        "name": "wf_trg_afkkkdormeur",
+        "name": "WIRED Trigger: Anti AFK",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -670204,7 +670212,7 @@
       {
         "id": 2000025652,
         "classname": "wf_act_execute_stack_custom*2",
-        "name": "wf_act_execute_stack_custom_name",
+        "name": "WIRED Effect: Execute Stack (Custom)",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true
@@ -670220,7 +670228,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "wf_act_execute_stack_custom_name",
+        "name": "WIRED Effect: Execute Stack (Custom 2)",
         "description": "",
         "adurl": "",
         "offerid": -1,
@@ -670248,7 +670256,7 @@
       {
         "id": 2000025654,
         "classname": "wf_act_pt_tele_furni_player_2",
-        "name": "wf_act_pt_tele_furni_player_2",
+        "name": "WIRED Effect: Teleport Furni To Player",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -676900,7 +676908,7 @@
       {
         "id": 2000027733,
         "classname": "wf_arrowplate_8dir",
-        "name": "Wf Arrowplate Dir",
+        "name": "Arrow Plate",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -676909,7 +676917,7 @@
       {
         "id": 2000027734,
         "classname": "wf_button_arrow",
-        "name": "Wf Button Arrow",
+        "name": "Arrow Button",
         "xdim": 1,
         "ydim": 1,
         "offerid": 2000027734
@@ -676917,7 +676925,7 @@
       {
         "id": 2000027735,
         "classname": "wf_button_blue",
-        "name": "Wf Button Blue",
+        "name": "Blue Button",
         "xdim": 1,
         "ydim": 1,
         "offerid": 2000027735
@@ -676925,7 +676933,7 @@
       {
         "id": 2000027736,
         "classname": "wf_button_green",
-        "name": "Wf Button Green",
+        "name": "Green Button",
         "xdim": 1,
         "ydim": 1,
         "offerid": 2000027736
@@ -676933,7 +676941,7 @@
       {
         "id": 2000027737,
         "classname": "wf_button_red",
-        "name": "Wf Button Red",
+        "name": "Red Button",
         "xdim": 1,
         "ydim": 1,
         "offerid": 2000027737
@@ -676941,7 +676949,7 @@
       {
         "id": 2000027738,
         "classname": "wf_button_x",
-        "name": "Wf Button X",
+        "name": "Cross Button",
         "xdim": 1,
         "ydim": 1,
         "offerid": 2000027738
@@ -676949,7 +676957,7 @@
       {
         "id": 2000027739,
         "classname": "wf_button_yellow",
-        "name": "Wf Button Yellow",
+        "name": "Yellow Button",
         "xdim": 1,
         "ydim": 1,
         "offerid": 2000027739
@@ -676957,7 +676965,7 @@
       {
         "id": 2000027740,
         "classname": "wf_button",
-        "name": "Wf Button",
+        "name": "Button",
         "xdim": 1,
         "ydim": 1,
         "offerid": 2000027740
@@ -676965,7 +676973,7 @@
       {
         "id": 2000027741,
         "classname": "wf_knob",
-        "name": "Wf Knob",
+        "name": "Knob",
         "xdim": 1,
         "ydim": 1,
         "offerid": 2000027741
@@ -676973,7 +676981,7 @@
       {
         "id": 2000027742,
         "classname": "wf_numberscreen",
-        "name": "Wf Numberscreen",
+        "name": "Number Screen",
         "xdim": 1,
         "ydim": 1,
         "offerid": 2000027742
@@ -676981,7 +676989,7 @@
       {
         "id": 2000027743,
         "classname": "wf_slider",
-        "name": "Wf Slider",
+        "name": "Slider",
         "xdim": 1,
         "ydim": 1,
         "offerid": 2000027743
@@ -676989,7 +676997,7 @@
       {
         "id": 2000027744,
         "classname": "wf_teamcolorquarter",
-        "name": "Wf Teamcolorquarter",
+        "name": "Team Colour Quarter",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -676998,7 +677006,7 @@
       {
         "id": 2000027745,
         "classname": "wf_teamcolortile",
-        "name": "Wf Teamcolortile",
+        "name": "Team Colour Tile",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -677007,7 +677015,7 @@
       {
         "id": 2000027746,
         "classname": "wf_teammeter1",
-        "name": "Wf Teammeter",
+        "name": "Yellow Team Meter",
         "xdim": 1,
         "ydim": 1,
         "offerid": 2000027746
@@ -677015,7 +677023,7 @@
       {
         "id": 2000027747,
         "classname": "wf_teammeter2",
-        "name": "Wf Teammeter",
+        "name": "Blue Team Meter",
         "xdim": 1,
         "ydim": 1,
         "offerid": 2000027747
@@ -677023,7 +677031,7 @@
       {
         "id": 2000027748,
         "classname": "wf_teammeter3",
-        "name": "Wf Teammeter",
+        "name": "Red Team Meter",
         "xdim": 1,
         "ydim": 1,
         "offerid": 2000027748
@@ -677031,7 +677039,7 @@
       {
         "id": 2000027749,
         "classname": "wf_teammeter4",
-        "name": "Wf Teammeter",
+        "name": "Green Team Meter",
         "xdim": 1,
         "ydim": 1,
         "offerid": 2000027749
@@ -677039,7 +677047,7 @@
       {
         "id": 2000027750,
         "classname": "wf_toggle",
-        "name": "Wf Toggle",
+        "name": "Toggle",
         "xdim": 1,
         "ydim": 1,
         "offerid": 2000027750
@@ -677047,7 +677055,7 @@
       {
         "id": 2000027751,
         "classname": "wf_token1",
-        "name": "Wf Token",
+        "name": "Red Game Token",
         "xdim": 1,
         "ydim": 1,
         "offerid": 2000027751
@@ -677055,7 +677063,7 @@
       {
         "id": 2000027752,
         "classname": "wf_token2",
-        "name": "Wf Token",
+        "name": "Yellow Game Token",
         "xdim": 1,
         "ydim": 1,
         "offerid": 2000027752
@@ -677063,7 +677071,7 @@
       {
         "id": 2000027753,
         "classname": "wf_token3",
-        "name": "Wf Token",
+        "name": "Green Game Token",
         "xdim": 1,
         "ydim": 1,
         "offerid": 2000027753
@@ -677071,7 +677079,7 @@
       {
         "id": 2000027754,
         "classname": "wf_token4",
-        "name": "Wf Token",
+        "name": "Blue Game Token",
         "xdim": 1,
         "ydim": 1,
         "offerid": 2000027754
@@ -677079,7 +677087,7 @@
       {
         "id": 2000027755,
         "classname": "wf_token5",
-        "name": "Wf Token",
+        "name": "Dark Wood Token",
         "xdim": 1,
         "ydim": 1,
         "offerid": 2000027755
@@ -677087,7 +677095,7 @@
       {
         "id": 2000027756,
         "classname": "wf_token6",
-        "name": "Wf Token",
+        "name": "Medium Wood Token",
         "xdim": 1,
         "ydim": 1,
         "offerid": 2000027756
@@ -677095,7 +677103,7 @@
       {
         "id": 2000027757,
         "classname": "wf_token7",
-        "name": "Wf Token",
+        "name": "Light Wood Token",
         "xdim": 1,
         "ydim": 1,
         "offerid": 2000027757
@@ -677103,7 +677111,7 @@
       {
         "id": 2000027758,
         "classname": "wf_token8",
-        "name": "Wf Token",
+        "name": "Red Counter Token",
         "xdim": 1,
         "ydim": 1,
         "offerid": 2000027758
@@ -677111,7 +677119,7 @@
       {
         "id": 2000027759,
         "classname": "wf_token9",
-        "name": "Wf Token",
+        "name": "Yellow Counter Token",
         "xdim": 1,
         "ydim": 1,
         "offerid": 2000027759
@@ -677119,7 +677127,7 @@
       {
         "id": 2000027760,
         "classname": "wf_token10",
-        "name": "Wf Token",
+        "name": "Green Counter Token",
         "xdim": 1,
         "ydim": 1,
         "offerid": 2000027760
@@ -677127,7 +677135,7 @@
       {
         "id": 2000027761,
         "classname": "wf_token11",
-        "name": "Wf Token",
+        "name": "Blue Counter Token",
         "xdim": 1,
         "ydim": 1,
         "offerid": 2000027761
@@ -677135,7 +677143,7 @@
       {
         "id": 2000027762,
         "classname": "wf_vu",
-        "name": "Wf Vu",
+        "name": "Analogue Meter",
         "xdim": 1,
         "ydim": 1,
         "offerid": 2000027762
