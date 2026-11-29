@@ -37,12 +37,13 @@
   "system.pong.manually": true,
   "system.pong.interval.ms": 20000,
   "system.asset.eviction.enabled": true,
-  "system.texture.release.source": false,
+  "system.texture.release.source": true,
   "room.color.skip.transition": true,
   "room.landscapes.enabled": true,
   "avatar.mandatory.libraries": [
     "bd:1",
-    "li:0"
+    "li:0",
+    "ri:990"
   ],
   "avatar.mandatory.effect.libraries": [
     "dance.1",
@@ -582,5 +583,7 @@
     "${images.url}/loading_icon.png",
     "${images.url}/clear_icon.png",
     "${images.url}/big_arrow.png"
-  ]
+  ],
+  "system.render.on_demand": true,
+  "system.render.max_idle_ms": 200
 }
