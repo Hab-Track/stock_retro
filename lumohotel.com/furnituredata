@@ -17468,7 +17468,7 @@
       {
         "id": 3695,
         "classname": "wf_cnd_match_snapshot",
-        "name": "WIRED Condition: State/Posistion/Altitude Matches",
+        "name": "WIRED Condition: State/Position/Altitude Matches",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -17486,7 +17486,7 @@
       {
         "id": 3697,
         "classname": "wf_act_give_score",
-        "name": "WIRED Reactie: Geef punten",
+        "name": "WIRED Effect: Give Points",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -24228,7 +24228,7 @@
       {
         "id": 4505,
         "classname": "wf_act_give_reward",
-        "name": "wf_act_give_reward name",
+        "name": "WIRED Effect: Give Reward",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -29255,7 +29255,7 @@
       {
         "id": 5095,
         "classname": "wf_cnd_wearing_effect",
-        "name": "WIRED Condition: Wearing Enable",
+        "name": "WIRED Condition: Wearing Effect",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -32124,7 +32124,7 @@
       {
         "id": 5444,
         "classname": "wf_cnd_not_wearing_fx",
-        "name": "WIRED Condition: NOT Wearing Enable",
+        "name": "WIRED Condition: NOT Wearing Effect",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -32193,7 +32193,7 @@
       {
         "id": 5452,
         "classname": "wf_cnd_not_match_snap",
-        "name": "WIRED Condition: State/Posistion/Altitude Does NOT Match",
+        "name": "WIRED Condition: State/Position/Altitude Does NOT Match",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
@@ -35680,11 +35680,12 @@
       {
         "id": 5861,
         "classname": "wf_cnd_date_rng_active",
-        "name": "Viking Wired",
+        "name": "WIRED Condition: Date Range Active",
         "xdim": 1,
         "ydim": 1,
         "canstandon": true,
-        "offerid": 5861
+        "offerid": 5861,
+        "description": "Only passes between the start and end date"
       },
       {
         "id": 5862,
@@ -305790,7 +305791,7 @@
       {
         "id": 72053596,
         "classname": "wf_xtra_or_eval",
-        "name": "WIRED Add-on: Execute In Order",
+        "name": "WIRED Add-on: At least 1 Condition True",
         "xdim": 1,
         "ydim": 1,
         "offerid": 72053596
@@ -362189,7 +362190,7 @@
       {
         "id": 98029996,
         "classname": "wf_act_give_effect",
-        "name": "WIRED Effect: Give Enable",
+        "name": "WIRED Effect: Give Effect",
         "xdim": 1,
         "ydim": 1,
         "offerid": 98029996
@@ -370272,7 +370273,7 @@
       {
         "id": 123457563,
         "classname": "wf_act_dont_chase_top",
-        "name": "WIRED Effect: Don't Case Top",
+        "name": "WIRED Effect: Don't Chase Top",
         "xdim": 1,
         "ydim": 1,
         "offerid": 123457563
