@@ -84441,7 +84441,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Puzzlebox Bande",
+        "name": "Puzzlebox-Bande",
         "description": "Für dein Puzzlebox Labyrinth.",
         "adurl": "",
         "offerid": 2787,
@@ -86877,7 +86877,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Auslöser: ein HuBBa betritt den Raum",
+        "name": "WIRED Auslöser: User betritt den Raum",
         "description": "Effekte werden ausgelöst, wenn ein HuBBa den Raum betritt.",
         "adurl": "",
         "offerid": 2559,
@@ -86993,7 +86993,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Auslöser: Ein HuBBa sagt etwas",
+        "name": "WIRED Auslöser: User sagt etwas",
         "description": "Effekte werden ausgelöst, wenn ein HuBBa ein bestimmtes Wort/Satz sagt.",
         "adurl": "",
         "offerid": 2551,
@@ -87080,7 +87080,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Auslöser: HuBBa tritt von einem Gegenstand herunter",
+        "name": "WIRED Auslöser: User tritt von Möbel herunter",
         "description": "Effekte werden ausgelöst, wenn ein HuBBa von einem Gegenstand heruntertritt.",
         "adurl": "",
         "offerid": 2554,
@@ -87109,7 +87109,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Auslöser: HuBBa tritt auf Gegenstand",
+        "name": "WIRED Auslöser: User tritt auf Möbel",
         "description": "Effekte werden ausgelöst, wenn ein HuBBa auf einen Gegenstand tritt.",
         "adurl": "",
         "offerid": 2577,
@@ -87167,7 +87167,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Effekt: Möbelstück nimmt Zustand und Position ein",
+        "name": "WIRED Effekt: Möbel nimmt Zustand und Position ein",
         "description": "Dieser Effekt setzt die ausgewählten Möbel an ihre Bedingungsposition zurück.",
         "adurl": "",
         "offerid": 2574,
@@ -87225,7 +87225,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Effekt: Timer zurücksetzen",
+        "name": "WIRED Effekt: Den programmierten Zeitpunkt zurücksetzen",
         "description": "Dieser Effekt setzt Auslöser zurück, die an Timer gebunden sind.",
         "adurl": "",
         "offerid": 2565,
@@ -87283,7 +87283,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Effekt: Zu Möbelstück teleportieren",
+        "name": "WIRED Effekt: Zu Möbel teleportieren",
         "description": "Dieser Effekt teleportiert den auslösenden HuBBa zu einem bestimmten Möbelstück. Wenn du mehrere Möbel auswählst, wird er zufällig zu einem teleportie",
         "adurl": "",
         "offerid": 2550,
@@ -87429,7 +87429,7 @@
           "color": []
         },
         "name": "WIRED Bedingung: Mehr als x Sekunden sind vergangen",
-        "description": "WIRED Bedingung: Mehr als x Sekunden sind seit Stellen des Timers vergangen",
+        "description": "Auslösen ist erst erlaubt, wenn seit Stellen des Timers mehr als x Sekunden vergangen sind.",
         "adurl": "",
         "offerid": 2541,
         "buyout": true,
@@ -87486,7 +87486,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Bodenplatte mit Pfeil",
+        "name": "Pfeilplatte",
         "description": "Wohin?",
         "adurl": "",
         "offerid": 2567,
@@ -136637,8 +136637,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Zustand: Teammitglied",
-        "description": "Zustand geht vorüber, wenn Avatar Mitglied des vordefinierten Teams ist",
+        "name": "WIRED Bedingung: Teammitglied",
+        "description": "Auslösen ist erlaubt, wenn der User Mitglied des eingestellten Teams ist.",
         "adurl": "",
         "offerid": 5324,
         "buyout": true,
@@ -138934,8 +138934,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Zustand: Tragen eines Avatar-Effekts",
-        "description": "WIRED Zustand: Tragen eines Avatar-Effekts",
+        "name": "WIRED Bedingung: User trägt Effekt",
+        "description": "Auslösen ist erlaubt, wenn der User den eingestellten Avatar-Effekt trägt.",
         "adurl": "",
         "offerid": 5400,
         "buyout": true,
@@ -138963,8 +138963,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Zustand: Tragen eines Badges",
-        "description": "WIRED Zustand: Tragen eines Badges",
+        "name": "WIRED Bedingung: User trägt Badge",
+        "description": "Auslösen ist erlaubt, wenn der User das eingestellte Badge trägt.",
         "adurl": "",
         "offerid": 5401,
         "buyout": true,
@@ -154444,7 +154444,7 @@
           "color": []
         },
         "name": "WIRED Auslöser: Zum programmierten Zeitpunkt (lang)",
-        "description": "wf_trg_at_time_long desc",
+        "description": "Effekte werden nach einer längeren eingestellten Zeit ausgelöst, nachdem der Timer gestellt wurde.",
         "adurl": "",
         "offerid": 5916,
         "buyout": true,
@@ -154473,7 +154473,7 @@
           "color": []
         },
         "name": "WIRED Negative Bedingung: Tragen KEIN Badge",
-        "description": "wf_cnd_not_wearing_b desc",
+        "description": "Auslösen ist erlaubt, wenn der User das eingestellte Badge NICHT trägt.",
         "adurl": "",
         "offerid": 5917,
         "buyout": true,
@@ -154530,7 +154530,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Effekt: Ändere den Zustand des Möbelstücks zufällig",
+        "name": "WIRED Effekt: Zufälliger Möbelzustand",
         "description": "Dieser Effekt ändert den Zustand des ausgewählten Möbelstücks zufällig.",
         "adurl": "",
         "offerid": 5919,
@@ -154559,7 +154559,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Bedingung: Möbel stimmt NICHT überein",
+        "name": "WIRED Negative Bedingung: Möbel stimmt NICHT überein",
         "description": "Auslösen ist erlaubt, wenn das auslösende Möbel KEINES der ausgewählten Möbel ist oder NICHT eines der selben Art.",
         "adurl": "",
         "offerid": 5920,
@@ -154588,7 +154588,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Negative Bedingung: Möbelzustände und Positionen stimmen NICHT überein",
+        "name": "WIRED Negative Bedingung: Möbelzustand stimmt NICHT überein",
         "description": "Auslösen ist erlaubt, wenn der Zusand der ausgewählten Möbel NICHT übereinstimmt",
         "adurl": "",
         "offerid": 5921,
@@ -154618,7 +154618,7 @@
           "color": []
         },
         "name": "WIRED Negative Bedingung: Tragen KEINEN Effekt",
-        "description": "wf_cnd_not_wearing_fx desc",
+        "description": "Auslösen ist erlaubt, wenn der User den eingestellten Avatar-Effekt NICHT trägt.",
         "adurl": "",
         "offerid": 5922,
         "buyout": true,
@@ -419586,8 +419586,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Effekt: HuBBa einfrieren (Zeit)",
-        "description": "Dieser Effekt friert den auslösenden Hubba ein. Du musst eine Zeit einstellen, nachdem automatisch aufgetaut wird.",
+        "name": "WIRED Effekt: Freeze",
+        "description": "Dieser Effekt friert den auslösenden HuBBa ein. Nach der eingestellten Zeit wird er automatisch aufgetaut.",
         "adurl": "",
         "offerid": 1002444,
         "buyout": true,
@@ -419935,7 +419935,7 @@
           "color": []
         },
         "name": "WIRED Effekt: Unfreeze",
-        "description": "Dieser Effekt entfriert den auslösenden Hubba.",
+        "description": "Dieser Effekt taut den auslösenden HuBBa wieder auf.",
         "adurl": "",
         "offerid": 1002459,
         "buyout": true,
@@ -467663,8 +467663,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Bedinung: User ist Afk",
-        "description": "Bedingung wird ausgelöst, wenn",
+        "name": "WIRED Bedingung: User ist AFK",
+        "description": "Auslösen ist erlaubt, wenn der User abwesend (AFK) ist.",
         "adurl": "",
         "offerid": 1000003109,
         "buyout": true,
@@ -467692,8 +467692,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Negative Bedinung: User ist NICHT Afk",
-        "description": "Bedingung wird ausgelöst, wenn",
+        "name": "WIRED Negative Bedingung: User ist NICHT AFK",
+        "description": "Auslösen ist erlaubt, wenn der User NICHT abwesend (AFK) ist.",
         "adurl": "",
         "offerid": 1000003110,
         "buyout": true,
@@ -469287,8 +469287,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Bedinung: Hubba besitzt Rank",
-        "description": "",
+        "name": "WIRED Bedingung: HuBBa besitzt Rang",
+        "description": "Auslösen ist erlaubt, wenn der User den eingestellten Rang besitzt.",
         "adurl": "",
         "offerid": 1000003163,
         "buyout": true,
@@ -469316,8 +469316,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Bedinung: Hubba besitzt Rank NICHT",
-        "description": "",
+        "name": "WIRED Negative Bedingung: HuBBa besitzt Rang NICHT",
+        "description": "Auslösen ist erlaubt, wenn der User den eingestellten Rang NICHT besitzt.",
         "adurl": "",
         "offerid": 1000003164,
         "buyout": true,
@@ -479941,7 +479941,7 @@
           "color": []
         },
         "name": "schwarze Druckplatte",
-        "description": "Was mach diese Platte?",
+        "description": "Was macht diese Platte?",
         "adurl": "",
         "offerid": 1000003533,
         "buyout": true,
@@ -479970,7 +479970,7 @@
           "color": []
         },
         "name": "weiße Druckplatte",
-        "description": "Was mach diese Platte?",
+        "description": "Was macht diese Platte?",
         "adurl": "",
         "offerid": 1000003534,
         "buyout": true,
@@ -483710,7 +483710,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Wired Effekt: Möbelstück erhöhen",
+        "name": "WIRED Effekt: Möbelstück erhöhen",
         "description": "Dieser Effekt erhöht die Position des ausgewählten Möbelstücks um die angegebene Höhe.",
         "adurl": "",
         "offerid": -1,
@@ -483739,7 +483739,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Wired Effekt: Möbelstück senken",
+        "name": "WIRED Effekt: Möbelstück senken",
         "description": "Dieser Effekt senkt die Position des ausgewählten Möbelstücks um die angegebene Höhe.",
         "adurl": "",
         "offerid": -1,
@@ -542367,7 +542367,7 @@
           "color": []
         },
         "name": "WIRED Glaskugel",
-        "description": "wf_glasball desc",
+        "description": "Eine leuchtende Glaskugel, die sich mit Wired schalten lässt.",
         "adurl": "",
         "offerid": 1000011030,
         "buyout": true,
@@ -574037,8 +574037,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Extra: Mindestens eine Bedingung ist wahr",
-        "description": "wf_xtra_or_eval desc",
+        "name": "WIRED Extra: Bedingungsoptionen",
+        "description": "Legt fest, wie viele Bedingungen im Stapel erfüllt sein müssen, z. B. mindestens eine statt alle.",
         "adurl": "",
         "offerid": 1000012153,
         "buyout": true,
@@ -581751,8 +581751,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Kleiner Spielzähler",
-        "description": "wf_upcounter1 desc",
+        "name": "WIRED Timer (klein)",
+        "description": "Ein Zähler, der hoch- oder runterzählt. Wird mit Timer-Wireds gesteuert.",
         "adurl": "",
         "offerid": 1000012426,
         "buyout": true,
@@ -581780,8 +581780,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Spielzähler",
-        "description": "",
+        "name": "WIRED Timer (Spielzähler)",
+        "description": "Ein Spielzähler, der hoch- oder runterzählt. Wird mit Timer-Wireds gesteuert.",
         "adurl": "",
         "offerid": 1000012427,
         "buyout": true,
@@ -581809,8 +581809,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Auslöser: Zähler erreicht programmierte Zeit",
-        "description": "wf_trg_clock_counter desc",
+        "name": "WIRED Auslöser: Timer erreicht programmierte Zeit",
+        "description": "Effekte werden ausgelöst, wenn der ausgewählte Timer die eingestellte Zeit erreicht.",
         "adurl": "",
         "offerid": 1000012428,
         "buyout": true,
@@ -581870,8 +581870,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Effekt: Zähler kontrollieren",
-        "description": "wf_act_control_clock desc",
+        "name": "WIRED Effekt: Timer bedienen",
+        "description": "Startet, stoppt, pausiert oder setzt die ausgewählten Timer zurück.",
         "adurl": "",
         "offerid": 1000012430,
         "buyout": true,
@@ -581931,8 +581931,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Spielzähler",
-        "description": "",
+        "name": "WIRED Timer (Spielzähler)",
+        "description": "Ein Spielzähler, der hoch- oder runterzählt. Wird mit Timer-Wireds gesteuert.",
         "adurl": "",
         "offerid": 1000012432,
         "buyout": true,
@@ -581960,8 +581960,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "Sanduhr-Zähler",
-        "description": "wf_upcounter2 desc",
+        "name": "WIRED Sanduhr (Timer)",
+        "description": "Ein Zähler in Sanduhrform, der hoch- oder runterzählt. Wird mit Timer-Wireds gesteuert.",
         "adurl": "",
         "offerid": 1000012433,
         "buyout": true,
@@ -598288,7 +598288,7 @@
           "color": []
         },
         "name": "Einstellbare Wired Bedingung",
-        "description": "wf_test_cnd desc",
+        "description": "Einstellbare Wired-Bedingung für Sonderfunktionen.",
         "adurl": "",
         "offerid": 1000012998,
         "buyout": true,
@@ -598317,7 +598317,7 @@
           "color": []
         },
         "name": "Einstellbarer Wired Auslöser",
-        "description": "wf_test_trg desc",
+        "description": "Einstellbarer Wired-Auslöser für Sonderfunktionen.",
         "adurl": "",
         "offerid": 1000012999,
         "buyout": true,
@@ -598346,7 +598346,7 @@
           "color": []
         },
         "name": "Einstellbarer Wired Add-on",
-        "description": "wf_test_xtra desc",
+        "description": "Einstellbares Wired Add-on für Sonderfunktionen.",
         "adurl": "",
         "offerid": 1000013000,
         "buyout": true,
@@ -598375,7 +598375,7 @@
           "color": []
         },
         "name": "Einstellbarer Wired Effekt",
-        "description": "wf_test_act desc",
+        "description": "Einstellbarer Wired-Effekt für Sonderfunktionen.",
         "adurl": "",
         "offerid": 1000013001,
         "buyout": true,
@@ -609651,7 +609651,7 @@
           "color": []
         },
         "name": "WIRED Negative Bedingung: User führt KEINE Handlung aus",
-        "description": "wf_cnd_not_user_performs_action desc",
+        "description": "Auslösen ist erlaubt, wenn der User die eingestellte Handlung (z. B. Winken, Tanzen, Sitzen) NICHT ausführt.",
         "adurl": "",
         "offerid": 1000013393,
         "buyout": true,
@@ -609680,7 +609680,7 @@
           "color": []
         },
         "name": "WIRED Bedingung: Datum stimmt überein",
-        "description": "wf_cnd_match_date desc",
+        "description": "Auslösen ist erlaubt, wenn das aktuelle Datum den eingestellten Tagen, Monaten oder Jahren entspricht.",
         "adurl": "",
         "offerid": 1000013394,
         "buyout": true,
@@ -609709,7 +609709,7 @@
           "color": []
         },
         "name": "WIRED Bedingung: Uhrzeit stimmt überein",
-        "description": "wf_cnd_match_time desc",
+        "description": "Auslösen ist erlaubt, wenn die aktuelle Uhrzeit im eingestellten Zeitraum liegt.",
         "adurl": "",
         "offerid": 1000013395,
         "buyout": true,
@@ -609738,7 +609738,7 @@
           "color": []
         },
         "name": "WIRED Bedingung: Auslöser stimmt überein",
-        "description": "wf_cnd_triggerer_match desc",
+        "description": "Auslösen ist erlaubt, wenn der Auslöser (User, Bot, Haustier oder Möbel) den Einstellungen entspricht.",
         "adurl": "",
         "offerid": 1000013396,
         "buyout": true,
@@ -609766,8 +609766,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Negative Bedingung: User hat KEINEN Handitem",
-        "description": "wf_cnd_not_has_handitem desc",
+        "name": "WIRED Negative Bedingung: User hat KEIN Handitem",
+        "description": "Auslösen ist erlaubt, wenn der User das ausgewählte Handitem NICHT hält.",
         "adurl": "",
         "offerid": 1000013397,
         "buyout": true,
@@ -609796,7 +609796,7 @@
           "color": []
         },
         "name": "WIRED Auslöser: User führt eine Handlung aus",
-        "description": "wf_trg_user_performs_action desc",
+        "description": "Effekte werden ausgelöst, wenn ein User die eingestellte Handlung ausführt, z. B. Winken, Tanzen oder Sitzen.",
         "adurl": "",
         "offerid": 1000013398,
         "buyout": true,
@@ -609825,7 +609825,7 @@
           "color": []
         },
         "name": "WIRED Negative Bedingung: Auslöser stimmt NICHT",
-        "description": "wf_cnd_not_triggerer_match desc",
+        "description": "Auslösen ist erlaubt, wenn der Auslöser (User, Bot, Haustier oder Möbel) den Einstellungen NICHT entspricht.",
         "adurl": "",
         "offerid": 1000013399,
         "buyout": true,
@@ -609854,7 +609854,7 @@
           "color": []
         },
         "name": "WIRED Bedingung: User führt eine Handlung aus",
-        "description": "wf_cnd_user_performs_action desc",
+        "description": "Auslösen ist erlaubt, wenn der User die eingestellte Handlung (z. B. Winken, Tanzen, Sitzen) ausführt.",
         "adurl": "",
         "offerid": 1000013400,
         "buyout": true,
@@ -609882,8 +609882,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Bedingung: Zähler-Zeit stimmt überein",
-        "description": "wf_cnd_counter_time_matches desc",
+        "name": "WIRED Bedingung: Zeit auf dem Timer stimmt überein",
+        "description": "Auslösen ist erlaubt, wenn die Zeit der ausgewählten Timer dem eingestellten Wert entspricht.",
         "adurl": "",
         "offerid": 1000013401,
         "buyout": true,
@@ -609912,7 +609912,7 @@
           "color": []
         },
         "name": "WIRED Bedingung: Team gewinnt",
-        "description": "wf_cnd_team_has_rank desc",
+        "description": "Auslösen ist erlaubt, wenn das ausgewählte Team auf dem eingestellten Platz liegt.",
         "adurl": "",
         "offerid": 1000013402,
         "buyout": true,
@@ -609940,8 +609940,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Bedingung: Team hat Punkte:",
-        "description": "wf_cnd_team_has_score desc",
+        "name": "WIRED Bedingung: Team hat Punktzahl",
+        "description": "Auslösen ist erlaubt, wenn die Punktzahl des ausgewählten Teams dem eingestellten Wert entspricht.",
         "adurl": "",
         "offerid": 1000013403,
         "buyout": true,
@@ -641580,7 +641580,7 @@
           "color": []
         },
         "name": "WIRED Effekt: Signal senden",
-        "description": "wf_act_send_signal desc",
+        "description": "Sendet ein Signal an die ausgewählten Antennen und löst dort den Auslöser „Signal empfangen“ aus.",
         "adurl": "",
         "offerid": 1000014515,
         "buyout": true,
@@ -641609,7 +641609,7 @@
           "color": []
         },
         "name": "WIRED Extra: Bewegungsoptionen",
-        "description": "wf_xtra_mov_physics desc",
+        "description": "Legt fest, wie sich Möbel aus diesem Stapel bewegen, z. B. durch User und andere Möbel hindurch.",
         "adurl": "",
         "offerid": 1000014516,
         "buyout": true,
@@ -641638,7 +641638,7 @@
           "color": []
         },
         "name": "Helle Zahlenfliese",
-        "description": "wf_numbertile2 desc",
+        "description": "Eine Fliese, die eine Zahl anzeigt. Ihr Zustand lässt sich mit Wired ändern.",
         "adurl": "",
         "offerid": 1000014517,
         "buyout": true,
@@ -641667,7 +641667,7 @@
           "color": []
         },
         "name": "WIRED Extra: Bewegungsanimation ausschalten",
-        "description": "wf_xtra_mov_no_animation desc",
+        "description": "Möbel aus diesem Stapel springen ohne Bewegungsanimation an ihr Ziel.",
         "adurl": "",
         "offerid": 1000014518,
         "buyout": true,
@@ -641696,7 +641696,7 @@
           "color": []
         },
         "name": "WIRED Auslöser: User klickt Möbel",
-        "description": "wf_trg_click_furni desc",
+        "description": "Effekte werden ausgelöst, wenn ein User auf eines der ausgewählten Möbel klickt.",
         "adurl": "",
         "offerid": 1000014519,
         "buyout": true,
@@ -641725,7 +641725,7 @@
           "color": []
         },
         "name": "WIRED Auslöser: Signal empfangen",
-        "description": "wf_trg_recv_signal desc",
+        "description": "Effekte werden ausgelöst, wenn über die ausgewählten Antennen ein Signal empfangen wird.",
         "adurl": "",
         "offerid": 1000014520,
         "buyout": true,
@@ -641754,7 +641754,7 @@
           "color": []
         },
         "name": "WIRED Auslöser: Möbelzustand ändert sich",
-        "description": "wf_trg_stuff_state desc",
+        "description": "Effekte werden ausgelöst, wenn sich der Zustand eines der ausgewählten Möbel ändert, egal wodurch.",
         "adurl": "",
         "offerid": 1000014521,
         "buyout": true,
@@ -641783,7 +641783,7 @@
           "color": []
         },
         "name": "WIRED Effekt: Möbelhöhe einstellen",
-        "description": "wf_act_set_altitude desc",
+        "description": "Setzt die ausgewählten Möbel auf die eingestellte Höhe oder ändert ihre Höhe um den eingestellten Wert.",
         "adurl": "",
         "offerid": 1000014522,
         "buyout": true,
@@ -641812,7 +641812,7 @@
           "color": []
         },
         "name": "WIRED Bedingung: Möbelhöhe stimmt überein",
-        "description": "wf_cnd_has_altitude desc",
+        "description": "Auslösen ist erlaubt, wenn die Höhe der ausgewählten Möbel dem eingestellten Wert entspricht.",
         "adurl": "",
         "offerid": 1000014523,
         "buyout": true,
@@ -641841,7 +641841,7 @@
           "color": []
         },
         "name": "Dunkle Zahlenfliese",
-        "description": "wf_numbertile1 desc",
+        "description": "Eine Fliese, die eine Zahl anzeigt. Ihr Zustand lässt sich mit Wired ändern.",
         "adurl": "",
         "offerid": 1000014524,
         "buyout": true,
@@ -641870,7 +641870,7 @@
           "color": []
         },
         "name": "WIRED Kleine Antenne",
-        "description": "wf_antenna2 desc",
+        "description": "Empfängt Signale, die mit „Signal senden“ verschickt werden.",
         "adurl": "",
         "offerid": 1000014525,
         "buyout": true,
@@ -641899,7 +641899,7 @@
           "color": []
         },
         "name": "WIRED Extra: User tragen",
-        "description": "wf_xtra_mov_carry_users desc",
+        "description": "User, die auf bewegten Möbeln aus diesem Stapel stehen, werden mitbewegt.",
         "adurl": "",
         "offerid": 1000014526,
         "buyout": true,
@@ -641928,7 +641928,7 @@
           "color": []
         },
         "name": "WIRED Antenne",
-        "description": "wf_antenna1 desc",
+        "description": "Empfängt Signale, die mit „Signal senden“ verschickt werden.",
         "adurl": "",
         "offerid": 1000014527,
         "buyout": true,
@@ -641957,7 +641957,7 @@
           "color": []
         },
         "name": "WIRED Extra: Ausführungslimit",
-        "description": "wf_xtra_execution_limit desc",
+        "description": "Begrenzt, wie oft dieser Stapel in einem eingestellten Zeitraum ausgeführt werden kann.",
         "adurl": "",
         "offerid": 1000014528,
         "buyout": true,
@@ -642537,7 +642537,7 @@
           "color": []
         },
         "name": "Helle Fliese",
-        "description": "wf_tile2 desc",
+        "description": "Eine schlichte Fliese für deine Wired-Spiele.",
         "adurl": "",
         "offerid": 1000014547,
         "buyout": true,
@@ -642566,7 +642566,7 @@
           "color": []
         },
         "name": "Dunkle Fliese",
-        "description": "wf_tile1 desc",
+        "description": "Eine schlichte Fliese für deine Wired-Spiele.",
         "adurl": "",
         "offerid": 1000014548,
         "buyout": true,
@@ -643116,8 +643116,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "wf_test_slc name",
-        "description": "wf_test_slc desc",
+        "name": "Einstellbarer Wired Selektor",
+        "description": "Einstellbarer Wired-Selektor für Sonderfunktionen.",
         "adurl": "",
         "offerid": 1000014567,
         "buyout": true,
@@ -643146,7 +643146,7 @@
           "color": []
         },
         "name": "WIRED Effekt: HuBBa einfrieren",
-        "description": "wf_act_freeze desc",
+        "description": "Friert den User ein, sodass er sich nicht mehr bewegen kann.",
         "adurl": "",
         "offerid": 1000014568,
         "buyout": true,
@@ -643175,7 +643175,7 @@
           "color": []
         },
         "name": "WIRED Effekt: Relative Möbelbewegung",
-        "description": "wf_act_rel_mov desc",
+        "description": "Bewegt die ausgewählten Möbel um die eingestellte Anzahl Felder relativ zu ihrer Position.",
         "adurl": "",
         "offerid": 1000014569,
         "buyout": true,
@@ -643204,7 +643204,7 @@
           "color": []
         },
         "name": "WIRED Auslöser: Effekt wiederholen (kurz)",
-        "description": "wf_trg_period_short desc",
+        "description": "Effekte werden in sehr kurzen Abständen immer wieder ausgelöst.",
         "adurl": "",
         "offerid": 1000014570,
         "buyout": true,
@@ -643233,7 +643233,7 @@
           "color": []
         },
         "name": "WIRED Bedingung: Richtung des HuBBas",
-        "description": "wf_cnd_actor_dir desc",
+        "description": "Auslösen ist erlaubt, wenn der User in eine der eingestellten Richtungen schaut.",
         "adurl": "",
         "offerid": 1000014571,
         "buyout": true,
@@ -643262,7 +643262,7 @@
           "color": []
         },
         "name": "WIRED Effekt: HuBBa auftauen",
-        "description": "wf_act_unfreeze desc",
+        "description": "Taut einen eingefrorenen User wieder auf.",
         "adurl": "",
         "offerid": 1000014572,
         "buyout": true,
@@ -643291,7 +643291,7 @@
           "color": []
         },
         "name": "WIRED Extra: Animationszeit",
-        "description": "wf_xtra_anim_time desc",
+        "description": "Legt die Dauer der Bewegungsanimation für die Effekte in diesem Stapel fest.",
         "adurl": "",
         "offerid": 1000014573,
         "buyout": true,
@@ -649486,7 +649486,7 @@
           "color": []
         },
         "name": "WIRED Selektor: User im Bereich",
-        "description": "wf_slc_users_area desc",
+        "description": "Wählt alle User im eingestellten Bereich des Raums aus.",
         "adurl": "",
         "offerid": 1000014788,
         "buyout": true,
@@ -649515,7 +649515,7 @@
           "color": []
         },
         "name": "WIRED Selektor: Möbel vom Signal",
-        "description": "wf_slc_furni_signal desc",
+        "description": "Wählt die Möbel aus, die mit dem empfangenen Signal mitgeschickt wurden.",
         "adurl": "",
         "offerid": 1000014789,
         "buyout": true,
@@ -649544,7 +649544,7 @@
           "color": []
         },
         "name": "WIRED Selektor: User nach Name",
-        "description": "wf_slc_users_byname desc",
+        "description": "Wählt User mit den eingestellten Namen aus.",
         "adurl": "",
         "offerid": 1000014790,
         "buyout": true,
@@ -649573,7 +649573,7 @@
           "color": []
         },
         "name": "WIRED Effekt: Möbel zu Möbel bewegen",
-        "description": "wf_act_furni_to_furni desc",
+        "description": "Bewegt die ausgewählten Möbel auf die Position anderer ausgewählter Möbel.",
         "adurl": "",
         "offerid": 1000014791,
         "buyout": true,
@@ -649602,7 +649602,7 @@
           "color": []
         },
         "name": "WIRED Selektor: Möbel auf Möbel",
-        "description": "wf_slc_furni_onfurni desc",
+        "description": "Wählt die Möbel aus, die auf den ausgewählten Möbeln stehen.",
         "adurl": "",
         "offerid": 1000014792,
         "buyout": true,
@@ -649631,7 +649631,7 @@
           "color": []
         },
         "name": "WIRED Selektor: Möbel mit Höhe",
-        "description": "wf_slc_furni_altitude desc",
+        "description": "Wählt Möbel aus, deren Höhe dem eingestellten Wert entspricht.",
         "adurl": "",
         "offerid": 1000014793,
         "buyout": true,
@@ -649660,7 +649660,7 @@
           "color": []
         },
         "name": "WIRED Selektor: User in Gruppe",
-        "description": "wf_slc_users_group desc",
+        "description": "Wählt alle User aus, die Mitglied der Gruppe des Raums sind.",
         "adurl": "",
         "offerid": 1000014794,
         "buyout": true,
@@ -649689,7 +649689,7 @@
           "color": []
         },
         "name": "WIRED Filter: Filter auf X User",
-        "description": "wf_xtra_filter_users desc",
+        "description": "Begrenzt die ausgewählten User auf die eingestellte Anzahl.",
         "adurl": "",
         "offerid": 1000014795,
         "buyout": true,
@@ -649718,7 +649718,7 @@
           "color": []
         },
         "name": "WIRED Selektor: Möbel im Bereich",
-        "description": "wf_slc_furni_area desc",
+        "description": "Wählt alle Möbel im eingestellten Bereich des Raums aus.",
         "adurl": "",
         "offerid": 1000014796,
         "buyout": true,
@@ -649747,7 +649747,7 @@
           "color": []
         },
         "name": "WIRED Selektor: Möbel nach Typ",
-        "description": "wf_slc_furni_bytype desc",
+        "description": "Wählt alle Möbel im Raum aus, die vom selben Typ wie die ausgewählten Möbel sind.",
         "adurl": "",
         "offerid": 1000014797,
         "buyout": true,
@@ -649776,7 +649776,7 @@
           "color": []
         },
         "name": "WIRED Bedingung: Ausgewählte Menge",
-        "description": "wf_cnd_slc_quantity desc",
+        "description": "Auslösen ist erlaubt, wenn die Anzahl der ausgewählten User oder Möbel dem eingestellten Wert entspricht.",
         "adurl": "",
         "offerid": 1000014798,
         "buyout": true,
@@ -649805,7 +649805,7 @@
           "color": []
         },
         "name": "WIRED Selektor: User mit Handitem",
-        "description": "wf_slc_users_handitem desc",
+        "description": "Wählt User aus, die das eingestellte Handitem halten.",
         "adurl": "",
         "offerid": 1000014799,
         "buyout": true,
@@ -649834,7 +649834,7 @@
           "color": []
         },
         "name": "WIRED Selektor: Ausgewählte Möbel",
-        "description": "wf_slc_furni_picks desc",
+        "description": "Wählt genau die Möbel aus, die du in diesem Selektor anklickst.",
         "adurl": "",
         "offerid": 1000014800,
         "buyout": true,
@@ -649863,7 +649863,7 @@
           "color": []
         },
         "name": "WIRED Selektor: User vom Signal",
-        "description": "wf_slc_users_signal desc",
+        "description": "Wählt die User aus, die mit dem empfangenen Signal mitgeschickt wurden.",
         "adurl": "",
         "offerid": 1000014801,
         "buyout": true,
@@ -649892,7 +649892,7 @@
           "color": []
         },
         "name": "WIRED Selektor: User nach Aktion",
-        "description": "wf_slc_users_byaction desc",
+        "description": "Wählt User aus, die die eingestellte Handlung ausführen, z. B. Winken, Tanzen oder Sitzen.",
         "adurl": "",
         "offerid": 1000014802,
         "buyout": true,
@@ -649921,7 +649921,7 @@
           "color": []
         },
         "name": "WIRED Effekt: Möbel zu User bewegen",
-        "description": "wf_act_furni_to_user desc",
+        "description": "Bewegt die ausgewählten Möbel zur Position des Users.",
         "adurl": "",
         "offerid": 1000014803,
         "buyout": true,
@@ -649950,7 +649950,7 @@
           "color": []
         },
         "name": "WIRED Selektor: User auf Möbel",
-        "description": "wf_slc_users_onfurni desc",
+        "description": "Wählt die User aus, die auf den ausgewählten Möbeln stehen.",
         "adurl": "",
         "offerid": 1000014804,
         "buyout": true,
@@ -649979,7 +649979,7 @@
           "color": []
         },
         "name": "WIRED Selektor: Möbel in der Nähe",
-        "description": "wf_slc_furni_neighborhood desc",
+        "description": "Wählt Möbel in der eingestellten Umgebung des Users oder Möbels aus.",
         "adurl": "",
         "offerid": 1000014805,
         "buyout": true,
@@ -650008,7 +650008,7 @@
           "color": []
         },
         "name": "WIRED Selektor: User nach Typ",
-        "description": "wf_slc_users_bytype desc",
+        "description": "Wählt alle User, Bots oder Haustiere im Raum aus.",
         "adurl": "",
         "offerid": 1000014806,
         "buyout": true,
@@ -650037,7 +650037,7 @@
           "color": []
         },
         "name": "WIRED Filter: Filter auf X Möbel",
-        "description": "wf_xtra_filter_furni desc",
+        "description": "Begrenzt die ausgewählten Möbel auf die eingestellte Anzahl.",
         "adurl": "",
         "offerid": 1000014807,
         "buyout": true,
@@ -650066,7 +650066,7 @@
           "color": []
         },
         "name": "WIRED Selektor: User in Team",
-        "description": "wf_slc_users_team desc",
+        "description": "Wählt alle User aus, die im eingestellten Team sind.",
         "adurl": "",
         "offerid": 1000014808,
         "buyout": true,
@@ -650095,7 +650095,7 @@
           "color": []
         },
         "name": "WIRED Selektor: User in Nähe",
-        "description": "wf_slc_users_neighborhood desc",
+        "description": "Wählt User in der eingestellten Umgebung des Users oder Möbels aus.",
         "adurl": "",
         "offerid": 1000014809,
         "buyout": true,
@@ -666915,7 +666915,7 @@
           "color": []
         },
         "name": "Unsichtbare Möbelsteuerung",
-        "description": "conf_invis_control desc",
+        "description": "Macht Möbel im Raum unsichtbar oder wieder sichtbar.",
         "adurl": "",
         "offerid": 1000015390,
         "buyout": true,
@@ -666944,7 +666944,7 @@
           "color": []
         },
         "name": "Wired-Ausschalter",
-        "description": "conf_wired_disable desc",
+        "description": "Solange dieses Möbel im Raum steht, sind alle Wireds im Raum ausgeschaltet.",
         "adurl": "",
         "offerid": 1000015391,
         "buyout": true,
@@ -666973,7 +666973,7 @@
           "color": []
         },
         "name": "Rollergeschwindigkeitssteuerung",
-        "description": "conf_queue_speed desc",
+        "description": "Stellt die Geschwindigkeit der Roller im Raum ein.",
         "adurl": "",
         "offerid": 1000015392,
         "buyout": true,
@@ -667002,7 +667002,7 @@
           "color": []
         },
         "name": "Handitem Blocker",
-        "description": "conf_handitem_block desc",
+        "description": "Verhindert, dass User im Raum Handitems bekommen oder weitergeben.",
         "adurl": "",
         "offerid": 1000015393,
         "buyout": true,
@@ -667030,8 +667030,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "Wired Bedingung: Kann Bewegungen ausführen",
-        "description": "wf_cnd_valid_moves desc",
+        "name": "WIRED Bedingung: Kann Bewegungen ausführen",
+        "description": "Auslösen ist erlaubt, wenn die Bewegungen der Effekte im Stapel ausgeführt werden können, ohne blockiert zu werden.",
         "adurl": "",
         "offerid": 1000015394,
         "buyout": true,
@@ -667060,7 +667060,7 @@
           "color": []
         },
         "name": "WIRED Auslöser: User klickt auf Fliese",
-        "description": "wf_trg_click_tile desc",
+        "description": "Effekte werden ausgelöst, wenn ein User auf eine der ausgewählten Fliesen klickt.",
         "adurl": "",
         "offerid": 1000015395,
         "buyout": true,
@@ -667088,8 +667088,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Effekt: Zähler-Zeit einstellen",
-        "description": "wf_act_adjust_clock desc",
+        "name": "WIRED Effekt: Timer einstellen",
+        "description": "Stellt die Zeit der ausgewählten Timer ein, erhöht oder verringert sie.",
         "adurl": "",
         "offerid": 1000015396,
         "buyout": true,
@@ -667118,7 +667118,7 @@
           "color": []
         },
         "name": "WIRED Negativer Effekt: Signal senden",
-        "description": "wf_act_neg_send_signal desc",
+        "description": "Sendet ein Signal an die ausgewählten Antennen, wenn die Bedingungen des Stapels NICHT erfüllt sind.",
         "adurl": "",
         "offerid": 1000015397,
         "buyout": true,
@@ -667147,7 +667147,7 @@
           "color": []
         },
         "name": "WIRED Negativer Effekt: Stapel ausführen",
-        "description": "wf_act_neg_call_stacks desc",
+        "description": "Führt die ausgewählten Wired-Stapel aus, wenn die Bedingungen des Stapels NICHT erfüllt sind.",
         "adurl": "",
         "offerid": 1000015398,
         "buyout": true,
@@ -682793,8 +682793,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "wf_test_var name",
-        "description": "wf_test_var desc",
+        "name": "Einstellbare Wired Variable",
+        "description": "Einstellbare Wired-Variable für Sonderfunktionen.",
         "adurl": "",
         "offerid": 1000015935,
         "buyout": true,
@@ -689015,7 +689015,7 @@
           "color": []
         },
         "name": "Raumbereichausblender",
-        "description": "conf_area_hide desc",
+        "description": "Blendet einen eingestellten Bereich des Raums aus.",
         "adurl": "",
         "offerid": 1000016149,
         "buyout": true,
@@ -697624,7 +697624,7 @@
           "color": []
         },
         "name": "WIRED Selektor: Möbel mit Variable",
-        "description": "wf_slc_furni_with_var desc",
+        "description": "Wählt alle Möbel aus, die die ausgewählte Variable haben.",
         "adurl": "",
         "offerid": 1000016447,
         "buyout": true,
@@ -697652,8 +697652,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Auslöser: geänderte Variable",
-        "description": "wf_trg_var_changed desc",
+        "name": "WIRED Auslöser: Variable verändert",
+        "description": "Effekte werden ausgelöst, wenn die ausgewählte Variable vergeben, geändert oder entfernt wird.",
         "adurl": "",
         "offerid": 1000016448,
         "buyout": true,
@@ -697682,7 +697682,7 @@
           "color": []
         },
         "name": "WIRED Filter: Möbel mit der höchsten/niedrigsten Variable",
-        "description": "wf_xtra_filter_furni_by_var desc",
+        "description": "Behält nur die Möbel mit dem höchsten oder niedrigsten Wert der ausgewählten Variable.",
         "adurl": "",
         "offerid": 1000016449,
         "buyout": true,
@@ -697711,7 +697711,7 @@
           "color": []
         },
         "name": "WIRED Bedingung: Variablenwert",
-        "description": "wf_cnd_var_val_match desc",
+        "description": "Auslösen ist erlaubt, wenn der Wert der Variable dem eingestellten Vergleich entspricht.",
         "adurl": "",
         "offerid": 1000016450,
         "buyout": true,
@@ -697739,8 +697739,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Auslöser: Benutzer verlässt Raum",
-        "description": "wf_trg_leave_room desc",
+        "name": "WIRED Auslöser: User verlässt den Raum",
+        "description": "Effekte werden ausgelöst, wenn ein User den Raum verlässt.",
         "adurl": "",
         "offerid": 1000016451,
         "buyout": true,
@@ -697769,7 +697769,7 @@
           "color": []
         },
         "name": "WIRED Effekt: Variablenwert ändern",
-        "description": "wf_act_change_var_val desc",
+        "description": "Ändert den Wert einer Variable, z. B. setzen, addieren, subtrahieren, multiplizieren oder teilen.",
         "adurl": "",
         "offerid": 1000016452,
         "buyout": true,
@@ -697798,7 +697798,7 @@
           "color": []
         },
         "name": "WIRED Filter: User mit der höchsten/niedrigsten Variable",
-        "description": "wf_xtra_filter_users_by_var desc",
+        "description": "Behält nur die User mit dem höchsten oder niedrigsten Wert der ausgewählten Variable.",
         "adurl": "",
         "offerid": 1000016453,
         "buyout": true,
@@ -697826,8 +697826,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Variable: Kontext Variable",
-        "description": "wf_var_context desc",
+        "name": "WIRED Variable: Kontext-Variable",
+        "description": "Eine Variable, die nur während der Ausführung eines Wired-Ablaufs gilt.",
         "adurl": "",
         "offerid": 1000016454,
         "buyout": true,
@@ -697856,7 +697856,7 @@
           "color": []
         },
         "name": "WIRED Variable: User-Variable",
-        "description": "wf_var_user desc",
+        "description": "Legt eine Variable an, die Usern gegeben werden kann.",
         "adurl": "",
         "offerid": 1000016455,
         "buyout": true,
@@ -697884,8 +697884,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "Variablen Add-On: Text-Verknüpfung",
-        "description": "wf_xtra_var_text_connector desc",
+        "name": "Variablen Extra: Text-Verknüpfung",
+        "description": "Verknüpft Zahlenwerte einer Variable mit Texten, die in Nachrichten angezeigt werden.",
         "adurl": "",
         "offerid": 1000016456,
         "buyout": true,
@@ -697914,7 +697914,7 @@
           "color": []
         },
         "name": "WIRED Bedingung: Variablenalter",
-        "description": "wf_cnd_var_age_match desc",
+        "description": "Auslösen ist erlaubt, wenn die Variable seit der eingestellten Zeit vergeben oder geändert ist.",
         "adurl": "",
         "offerid": 1000016457,
         "buyout": true,
@@ -697942,8 +697942,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Text-Add-on: variabler Platzhalter",
-        "description": "wf_xtra_text_output_variable desc",
+        "name": "WIRED Text-Extra: Variable ausgeben",
+        "description": "Ersetzt einen Platzhalter in Wired-Texten durch den Wert einer Variable.",
         "adurl": "",
         "offerid": 1000016458,
         "buyout": true,
@@ -697972,7 +697972,7 @@
           "color": []
         },
         "name": "WIRED Variable: Möbel-Variable",
-        "description": "wf_var_furni desc",
+        "description": "Legt eine Variable an, die Möbeln gegeben werden kann.",
         "adurl": "",
         "offerid": 1000016459,
         "buyout": true,
@@ -698001,7 +698001,7 @@
           "color": []
         },
         "name": "WIRED Effekt: Variable geben",
-        "description": "wf_act_give_var desc",
+        "description": "Gibt dem User, Möbel oder Raum die ausgewählte Variable mit einem Startwert.",
         "adurl": "",
         "offerid": 1000016460,
         "buyout": true,
@@ -698029,8 +698029,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Effekt: Benutzer bewegen und drehen",
-        "description": "wf_act_move_rotate_user desc",
+        "name": "WIRED Effekt: User bewegen und drehen",
+        "description": "Bewegt den User in die eingestellte Richtung und dreht ihn.",
         "adurl": "",
         "offerid": 1000016461,
         "buyout": true,
@@ -698059,7 +698059,7 @@
           "color": []
         },
         "name": "WIRED Effekt: Variable entfernen",
-        "description": "wf_act_remove_var desc",
+        "description": "Entfernt die ausgewählte Variable vom User, Möbel oder Raum.",
         "adurl": "",
         "offerid": 1000016462,
         "buyout": true,
@@ -698087,8 +698087,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Effekt: Benutzer zu Möbel bewegen",
-        "description": "wf_act_user_to_furni desc",
+        "name": "WIRED Effekt: User zu Möbel bewegen",
+        "description": "Lässt den User zu einem der ausgewählten Möbel laufen oder setzt ihn direkt dorthin.",
         "adurl": "",
         "offerid": 1000016463,
         "buyout": true,
@@ -698116,8 +698116,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Text-Add-on: Benutzername-Platzhalter",
-        "description": "wf_xtra_text_output_username desc",
+        "name": "WIRED Text-Extra: Usernamen ausgeben",
+        "description": "Ersetzt einen Platzhalter in Wired-Texten durch den Namen des Users.",
         "adurl": "",
         "offerid": 1000016464,
         "buyout": true,
@@ -698146,7 +698146,7 @@
           "color": []
         },
         "name": "WIRED Selektor: Fernauswahl",
-        "description": "wf_slc_remote desc",
+        "description": "Übernimmt die Auswahl eines anderen Wired-Stapels.",
         "adurl": "",
         "offerid": 1000016465,
         "buyout": true,
@@ -698174,8 +698174,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Negative Bedingung: hat KEINE Variable",
-        "description": "wf_cnd_neg_has_var desc",
+        "name": "WIRED Negative Bedingung: Hat KEINE Variable",
+        "description": "Auslösen ist erlaubt, wenn der User oder das Möbel die ausgewählte Variable NICHT hat.",
         "adurl": "",
         "offerid": 1000016466,
         "buyout": true,
@@ -698203,8 +698203,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Text-Add-on: variabler Fänger",
-        "description": "wf_xtra_text_input_variable desc",
+        "name": "WIRED Text-Extra: Variable erfassen",
+        "description": "Liest eine Zahl aus dem, was ein User sagt, und speichert sie in einer Variable.",
         "adurl": "",
         "offerid": 1000016467,
         "buyout": true,
@@ -698233,7 +698233,7 @@
           "color": []
         },
         "name": "WIRED Selektor: User mit Variable",
-        "description": "wf_slc_users_with_var desc",
+        "description": "Wählt alle User aus, die die ausgewählte Variable haben.",
         "adurl": "",
         "offerid": 1000016468,
         "buyout": true,
@@ -698261,8 +698261,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Bedingung: hat Variable",
-        "description": "wf_cnd_has_var desc",
+        "name": "WIRED Bedingung: Hat Variable",
+        "description": "Auslösen ist erlaubt, wenn der User oder das Möbel die ausgewählte Variable hat.",
         "adurl": "",
         "offerid": 1000016469,
         "buyout": true,
@@ -698290,8 +698290,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Variable: aus einem anderen Raum",
-        "description": "wf_var_reference desc",
+        "name": "WIRED Variable: Aus einem anderen Raum",
+        "description": "Verwendet eine Variable aus einem verbundenen Raum.",
         "adurl": "",
         "offerid": 1000016470,
         "buyout": true,
@@ -698319,8 +698319,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Add-on: Ausführung in Reihenfolge",
-        "description": "wf_xtra_exec_in_order desc",
+        "name": "WIRED Extra: Ausführung in Reihenfolge",
+        "description": "Führt die Effekte dieses Stapels nacheinander von unten nach oben aus.",
         "adurl": "",
         "offerid": 1000016471,
         "buyout": true,
@@ -698349,7 +698349,7 @@
           "color": []
         },
         "name": "WIRED Variable: Globale Variable",
-        "description": "wf_var_room desc",
+        "description": "Legt eine Variable an, die für den ganzen Raum gilt.",
         "adurl": "",
         "offerid": 1000016472,
         "buyout": true,
@@ -747699,8 +747699,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED-Effekt: in einen Raum teleportieren",
-        "description": "wf_act_teleport_to_room desc",
+        "name": "WIRED Effekt: Raumteleportation",
+        "description": "Teleportiert den User in den eingestellten Raum.",
         "adurl": "",
         "offerid": 1000018216,
         "buyout": true,
@@ -747728,8 +747728,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Raum-Linker",
-        "description": "wf_room_linker desc",
+        "name": "WIRED Raum-Verlinker",
+        "description": "Verbindet diesen Raum mit anderen Räumen, damit sie Variablen und Signale austauschen können.",
         "adurl": "",
         "offerid": 1000018217,
         "buyout": true,
@@ -753383,8 +753383,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "Wired Variable: Quest",
-        "description": "wf_var_quest desc",
+        "name": "WIRED Variable: Quest",
+        "description": "Eine Variable für Quests, mit der Aufgaben und Fortschritt von Usern gespeichert werden.",
         "adurl": "",
         "offerid": 1000018418,
         "buyout": true,
@@ -753413,7 +753413,7 @@
           "color": []
         },
         "name": "WIRED Auslöser: User klickt auf User",
-        "description": "wf_trg_click_user desc",
+        "description": "Effekte werden ausgelöst, wenn ein User auf einen anderen User klickt.",
         "adurl": "",
         "offerid": 1000018419,
         "buyout": true,
@@ -753441,8 +753441,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "Wired Variable: Quest-Kette",
-        "description": "wf_var_quest_chain desc",
+        "name": "WIRED Variable: Quest-Kette",
+        "description": "Verbindet mehrere Quests zu einer Kette, die nacheinander erledigt wird.",
         "adurl": "",
         "offerid": 1000018420,
         "buyout": true,
@@ -755384,8 +755384,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "Variable Add-on: Zeit-Nutzen",
-        "description": "wf_xtra_var_time_util desc",
+        "name": "Variablen Extra: Zeit-Verknüpfung",
+        "description": "Erlaubt Zeitwerte wie Datum und Uhrzeit für Variablen zu verwenden.",
         "adurl": "",
         "offerid": 1000018487,
         "buyout": true,
@@ -755413,8 +755413,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "Variable Add-on: Level-up System",
-        "description": "wf_xtra_var_lvlup_system desc",
+        "name": "Variablen Extra: Levelsystem",
+        "description": "Rechnet den Wert einer Variable in Level und Fortschritt um.",
         "adurl": "",
         "offerid": 1000018488,
         "buyout": true,
@@ -755443,7 +755443,7 @@
           "color": []
         },
         "name": "WIRED Variable: Echo",
-        "description": "wf_var_echo desc",
+        "description": "Spiegelt den Wert einer anderen Variable.",
         "adurl": "",
         "offerid": 1000018489,
         "buyout": true,
@@ -784457,7 +784457,7 @@
           "color": []
         },
         "name": "WIRED Negativer Effekt: Protokollieren",
-        "description": "wf_act_neg_log desc",
+        "description": "Schreibt einen Eintrag in das Wired-Protokoll, wenn die Bedingungen des Stapels NICHT erfüllt sind.",
         "adurl": "",
         "offerid": 1000019538,
         "buyout": true,
@@ -784486,7 +784486,7 @@
           "color": []
         },
         "name": "WIRED Effekt: Protokollieren",
-        "description": "wf_act_log desc",
+        "description": "Schreibt einen Eintrag in das Wired-Protokoll des Raums.",
         "adurl": "",
         "offerid": 1000019539,
         "buyout": true,
@@ -788549,7 +788549,7 @@
           "color": []
         },
         "name": "Alter WIRED Effekt: Möbelzustände umschalten",
-        "description": "wf_ltdproto_act_toggle_state desc",
+        "description": "Ein Prototyp des ersten Wired-Effekts. Ändert den Zustand der ausgewählten Möbel.",
         "adurl": "",
         "offerid": 1000019686,
         "buyout": true,
@@ -788578,7 +788578,7 @@
           "color": []
         },
         "name": "Alte WIRED Pyramide",
-        "description": "wf_proto_pyramid desc",
+        "description": "Ein Prototyp der Pyramide des Grauens. Mal auf, mal zu.",
         "adurl": "",
         "offerid": 1000019687,
         "buyout": true,
@@ -788607,7 +788607,7 @@
           "color": []
         },
         "name": "Alter WIRED Auslöser: Zum programmierten Zeitpunkt",
-        "description": "wf_proto_trg_at_given_time desc",
+        "description": "Ein Prototyp des ersten Wired-Auslösers. Löst nach der eingestellten Zeit aus.",
         "adurl": "",
         "offerid": 1000019688,
         "buyout": true,
@@ -788636,7 +788636,7 @@
           "color": []
         },
         "name": "Alte WIRED Bedingung: Auslösender HuBBa steht auf Möbelstück",
-        "description": "wf_proto_cnd_trggrer_on_frn desc",
+        "description": "Ein Prototyp der ersten Wired-Bedingung.",
         "adurl": "",
         "offerid": 1000019689,
         "buyout": true,
@@ -792938,7 +792938,7 @@
           "color": []
         },
         "name": "Grüne Spielfigur",
-        "description": "wf_token3 desc",
+        "description": "Eine Spielfigur für deine Brett- und Wired-Spiele.",
         "adurl": "",
         "offerid": 1000019839,
         "buyout": true,
@@ -792967,7 +792967,7 @@
           "color": []
         },
         "name": "Pfeil-Button",
-        "description": "wf_button_arrow desc",
+        "description": "Ein Knopf, der beim Drücken Wired auslösen kann.",
         "adurl": "",
         "offerid": 1000019840,
         "buyout": true,
@@ -792996,7 +792996,7 @@
           "color": []
         },
         "name": "Gelber Button",
-        "description": "wf_button_yellow desc",
+        "description": "Ein Knopf, der beim Drücken Wired auslösen kann.",
         "adurl": "",
         "offerid": 1000019841,
         "buyout": true,
@@ -793025,7 +793025,7 @@
           "color": []
         },
         "name": "Blauer Teamzähler",
-        "description": "wf_teammeter2 desc",
+        "description": "Zeigt den Fortschritt des blauen Teams an.",
         "adurl": "",
         "offerid": 1000019842,
         "buyout": true,
@@ -793054,7 +793054,7 @@
           "color": []
         },
         "name": "Pfeilplatte",
-        "description": "wf_arrowplate_8dir desc",
+        "description": "Eine Pfeilplatte, die in 8 Richtungen zeigen kann.",
         "adurl": "",
         "offerid": 1000019843,
         "buyout": true,
@@ -793083,7 +793083,7 @@
           "color": []
         },
         "name": "Grüner Teamzähler",
-        "description": "wf_teammeter4 desc",
+        "description": "Zeigt den Fortschritt des grünen Teams an.",
         "adurl": "",
         "offerid": 1000019844,
         "buyout": true,
@@ -793112,7 +793112,7 @@
           "color": []
         },
         "name": "Dunkler Holz-Spielstein",
-        "description": "wf_token5 desc",
+        "description": "Ein Spielstein für deine Brett- und Wired-Spiele.",
         "adurl": "",
         "offerid": 1000019845,
         "buyout": true,
@@ -793141,7 +793141,7 @@
           "color": []
         },
         "name": "Team-Viertelfarbfliese",
-        "description": "wf_teamcolorquarter desc",
+        "description": "Eine Fliese, deren vier Viertel die Teamfarben annehmen können.",
         "adurl": "",
         "offerid": 1000019846,
         "buyout": true,
@@ -793170,7 +793170,7 @@
           "color": []
         },
         "name": "Gelber Teamzähler",
-        "description": "wf_teammeter1 desc",
+        "description": "Zeigt den Fortschritt des gelben Teams an.",
         "adurl": "",
         "offerid": 1000019847,
         "buyout": true,
@@ -793199,7 +793199,7 @@
           "color": []
         },
         "name": "Heller Holz-Spielstein",
-        "description": "wf_token7 desc",
+        "description": "Ein Spielstein für deine Brett- und Wired-Spiele.",
         "adurl": "",
         "offerid": 1000019848,
         "buyout": true,
@@ -793228,7 +793228,7 @@
           "color": []
         },
         "name": "Mittelheller Holz-Spielstein",
-        "description": "wf_token6 desc",
+        "description": "Ein Spielstein für deine Brett- und Wired-Spiele.",
         "adurl": "",
         "offerid": 1000019849,
         "buyout": true,
@@ -793257,7 +793257,7 @@
           "color": []
         },
         "name": "Button",
-        "description": "wf_button desc",
+        "description": "Ein Knopf, der beim Drücken Wired auslösen kann.",
         "adurl": "",
         "offerid": 1000019850,
         "buyout": true,
@@ -793286,7 +793286,7 @@
           "color": []
         },
         "name": "Team-Farbfliese",
-        "description": "wf_teamcolortile desc",
+        "description": "Eine Fliese, die die Farbe eines Teams annehmen kann.",
         "adurl": "",
         "offerid": 1000019851,
         "buyout": true,
@@ -793315,7 +793315,7 @@
           "color": []
         },
         "name": "Grüner Spielstein",
-        "description": "wf_token10 desc",
+        "description": "Ein Spielstein für deine Brett- und Wired-Spiele.",
         "adurl": "",
         "offerid": 1000019852,
         "buyout": true,
@@ -793344,7 +793344,7 @@
           "color": []
         },
         "name": "Zahlen-Anzeigetafel",
-        "description": "wf_numberscreen desc",
+        "description": "Eine Anzeigetafel, die Zahlen anzeigen kann.",
         "adurl": "",
         "offerid": 1000019853,
         "buyout": true,
@@ -793373,7 +793373,7 @@
           "color": []
         },
         "name": "Kippschalter",
-        "description": "wf_toggle desc",
+        "description": "Ein Schalter, der zwischen an und aus umgelegt werden kann.",
         "adurl": "",
         "offerid": 1000019854,
         "buyout": true,
@@ -793402,7 +793402,7 @@
           "color": []
         },
         "name": "Roter Button",
-        "description": "wf_button_red desc",
+        "description": "Ein Knopf, der beim Drücken Wired auslösen kann.",
         "adurl": "",
         "offerid": 1000019855,
         "buyout": true,
@@ -793431,7 +793431,7 @@
           "color": []
         },
         "name": "Blauer Spielstein",
-        "description": "wf_token11 desc",
+        "description": "Ein Spielstein für deine Brett- und Wired-Spiele.",
         "adurl": "",
         "offerid": 1000019856,
         "buyout": true,
@@ -793460,7 +793460,7 @@
           "color": []
         },
         "name": "Analoger Zähler",
-        "description": "wf_vu desc",
+        "description": "Eine Zeigeranzeige mit mehreren Stufen.",
         "adurl": "",
         "offerid": 1000019857,
         "buyout": true,
@@ -793489,7 +793489,7 @@
           "color": []
         },
         "name": "Blauer Button",
-        "description": "wf_button_blue desc",
+        "description": "Ein Knopf, der beim Drücken Wired auslösen kann.",
         "adurl": "",
         "offerid": 1000019858,
         "buyout": true,
@@ -793518,7 +793518,7 @@
           "color": []
         },
         "name": "Gelbe Spielfigur",
-        "description": "wf_token2 desc",
+        "description": "Eine Spielfigur für deine Brett- und Wired-Spiele.",
         "adurl": "",
         "offerid": 1000019859,
         "buyout": true,
@@ -793547,7 +793547,7 @@
           "color": []
         },
         "name": "Kreuz-Button",
-        "description": "wf_button_x desc",
+        "description": "Ein Knopf, der beim Drücken Wired auslösen kann.",
         "adurl": "",
         "offerid": 1000019860,
         "buyout": true,
@@ -793576,7 +793576,7 @@
           "color": []
         },
         "name": "Gelber Spielstein",
-        "description": "wf_token9 desc",
+        "description": "Ein Spielstein für deine Brett- und Wired-Spiele.",
         "adurl": "",
         "offerid": 1000019861,
         "buyout": true,
@@ -793605,7 +793605,7 @@
           "color": []
         },
         "name": "Roter Spielstein",
-        "description": "wf_token8 desc",
+        "description": "Ein Spielstein für deine Brett- und Wired-Spiele.",
         "adurl": "",
         "offerid": 1000019862,
         "buyout": true,
@@ -793634,7 +793634,7 @@
           "color": []
         },
         "name": "Grüner Button",
-        "description": "wf_button_green desc",
+        "description": "Ein Knopf, der beim Drücken Wired auslösen kann.",
         "adurl": "",
         "offerid": 1000019863,
         "buyout": true,
@@ -793663,7 +793663,7 @@
           "color": []
         },
         "name": "Drehregler",
-        "description": "wf_knob desc",
+        "description": "Ein Regler, der in mehrere Stufen gedreht werden kann.",
         "adurl": "",
         "offerid": 1000019864,
         "buyout": true,
@@ -793692,7 +793692,7 @@
           "color": []
         },
         "name": "Blaue Spielfigur",
-        "description": "wf_token4 desc",
+        "description": "Eine Spielfigur für deine Brett- und Wired-Spiele.",
         "adurl": "",
         "offerid": 1000019865,
         "buyout": true,
@@ -793721,7 +793721,7 @@
           "color": []
         },
         "name": "Roter Teamzähler",
-        "description": "wf_teammeter3 desc",
+        "description": "Zeigt den Fortschritt des roten Teams an.",
         "adurl": "",
         "offerid": 1000019866,
         "buyout": true,
@@ -793750,7 +793750,7 @@
           "color": []
         },
         "name": "Rote Spielfigur",
-        "description": "wf_token1 desc",
+        "description": "Eine Spielfigur für deine Brett- und Wired-Spiele.",
         "adurl": "",
         "offerid": 1000019867,
         "buyout": true,
@@ -793779,7 +793779,7 @@
           "color": []
         },
         "name": "Schieberegler",
-        "description": "wf_slider desc",
+        "description": "Ein Regler, der in mehrere Stufen geschoben werden kann.",
         "adurl": "",
         "offerid": 1000019868,
         "buyout": true,
@@ -796032,8 +796032,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Glastür (weiß)",
-        "description": "wf_d_glassdoor_white desc",
+        "name": "Weiße Glastür",
+        "description": "Geht nach oben oder unten",
         "adurl": "",
         "offerid": 1000019945,
         "buyout": true,
@@ -796148,8 +796148,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Glastür (schwarz)",
-        "description": "wf_d_glassdoor_black desc",
+        "name": "Schwarze Glastür",
+        "description": "Geht nach oben oder unten",
         "adurl": "",
         "offerid": 1000019949,
         "buyout": true,
@@ -799339,7 +799339,7 @@
           "color": []
         },
         "name": "Bildschirmtrenner",
-        "description": "wf_screenseparator desc",
+        "description": "Eine Trennleiste, um Anzeigen und Bildschirme abzugrenzen.",
         "adurl": "",
         "offerid": 1000020060,
         "buyout": true,
@@ -822948,7 +822948,7 @@
           "color": []
         },
         "name": "WIRED-Effekt: Zahlung stornieren",
-        "description": "wf_act_cancel_transaction desc",
+        "description": "Bricht die laufende Zahlung oder den laufenden Tausch des Users ab.",
         "adurl": "",
         "offerid": 1000020879,
         "buyout": true,
@@ -822977,7 +822977,7 @@
           "color": []
         },
         "name": "WIRED Effekt: Gibt Währung aus der Truhe",
-        "description": "wf_act_give_currency desc",
+        "description": "Gibt dem User Taler aus der ausgewählten Talertruhe.",
         "adurl": "",
         "offerid": 1000020880,
         "buyout": true,
@@ -823006,7 +823006,7 @@
           "color": []
         },
         "name": "WIRED Effekt: Gibt Möbel aus der Truhe",
-        "description": "wf_act_give_furni desc",
+        "description": "Gibt dem User Möbel aus der ausgewählten Möbeltruhe.",
         "adurl": "",
         "offerid": 1000020881,
         "buyout": true,
@@ -823035,7 +823035,7 @@
           "color": []
         },
         "name": "WIRED-Effekt: Zahlung einleiten",
-        "description": "wf_act_init_transaction desc",
+        "description": "Startet für den User eine Zahlung oder einen Tausch nach dem ausgewählten Vertrag.",
         "adurl": "",
         "offerid": 1000020882,
         "buyout": true,
@@ -823064,7 +823064,7 @@
           "color": []
         },
         "name": "WIRED Bedingung: Truhe enthält Möbeltyp",
-        "description": "wf_cnd_chest_has_item_type desc",
+        "description": "Auslösen ist erlaubt, wenn die ausgewählte Truhe Möbel des eingestellten Typs enthält.",
         "adurl": "",
         "offerid": 1000020883,
         "buyout": true,
@@ -823093,7 +823093,7 @@
           "color": []
         },
         "name": "WIRED Bedingung: Truhe hat X Items",
-        "description": "wf_cnd_chest_has_items desc",
+        "description": "Auslösen ist erlaubt, wenn die Anzahl der Items in der ausgewählten Truhe dem eingestellten Wert entspricht.",
         "adurl": "",
         "offerid": 1000020884,
         "buyout": true,
@@ -823122,7 +823122,7 @@
           "color": []
         },
         "name": "WIRED-Vertrag: Zahlungsvertrag",
-        "description": "wf_contract_payment desc",
+        "description": "Legt fest, was ein User bei einer Zahlung bezahlen muss.",
         "adurl": "",
         "offerid": 1000020885,
         "buyout": true,
@@ -823151,7 +823151,7 @@
           "color": []
         },
         "name": "WIRED-Vertrag: Belohnungsvertrag",
-        "description": "wf_contract_reward desc",
+        "description": "Legt fest, was ein User als Belohnung bekommt.",
         "adurl": "",
         "offerid": 1000020886,
         "buyout": true,
@@ -823180,7 +823180,7 @@
           "color": []
         },
         "name": "WIRED-Vertrag: Tauschvertrag",
-        "description": "wf_contract_trade desc",
+        "description": "Legt fest, was ein User bei einem Tausch gibt und bekommt.",
         "adurl": "",
         "offerid": 1000020887,
         "buyout": true,
@@ -823209,7 +823209,7 @@
           "color": []
         },
         "name": "Talertruhe",
-        "description": "wf_storage_coins1 desc",
+        "description": "Bewahrt Taler für Wired-Zahlungen und Belohnungen auf.",
         "adurl": "",
         "offerid": 1000020888,
         "buyout": true,
@@ -823238,7 +823238,7 @@
           "color": []
         },
         "name": "Talertruhe",
-        "description": "wf_storage_coins2 desc",
+        "description": "Bewahrt Taler für Wired-Zahlungen und Belohnungen auf.",
         "adurl": "",
         "offerid": 1000020889,
         "buyout": true,
@@ -823267,7 +823267,7 @@
           "color": []
         },
         "name": "Möbeltruhe",
-        "description": "wf_storage_furni1 desc",
+        "description": "Bewahrt Möbel für Wired-Tauschgeschäfte und Belohnungen auf.",
         "adurl": "",
         "offerid": 1000020890,
         "buyout": true,
@@ -823296,7 +823296,7 @@
           "color": []
         },
         "name": "Möbeltruhe",
-        "description": "wf_storage_furni2 desc",
+        "description": "Bewahrt Möbel für Wired-Tauschgeschäfte und Belohnungen auf.",
         "adurl": "",
         "offerid": 1000020891,
         "buyout": true,
@@ -823325,7 +823325,7 @@
           "color": []
         },
         "name": "Starter-Möbeltruhe",
-        "description": "wf_storage_furni_starter desc",
+        "description": "Eine kleine Truhe für Möbel, die über Wired vergeben werden.",
         "adurl": "",
         "offerid": 1000020892,
         "buyout": true,
@@ -823354,7 +823354,7 @@
           "color": []
         },
         "name": "WIRED-Auslöser: Transaktion abgeschlossen",
-        "description": "wf_trg_transaction_complete desc",
+        "description": "Effekte werden ausgelöst, wenn eine Zahlung oder ein Tausch über einen Vertrag erfolgreich abgeschlossen wurde.",
         "adurl": "",
         "offerid": 1000020893,
         "buyout": true,
@@ -823383,7 +823383,7 @@
           "color": []
         },
         "name": "WIRED-Auslöser: Transaktion fehlgeschlagen",
-        "description": "wf_trg_transaction_fail desc",
+        "description": "Effekte werden ausgelöst, wenn eine Zahlung oder ein Tausch über einen Vertrag fehlschlägt oder abgebrochen wird.",
         "adurl": "",
         "offerid": 1000020894,
         "buyout": true,
@@ -823412,7 +823412,7 @@
           "color": []
         },
         "name": "WIRED Add-on: Flexibler Vertrag",
-        "description": "wf_xtra_custom_contract desc",
+        "description": "Erlaubt einen Vertrag mit frei einstellbaren Bedingungen.",
         "adurl": "",
         "offerid": 1000020895,
         "buyout": true,
@@ -823441,7 +823441,7 @@
           "color": []
         },
         "name": "WIRED Scanner Add-on: Truhen-Möbel vom Typ",
-        "description": "wf_xtra_scan_chest_furni_by_type desc",
+        "description": "Durchsucht die ausgewählte Truhe nach Möbeln des eingestellten Typs.",
         "adurl": "",
         "offerid": 1000020896,
         "buyout": true,
@@ -823469,8 +823469,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Text Add-on: Möbelname Placeholder",
-        "description": "wf_xtra_text_output_furni_name desc",
+        "name": "WIRED Text-Extra: Möbelname ausgeben",
+        "description": "Ersetzt einen Platzhalter in Wired-Texten durch den Namen eines Möbels.",
         "adurl": "",
         "offerid": 1000020897,
         "buyout": true,
@@ -829879,7 +829879,7 @@
           "color": []
         },
         "name": "WIRED-Effekt: Klickeinstellungen festlegen",
-        "description": "wf_act_click_conf desc",
+        "description": "Legt fest, wie Klicks auf die ausgewählten Möbel oder User im Raum behandelt werden.",
         "adurl": "",
         "offerid": 1000021115,
         "buyout": true,
@@ -829908,7 +829908,7 @@
           "color": []
         },
         "name": "WIRED Extra: Bewegungskurve",
-        "description": "wf_xtra_mov_curve desc",
+        "description": "Lässt Möbel aus diesem Stapel auf einer Kurve statt auf gerader Linie fliegen.",
         "adurl": "",
         "offerid": 1000021116,
         "buyout": true,
@@ -829937,7 +829937,7 @@
           "color": []
         },
         "name": "WIRED Add-on: Projektil",
-        "description": "wf_xtra_rotate_to_dir desc",
+        "description": "Dreht bewegte Möbel aus diesem Stapel in ihre Bewegungsrichtung, wie ein Projektil.",
         "adurl": "",
         "offerid": 1000021117,
         "buyout": true,
@@ -835244,7 +835244,7 @@
           "color": []
         },
         "name": "WIRED-Effekt: Möbel als Gruppe bewegen",
-        "description": "wf_act_move_furni_as_group desc",
+        "description": "Bewegt die ausgewählten Möbel gemeinsam als Gruppe, ohne dass sie sich gegenseitig blockieren.",
         "adurl": "",
         "offerid": 1000021300,
         "buyout": true,
@@ -835272,8 +835272,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "Wired-Effekt: Temporäres Möbel platzieren",
-        "description": "wf_act_place_furni desc",
+        "name": "WIRED-Effekt: Temporäres Möbel platzieren",
+        "description": "Platziert eine temporäre Kopie eines Möbels im Raum.",
         "adurl": "",
         "offerid": 1000021301,
         "buyout": true,
@@ -835301,8 +835301,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "Wired-Effekt: Temporäres Möbel entfernen",
-        "description": "wf_act_remove_furni desc",
+        "name": "WIRED-Effekt: Temporäres Möbel entfernen",
+        "description": "Entfernt temporär platzierte Möbel wieder aus dem Raum.",
         "adurl": "",
         "offerid": 1000021302,
         "buyout": true,
@@ -851744,8 +851744,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "Variable Global Add-on: Web API",
-        "description": "wf_xtra_var_web_api desc",
+        "name": "Variablen Extra: Web API",
+        "description": "Macht Variablen dieses Raums über eine Web-Schnittstelle von außen lesbar und änderbar.",
         "adurl": "",
         "offerid": 1000021815,
         "buyout": true,
@@ -851976,8 +851976,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "Fire Gate",
-        "description": "wf_fx_firegate desc",
+        "name": "Flammentor",
+        "description": "Ein Tor aus Flammen, das sich mit Wired an- und ausschalten lässt.",
         "adurl": "",
         "offerid": 1000021823,
         "buyout": true,
@@ -852006,7 +852006,7 @@
           "color": []
         },
         "name": "Variable FX: Boss Gesundheitsleiste",
-        "description": "wf_xtra_varfx_boss desc",
+        "description": "Zeigt den Wert einer Variable als Boss-Lebensleiste an.",
         "adurl": "",
         "offerid": 1000021824,
         "buyout": true,
@@ -852035,7 +852035,7 @@
           "color": []
         },
         "name": "Variable FX: Gesundheitspunkte",
-        "description": "wf_xtra_varfx_hp desc",
+        "description": "Zeigt den Wert einer Variable als Lebenspunkte über dem User an.",
         "adurl": "",
         "offerid": 1000021825,
         "buyout": true,
@@ -852064,7 +852064,7 @@
           "color": []
         },
         "name": "Variable FX: Levelling-Fortschritt",
-        "description": "wf_xtra_varfx_levelling desc",
+        "description": "Zeigt Level und Fortschritt einer Variable an.",
         "adurl": "",
         "offerid": 1000021826,
         "buyout": true,
@@ -852093,7 +852093,7 @@
           "color": []
         },
         "name": "Variable FX: Nummern-Anzeige",
-        "description": "wf_xtra_varfx_number desc",
+        "description": "Zeigt den Wert einer Variable als Zahl an.",
         "adurl": "",
         "offerid": 1000021827,
         "buyout": true,
@@ -852122,7 +852122,7 @@
           "color": []
         },
         "name": "Variable FX: Fortschrittsbalken",
-        "description": "wf_xtra_varfx_prog desc",
+        "description": "Zeigt den Wert einer Variable als Fortschrittsbalken an.",
         "adurl": "",
         "offerid": 1000021828,
         "buyout": true,
@@ -852151,7 +852151,7 @@
           "color": []
         },
         "name": "Variable FX: Status-Balken",
-        "description": "wf_xtra_varfx_status desc",
+        "description": "Zeigt den Wert einer Variable als Statusbalken an.",
         "adurl": "",
         "offerid": 1000021829,
         "buyout": true,
@@ -861082,8 +861082,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "Conf Chooser Disable",
-        "description": "",
+        "name": ":chooser-Deaktivierer",
+        "description": "Schaltet den Befehl :chooser in diesem Raum aus.",
         "adurl": "",
         "offerid": 1000022149,
         "buyout": true,
@@ -861111,8 +861111,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "Conf Kickwars Enable",
-        "description": "",
+        "name": "Kickwars-Aktivator",
+        "description": "Schaltet Kickwars in diesem Raum ein.",
         "adurl": "",
         "offerid": 1000022150,
         "buyout": true,
@@ -861141,7 +861141,7 @@
           "color": []
         },
         "name": "WIRED Effekt: Erfolgsfortschritt",
-        "description": "",
+        "description": "Erhöht den Fortschritt eines Raum-Erfolgs für den User.",
         "adurl": "",
         "offerid": 1000022151,
         "buyout": true,
@@ -861169,8 +861169,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Effekt: Link-Datenframe senden",
-        "description": "Sendet Schlüssel-Wert-Daten über die ausgewählten WIRED Links.",
+        "name": "WIRED-Effekt: Link-Datenframe senden",
+        "description": "Sendet Variablenwerte als Datenframe über die ausgewählten WIRED-Links in verbundene Räume.",
         "adurl": "",
         "offerid": 1000022152,
         "buyout": true,
@@ -861198,8 +861198,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Effekt: Link-Nachricht senden",
-        "description": "Sendet eine Nachricht über die ausgewählten WIRED Links.",
+        "name": "WIRED-Effekt: Link-Nachricht senden",
+        "description": "Sendet eine Nachricht über die ausgewählten WIRED-Links in verbundene Räume.",
         "adurl": "",
         "offerid": 1000022153,
         "buyout": true,
@@ -861227,8 +861227,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED-Effekt: Möbelhervorhebung festlegen",
-        "description": "",
+        "name": "WIRED-Effekt: Hervorhebung festlegen",
+        "description": "Hebt die ausgewählten Möbel farbig hervor oder entfernt die Hervorhebung.",
         "adurl": "",
         "offerid": 1000022154,
         "buyout": true,
@@ -861256,8 +861256,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED-Effekt: Möbeltransparenz festlegen",
-        "description": "",
+        "name": "WIRED-Effekt: Sichtbarkeit festlegen",
+        "description": "Macht die ausgewählten Möbel sichtbar, halbtransparent oder unsichtbar.",
         "adurl": "",
         "offerid": 1000022155,
         "buyout": true,
@@ -861286,7 +861286,7 @@
           "color": []
         },
         "name": "WIRED-Beschriftung",
-        "description": "",
+        "description": "Ein Schild, um Wired-Stapel und Bereiche im Raum zu beschriften.",
         "adurl": "",
         "offerid": 1000022156,
         "buyout": true,
@@ -861314,8 +861314,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Link",
-        "description": "Verbindet Wired-Stapel über Räume hinweg: Netzwerk wählen per Doppelklick.",
+        "name": "WIRED-Link",
+        "description": "Verbindet diesen Raum mit einem anderen Raum, um Nachrichten und Datenframes zu senden und zu empfangen.",
         "adurl": "",
         "offerid": 1000022157,
         "buyout": true,
@@ -861343,8 +861343,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Auslöser: Link-Datenframe empfangen",
-        "description": "Wird ausgelöst, wenn ein ausgewählter WIRED Link einen Datenframe empfängt.",
+        "name": "WIRED-Auslöser: Link-Datenframe empfangen",
+        "description": "Effekte werden ausgelöst, wenn über einen WIRED-Link ein Datenframe aus einem verbundenen Raum ankommt.",
         "adurl": "",
         "offerid": 1000022158,
         "buyout": true,
@@ -861372,8 +861372,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Auslöser: Link-Nachricht empfangen",
-        "description": "Wird ausgelöst, wenn ein ausgewählter WIRED Link eine Nachricht empfängt.",
+        "name": "WIRED-Auslöser: Link-Nachricht empfangen",
+        "description": "Effekte werden ausgelöst, wenn über einen WIRED-Link eine Nachricht aus einem verbundenen Raum ankommt.",
         "adurl": "",
         "offerid": 1000022159,
         "buyout": true,
@@ -861401,8 +861401,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Auslöser: Raum initialisiert",
-        "description": "Wird einmal ausgelöst, wenn der Raum geladen wird – vor allen anderen Auslösern.",
+        "name": "WIRED-Auslöser: Raum initialisiert",
+        "description": "Effekte werden einmal ausgelöst, wenn der Raum geladen wird.",
         "adurl": "",
         "offerid": 1000022160,
         "buyout": true,
@@ -861431,7 +861431,7 @@
           "color": []
         },
         "name": "WIRED Variable: Tagesaufgabe",
-        "description": "",
+        "description": "Eine Variable, die den Fortschritt von Tagesaufgaben speichert und täglich zurückgesetzt wird.",
         "adurl": "",
         "offerid": 1000022161,
         "buyout": true,
@@ -861460,7 +861460,7 @@
           "color": []
         },
         "name": "WIRED Variable: Zeiger-Variable",
-        "description": "",
+        "description": "Verweist auf eine andere Variable und gibt deren Wert weiter.",
         "adurl": "",
         "offerid": 1000022162,
         "buyout": true,
@@ -861488,8 +861488,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Extra: Erfolgs-Aktivator",
-        "description": "",
+        "name": "WIRED Extra: Erfolge aktivieren",
+        "description": "Schaltet Raum-Erfolge frei, die mit „Erfolgsfortschritt“ vergeben werden.",
         "adurl": "",
         "offerid": 1000022163,
         "buyout": true,
@@ -861517,8 +861517,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Add-on: Link-Lautsprecher",
-        "description": "Zeigt empfangene Link-Nachrichten und -Datenframes im Raum an.",
+        "name": "WIRED-Link-Lautsprecher",
+        "description": "Zeigt Nachrichten und Datenframes, die über die ausgewählten WIRED-Links ankommen, als Sprechblase im Raum an.",
         "adurl": "",
         "offerid": 1000022164,
         "buyout": true,
@@ -861547,7 +861547,7 @@
           "color": []
         },
         "name": "Variablen Extra: Importieren",
-        "description": "",
+        "description": "Übernimmt Variablen aus einem verbundenen Raum in diesen Raum.",
         "adurl": "",
         "offerid": 1000022165,
         "buyout": true,
@@ -861576,7 +861576,7 @@
           "color": []
         },
         "name": "Variablen Extra: Rangliste",
-        "description": "",
+        "description": "Zeigt die höchsten oder niedrigsten Werte einer Variable als Rangliste an.",
         "adurl": "",
         "offerid": 1000022166,
         "buyout": true,
@@ -861605,7 +861605,7 @@
           "color": []
         },
         "name": "Variablen Extra: Teilen",
-        "description": "",
+        "description": "Gibt Variablen dieses Raums für verbundene Räume frei.",
         "adurl": "",
         "offerid": 1000022167,
         "buyout": true,
@@ -920952,15 +920952,15 @@
         "id": 1000022663,
         "classname": "wf_act_modify_array",
         "revision": 0,
-        "category": "",
+        "category": "wired",
         "defaultdir": 0,
         "xdim": 1,
         "ydim": 1,
         "partcolors": {
           "color": []
         },
-        "name": "Wf Act Modify Array",
-        "description": "",
+        "name": "WIRED Effekt: Array bearbeiten",
+        "description": "Fügt Einträge an, setzt, entfernt, verschiebt, tauscht oder mischt sie, oder leert das Array.",
         "adurl": "",
         "offerid": 1000025411,
         "buyout": true,
@@ -920970,7 +920970,7 @@
         "excludeddynamic": false,
         "customparams": "",
         "specialtype": 1,
-        "canstandon": false,
+        "canstandon": true,
         "cansiton": false,
         "canlayon": false,
         "furniline": "",
@@ -920981,15 +920981,15 @@
         "id": 1000022664,
         "classname": "wf_cnd_check_array",
         "revision": 0,
-        "category": "",
+        "category": "wired",
         "defaultdir": 0,
         "xdim": 1,
         "ydim": 1,
         "partcolors": {
           "color": []
         },
-        "name": "Wf Cnd Check Array",
-        "description": "",
+        "name": "WIRED Bedingung: Array prüfen",
+        "description": "Prüft den Zustand eines Arrays oder ob seine Einträge die gewählten Bedingungen erfüllen.",
         "adurl": "",
         "offerid": 1000025412,
         "buyout": true,
@@ -920999,7 +920999,7 @@
         "excludeddynamic": false,
         "customparams": "",
         "specialtype": 1,
-        "canstandon": false,
+        "canstandon": true,
         "cansiton": false,
         "canlayon": false,
         "furniline": "",
@@ -921010,15 +921010,15 @@
         "id": 1000022665,
         "classname": "wf_xtra_array_capture_var",
         "revision": 0,
-        "category": "",
+        "category": "wired",
         "defaultdir": 0,
         "xdim": 1,
         "ydim": 1,
         "partcolors": {
           "color": []
         },
-        "name": "Wf Xtra Array Capture Var",
-        "description": "",
+        "name": "Variablen Add-On: Array-Eintrag erfassen",
+        "description": "Erfasst einen Array-Eintrag nach Index oder Suchkriterien und stellt seine Felder als Kontextvariablen bereit.",
         "adurl": "",
         "offerid": 1000025413,
         "buyout": true,
@@ -921028,7 +921028,7 @@
         "excludeddynamic": false,
         "customparams": "",
         "specialtype": 1,
-        "canstandon": false,
+        "canstandon": true,
         "cansiton": false,
         "canlayon": false,
         "furniline": "",
