@@ -550457,7 +550457,8 @@
         "canlayon": false,
         "furniline": "",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "interactiontype": "vendingmachine"
       },
       {
         "id": 61230,
@@ -939933,7 +939934,8 @@
         "specialtype": 1,
         "canstandon": false,
         "cansiton": false,
-        "canlayon": false
+        "canlayon": false,
+        "interactiontype": "vendingmachine_no_sides"
       },
       {
         "id": 2000004477,
@@ -1189806,7 +1189808,8 @@
         "canlayon": false,
         "furniline": "",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "interactiontype": "vendingmachine"
       },
       {
         "id": 2000014493,
@@ -1232596,7 +1232599,8 @@
         "specialtype": 1,
         "canstandon": false,
         "cansiton": false,
-        "canlayon": false
+        "canlayon": false,
+        "interactiontype": "vendingmachine"
       },
       {
         "id": 2000016463,
