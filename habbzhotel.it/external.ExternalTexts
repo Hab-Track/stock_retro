@@ -16496,7 +16496,7 @@
   "inventory.marketplace.make_offer.cancel": "Cancel",
   "inventory.marketplace.make_offer.expiration_info": "La tua offerta sarà visibile agli altri utenti per %time% ore. NOTE: puoi vendere 250 furni alla volta.",
   "inventory.marketplace.make_offer.final_price": "Il prezzo finale includerà la commissione del Mercatino di %commission% Diamante(i), quindi il costo finale sarà di %finalprice%.",
-  "inventory.marketplace.make_offer.max_price": "Maximum price you can set for an offer is %maxprice% Credits.",
+  "inventory.marketplace.make_offer.max_price": "Il prezzo massimo che puoi impostare per l'offerta è di %maxprice% Diamante(i).",
   "inventory.marketplace.make_offer.min_price": "Il prezzo minimo che puoi impostare per l'offerta è di %minprice% Diamante(i).",
   "inventory.marketplace.make_offer.post": "Metti in Vendita",
   "inventory.marketplace.make_offer.price_request": "Prezzo richiesto:",
@@ -29562,7 +29562,7 @@
   "shop.marketplace.highest.price": "Most expensive",
   "shop.marketplace.info": "Buying and selling at marketplace requires trading pass. You can get it from the achievements.",
   "shop.marketplace.invalid.amount": "Please check the amount.",
-  "shop.marketplace.invalid.price": "You can make offers between %minPrice% and %maxPrice% credits. The upper limit depends on your Travelling salesman achievement level.",
+  "shop.marketplace.invalid.price": "Puoi fare offerte comprese tra %minPrice% e %maxPrice% diamanti.",
   "shop.marketplace.item.already.sold": "Sorry, that product is not available at that price anymore. Someone was quicker than you!",
   "shop.marketplace.item.not.tradeable": "This item is not tradeable.",
   "shop.marketplace.least.open": "Least offers",
@@ -32638,5 +32638,6 @@
   "catalog.marketplace.private.load_failed": "Impossibile caricare le offerte. Prova con Aggiorna.",
   "catalog.marketplace.private.send_failed": "Impossibile inviare la richiesta. Riprova.",
   "catalog.marketplace.redeem": "Ritira",
-  "generic.refresh": "Aggiorna"
+  "generic.refresh": "Aggiorna",
+  "inventory.marketplace.confirm_offer.info.multiple": "Stai mettendo in vendita %amount% %furniname% al prezzo di %price% Diamante(i) ciascuno. Se tutti vengono venduti, riceverai %total% Diamante(i)."
 }
