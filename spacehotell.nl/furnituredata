@@ -235143,7 +235143,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Pastel Draak",
+        "name": "Pastelkleurige Draak",
         "description": "",
         "adurl": "",
         "offerid": -1,
@@ -235201,7 +235201,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Gigantische Eierenmand",
+        "name": "Gigantische Eiermand",
         "description": "",
         "adurl": "",
         "offerid": -1,
@@ -778783,6 +778783,72 @@
         "description": "Romantisch..",
         "adurl": "",
         "offerid": 1541858680,
+        "buyout": true,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": true,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 1541858681,
+        "classname": "nft_sc24_floatingduck",
+        "revision": 6969,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": [
+            "#0",
+            "#0",
+            "#0"
+          ]
+        },
+        "name": "Eendenballon",
+        "description": "",
+        "adurl": "",
+        "offerid": 1541858681,
+        "buyout": true,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": true,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 1541858682,
+        "classname": "nft_sc24_nelly",
+        "revision": 6969,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": [
+            "#0",
+            "#0",
+            "#0"
+          ]
+        },
+        "name": "Nelly Knuffel",
+        "description": "",
+        "adurl": "",
+        "offerid": 1541858682,
         "buyout": true,
         "rentofferid": -1,
         "rentbuyout": false,
