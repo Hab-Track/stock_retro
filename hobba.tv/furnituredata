@@ -970943,6 +970943,35 @@
         "furniline": "megaupload",
         "environment": "",
         "rare": false
+      },
+      {
+        "id": 116053,
+        "classname": "fball_rebug_inverno",
+        "revision": 49500,
+        "category": "unknown",
+        "defaultdir": 2,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Balón Inverno",
+        "description": "",
+        "adurl": "",
+        "offerid": 81237,
+        "buyout": true,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": true,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "HobbaCustoms",
+        "environment": "",
+        "rare": false
       }
     ]
   },
