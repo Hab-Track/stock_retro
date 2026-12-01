@@ -533508,6 +533508,35 @@
         "furniline": "clothing",
         "environment": "",
         "rare": false
+      },
+      {
+        "id": 800001,
+        "classname": "clothing_nftstarcrown",
+        "revision": 76092,
+        "category": "other",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Nftstarcrown",
+        "description": "Nftstarcrown",
+        "adurl": "",
+        "offerid": -1,
+        "buyout": true,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "6652",
+        "specialtype": 23,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "clothing",
+        "environment": "",
+        "rare": false
       }
     ]
   },
