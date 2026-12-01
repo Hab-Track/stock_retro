@@ -299497,7 +299497,8 @@
         "revision": 48082,
         "specialtype": 1,
         "xdim": 1,
-        "ydim": 1
+        "ydim": 1,
+        "interactiontype": "multiheight"
       },
       {
         "adurl": "",
@@ -1232914,6 +1232915,27 @@
         "customparams": "",
         "category": "unknown",
         "specialtype": 0
+      },
+      {
+        "id": 2000016477,
+        "classname": "kairo_percyjackson_paja",
+        "revision": 1235830,
+        "category": "general",
+        "xdim": 1,
+        "ydim": 1,
+        "name": "kairo percyjackson paja",
+        "description": "Añadido con el importador de furnis",
+        "adurl": "",
+        "offerid": 2000016477,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false
       }
     ]
   },
