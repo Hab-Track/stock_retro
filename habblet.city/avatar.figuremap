@@ -1,6 +1,602 @@
 ﻿{
   "libraries": [
     {
+      "id": "jacket_F_nftwitchcape",
+      "revision": 12755,
+      "parts": [
+        {
+          "id": 7630,
+          "type": "cc"
+        },
+        {
+          "id": 7630,
+          "type": "lc"
+        },
+        {
+          "id": 7630,
+          "type": "rc"
+        },
+        {
+          "id": 7631,
+          "type": "cc"
+        },
+        {
+          "id": 7632,
+          "type": "cc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_M_nftwitchcape",
+      "revision": 12754,
+      "parts": [
+        {
+          "id": 7627,
+          "type": "cc"
+        },
+        {
+          "id": 7627,
+          "type": "lc"
+        },
+        {
+          "id": 7627,
+          "type": "rc"
+        },
+        {
+          "id": 7628,
+          "type": "cc"
+        },
+        {
+          "id": 7629,
+          "type": "cc"
+        }
+      ]
+    },
+    {
+      "id": "shoes_U_loosesocks",
+      "revision": 12753,
+      "parts": [
+        {
+          "id": 7556,
+          "type": "sh"
+        },
+        {
+          "id": 7557,
+          "type": "sh"
+        },
+        {
+          "id": 7558,
+          "type": "sh"
+        }
+      ]
+    },
+    {
+      "id": "pet_U_tinyowl",
+      "revision": 12752,
+      "parts": [
+        {
+          "id": 7592,
+          "type": "cc"
+        },
+        {
+          "id": 7592,
+          "type": "lc"
+        },
+        {
+          "id": 7592,
+          "type": "rc"
+        },
+        {
+          "id": 7593,
+          "type": "cc"
+        }
+      ]
+    },
+    {
+      "id": "pet_U_raven",
+      "revision": 12751,
+      "parts": [
+        {
+          "id": 7559,
+          "type": "cc"
+        },
+        {
+          "id": 7559,
+          "type": "lc"
+        },
+        {
+          "id": 7559,
+          "type": "rc"
+        },
+        {
+          "id": 7560,
+          "type": "cc"
+        },
+        {
+          "id": 7561,
+          "type": "cc"
+        }
+      ]
+    },
+    {
+      "id": "pet_U_persiancat",
+      "revision": 12750,
+      "parts": [
+        {
+          "id": 7571,
+          "type": "cc"
+        },
+        {
+          "id": 7571,
+          "type": "lc"
+        },
+        {
+          "id": 7571,
+          "type": "rc"
+        },
+        {
+          "id": 7572,
+          "type": "cc"
+        },
+        {
+          "id": 7573,
+          "type": "cc"
+        }
+      ]
+    },
+    {
+      "id": "pet_U_hauntedpuppet",
+      "revision": 12749,
+      "parts": [
+        {
+          "id": 7568,
+          "type": "cc"
+        },
+        {
+          "id": 7568,
+          "type": "lc"
+        },
+        {
+          "id": 7568,
+          "type": "rc"
+        },
+        {
+          "id": 7569,
+          "type": "cc"
+        },
+        {
+          "id": 7570,
+          "type": "cc"
+        }
+      ]
+    },
+    {
+      "id": "pet_U_batfriend",
+      "revision": 12748,
+      "parts": [
+        {
+          "id": 7587,
+          "type": "cc"
+        },
+        {
+          "id": 7587,
+          "type": "lc"
+        },
+        {
+          "id": 7587,
+          "type": "rc"
+        },
+        {
+          "id": 7588,
+          "type": "cc"
+        },
+        {
+          "id": 7589,
+          "type": "cc"
+        }
+      ]
+    },
+    {
+      "id": "misc_U_ruffledcuffs",
+      "revision": 12747,
+      "parts": [
+        {
+          "id": 7552,
+          "type": "cc"
+        },
+        {
+          "id": 7552,
+          "type": "lc"
+        },
+        {
+          "id": 7552,
+          "type": "rc"
+        },
+        {
+          "id": 7553,
+          "type": "cc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_F_studentcardigan",
+      "revision": 12746,
+      "parts": [
+        {
+          "id": 7596,
+          "type": "cc"
+        },
+        {
+          "id": 7596,
+          "type": "lc"
+        },
+        {
+          "id": 7596,
+          "type": "rc"
+        },
+        {
+          "id": 7597,
+          "type": "cc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_M_studentcardigan",
+      "revision": 12745,
+      "parts": [
+        {
+          "id": 7594,
+          "type": "cc"
+        },
+        {
+          "id": 7594,
+          "type": "lc"
+        },
+        {
+          "id": 7594,
+          "type": "rc"
+        },
+        {
+          "id": 7595,
+          "type": "cc"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_batonesie",
+      "revision": 12744,
+      "parts": [
+        {
+          "id": 7584,
+          "type": "ch"
+        },
+        {
+          "id": 7584,
+          "type": "ls"
+        },
+        {
+          "id": 7584,
+          "type": "rs"
+        },
+        {
+          "id": 7585,
+          "type": "ch"
+        },
+        {
+          "id": 7586,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_batonesie",
+      "revision": 12743,
+      "parts": [
+        {
+          "id": 7584,
+          "type": "ha"
+        },
+        {
+          "id": 7585,
+          "type": "ha"
+        },
+        {
+          "id": 7586,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_wizardcurls",
+      "revision": 12742,
+      "parts": [
+        {
+          "id": 7590,
+          "type": "hr"
+        },
+        {
+          "id": 7590,
+          "type": "hrb"
+        },
+        {
+          "id": 7591,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_academiadollhairdo",
+      "revision": 12741,
+      "parts": [
+        {
+          "id": 7550,
+          "type": "hr"
+        },
+        {
+          "id": 7550,
+          "type": "hrb"
+        },
+        {
+          "id": 7551,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "face_U_academiagothicmakeup2",
+      "revision": 12740,
+      "parts": [
+        {
+          "id": 7565,
+          "type": "fc"
+        },
+        {
+          "id": 7566,
+          "type": "fc"
+        },
+        {
+          "id": 7567,
+          "type": "ey"
+        }
+      ]
+    },
+    {
+      "id": "face_U_academiagothicmakeup",
+      "revision": 12739,
+      "parts": [
+        {
+          "id": 7562,
+          "type": "fc"
+        },
+        {
+          "id": 7563,
+          "type": "fc"
+        },
+        {
+          "id": 7564,
+          "type": "ey"
+        }
+      ]
+    },
+    {
+      "id": "acc_head_U_skeletalheadband",
+      "revision": 12738,
+      "parts": [
+        {
+          "id": 7624,
+          "type": "he"
+        },
+        {
+          "id": 7625,
+          "type": "he"
+        },
+        {
+          "id": 7626,
+          "type": "he"
+        }
+      ]
+    },
+    {
+      "id": "acc_chest_U_vintagebag",
+      "revision": 12737,
+      "parts": [
+        {
+          "id": 7574,
+          "type": "ca"
+        },
+        {
+          "id": 7575,
+          "type": "ca"
+        }
+      ]
+    },
+    {
+      "id": "misc_U_wand",
+      "revision": 12736,
+      "parts": [
+        {
+          "id": 7610,
+          "type": "cc"
+        },
+        {
+          "id": 7610,
+          "type": "lc"
+        },
+        {
+          "id": 7610,
+          "type": "rc"
+        },
+        {
+          "id": 7611,
+          "type": "cc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_F_wizardgarb",
+      "revision": 12735,
+      "parts": [
+        {
+          "id": 7607,
+          "type": "cc"
+        },
+        {
+          "id": 7608,
+          "type": "cc"
+        },
+        {
+          "id": 7609,
+          "type": "cc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_M_wizardgarb",
+      "revision": 12734,
+      "parts": [
+        {
+          "id": 7604,
+          "type": "cc"
+        },
+        {
+          "id": 7604,
+          "type": "lc"
+        },
+        {
+          "id": 7604,
+          "type": "rc"
+        },
+        {
+          "id": 7605,
+          "type": "cc"
+        },
+        {
+          "id": 7606,
+          "type": "cc"
+        }
+      ]
+    },
+    {
+      "id": "pet_U_possessedpumpkin",
+      "revision": 12733,
+      "parts": [
+        {
+          "id": 7618,
+          "type": "cc"
+        },
+        {
+          "id": 7618,
+          "type": "rc"
+        },
+        {
+          "id": 7618,
+          "type": "lc"
+        },
+        {
+          "id": 7619,
+          "type": "cc"
+        },
+        {
+          "id": 7620,
+          "type": "cc"
+        }
+      ]
+    },
+    {
+      "id": "misc_U_darkaura",
+      "revision": 12732,
+      "parts": [
+        {
+          "id": 7579,
+          "type": "cc"
+        },
+        {
+          "id": 7580,
+          "type": "cc"
+        }
+      ]
+    },
+    {
+      "id": "acc_head_U_ducketleafcrown",
+      "revision": 12731,
+      "parts": [
+        {
+          "id": 7518,
+          "type": "he"
+        }
+      ]
+    },
+    {
+      "id": "trousers_F_roxieskirt",
+      "revision": 12730,
+      "parts": [
+        {
+          "id": 7473,
+          "type": "lg"
+        }
+      ]
+    },
+    {
+      "id": "shirt_F_roxieshirt",
+      "revision": 12729,
+      "parts": [
+        {
+          "id": 7472,
+          "type": "ch"
+        },
+        {
+          "id": 7472,
+          "type": "ls"
+        },
+        {
+          "id": 7472,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "hair_F_roxiehair",
+      "revision": 12728,
+      "parts": [
+        {
+          "id": 7470,
+          "type": "hr"
+        },
+        {
+          "id": 7470,
+          "type": "hrb"
+        }
+      ]
+    },
+    {
+      "id": "face_F_roxieface",
+      "revision": 12727,
+      "parts": [
+        {
+          "id": 7467,
+          "type": "hd"
+        },
+        {
+          "id": 7468,
+          "type": "fc"
+        },
+        {
+          "id": 7469,
+          "type": "ey"
+        }
+      ]
+    },
+    {
+      "id": "acc_head_F_roxiepuds",
+      "revision": 12726,
+      "parts": [
+        {
+          "id": 7466,
+          "type": "he"
+        }
+      ]
+    },
+    {
       "id": "shirt_U_habfolasadegagajkt",
       "revision": 12725,
       "parts": [
@@ -149,16 +745,20 @@
       ]
     },
     {
-      "id": "acc_waist_U_habvictxrrbeltskirt1",
+      "id": "misc_F_roxiephone",
       "revision": 12717,
       "parts": [
         {
-          "id": 959868674,
-          "type": "wa"
+          "id": 7471,
+          "type": "cc"
         },
         {
-          "id": 959868675,
-          "type": "wa"
+          "id": 7471,
+          "type": "lc"
+        },
+        {
+          "id": 7471,
+          "type": "rc"
         }
       ]
     },
@@ -62087,19 +62687,19 @@
       ]
     },
     {
-      "id": "shoes_U_jordansr5",
-      "revision": 3780262,
+      "id": "shoes_U_jordansr5x",
+      "revision": 8308,
       "parts": [
         {
-          "id": 7557,
+          "id": 1337891,
           "type": "sh"
         },
         {
-          "id": 7558,
+          "id": 1337892,
           "type": "sh"
         },
         {
-          "id": 7559,
+          "id": 1337893,
           "type": "sh"
         }
       ]
@@ -62699,11 +63299,11 @@
       ]
     },
     {
-      "id": "hat_U_cuteemask",
-      "revision": 5989405,
+      "id": "hat_U_cuteemask1",
+      "revision": 7818,
       "parts": [
         {
-          "id": 7584,
+          "id": 1337890,
           "type": "ha"
         }
       ]
@@ -72364,7 +72964,7 @@
         },
         {
           "id": 2,
-          "type": "ptl"
+          "type": "lc"
         },
         {
           "id": 3,
