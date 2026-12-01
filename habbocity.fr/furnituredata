@@ -1354069,7 +1354069,7 @@
         "defaultdir": 0,
         "xdim": 1,
         "ydim": 1,
-        "name": "Oeuf Habberge Noël 2026 (UR)",
+        "name": "Oeuf Habberge Noël 2026 (LR)",
         "description": "Ce mobilier n'a pas de description.",
         "adurl": "",
         "offerid": 1425662624,
@@ -1354083,7 +1354083,12 @@
         "enableCursor": false,
         "furniline": "",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "partcolors": {
+          "color": [
+            ""
+          ]
+        }
       },
       {
         "id": 1425659304,
