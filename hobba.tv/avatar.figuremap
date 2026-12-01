@@ -113808,7 +113808,7 @@
     },
     {
       "id": "shoes_U_26MediasBunny",
-      "revision": 27272727,
+      "revision": 27272728,
       "parts": [
         {
           "id": "110000907",
@@ -113849,6 +113849,34 @@
         {
           "id": "110000873",
           "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_tv26PelucheSally",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "90000193",
+          "type": "lc"
+        },
+        {
+          "id": "90000193",
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_tv26PelucheJack",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "90000194",
+          "type": "lc"
+        },
+        {
+          "id": "90000194",
+          "type": "rc"
         }
       ]
     }
