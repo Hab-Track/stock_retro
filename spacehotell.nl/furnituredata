@@ -269185,7 +269185,7 @@
             "#"
           ]
         },
-        "name": "Ijzige Blauwe Droomijsmachine",
+        "name": "IJzige Blauwe Droomijsmachine",
         "description": "Virtuele ijsjes zijn het lekkerst!",
         "adurl": "",
         "offerid": 0,
@@ -780710,6 +780710,72 @@
         "furniline": "",
         "environment": "",
         "rare": false
+      },
+      {
+        "id": 1541858739,
+        "classname": "clothing_r26_popbottlegold",
+        "revision": 6969,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": [
+            "#0",
+            "#0",
+            "#0"
+          ]
+        },
+        "name": "clothing_r26_popbottlegold",
+        "description": "",
+        "adurl": "",
+        "offerid": 1541858739,
+        "buyout": true,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": true,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "",
+        "environment": "",
+        "rare": true
+      },
+      {
+        "id": 1541858740,
+        "classname": "clothing_r26_popbottle",
+        "revision": 6969,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": [
+            "#0",
+            "#0",
+            "#0"
+          ]
+        },
+        "name": "clothing_r26_popbottle name",
+        "description": "",
+        "adurl": "",
+        "offerid": 1541858740,
+        "buyout": true,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": true,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "",
+        "environment": "",
+        "rare": true
       }
     ]
   },
