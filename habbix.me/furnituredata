@@ -788555,8 +788555,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "Dragon Centurion ★5",
-        "description": "Rares",
+        "name": "Dragon Impérial (UR)",
+        "description": "Un dragon majestueux, gardien des secrets et trésors de l'Empire.",
         "adurl": "",
         "offerid": 2683174,
         "buyout": false,
@@ -788613,8 +788613,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "Sorbetière Suprême",
-        "description": "",
+        "name": "Sorbetière Impérial (UR)",
+        "description": "Une sorbetière d'exception, réservée aux palais les plus prestigieux.",
         "adurl": "",
         "offerid": 2683172,
         "buyout": false,
@@ -803719,8 +803719,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "Oeuf Impérial",
-        "description": "",
+        "name": "Oeuf Impérial (UR)",
+        "description": "Un œuf précieux renfermant un secret que seuls les plus rusés pourront découvrir.",
         "adurl": "",
         "offerid": 2682658,
         "buyout": false,
@@ -1342667,6 +1342667,30 @@
         "description": "Un trône royal et gourmand, une pièce rare à ne pas laisser passer !",
         "adurl": "",
         "offerid": 58850360,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "customparams": "",
+        "specialtype": 0,
+        "bc": false,
+        "excludeddynamic": false,
+        "xdim": 0,
+        "ydim": 0,
+        "partcolors": {
+          "color": []
+        },
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false
+      },
+      {
+        "id": 987606202,
+        "classname": "givelot_box_mafia",
+        "category": "",
+        "name": "Box Mafia",
+        "description": "Une mallette mystérieuse renfermant de précieux trésors.",
+        "adurl": "",
+        "offerid": 58850361,
         "buyout": false,
         "rentofferid": -1,
         "rentbuyout": false,
