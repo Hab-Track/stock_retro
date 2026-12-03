@@ -1,6 +1,410 @@
 ﻿{
   "libraries": [
     {
+      "id": "acc_chest_U_gingerbreadbackpack26",
+      "revision": 1000001214,
+      "parts": [
+        {
+          "id": 7752,
+          "type": "ca"
+        },
+        {
+          "id": 7753,
+          "type": "ca"
+        }
+      ]
+    },
+    {
+      "id": "jacket_F_nftmxmas26",
+      "revision": 1000001213,
+      "parts": [
+        {
+          "id": 7824,
+          "type": "cc"
+        },
+        {
+          "id": 7825,
+          "type": "cc"
+        },
+        {
+          "id": 7824,
+          "type": "lc"
+        },
+        {
+          "id": 7825,
+          "type": "lc"
+        },
+        {
+          "id": 7824,
+          "type": "rc"
+        },
+        {
+          "id": 7825,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_M_nftmxmas26",
+      "revision": 1000001212,
+      "parts": [
+        {
+          "id": 7826,
+          "type": "cc"
+        },
+        {
+          "id": 7827,
+          "type": "cc"
+        },
+        {
+          "id": 7826,
+          "type": "lc"
+        },
+        {
+          "id": 7827,
+          "type": "lc"
+        },
+        {
+          "id": 7826,
+          "type": "rc"
+        },
+        {
+          "id": 7827,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "shirt_F_gingerbreaddress",
+      "revision": 1000001211,
+      "parts": [
+        {
+          "id": 7724,
+          "type": "ch"
+        },
+        {
+          "id": 7725,
+          "type": "ch"
+        },
+        {
+          "id": 56769,
+          "type": "ch"
+        },
+        {
+          "id": 7724,
+          "type": "ls"
+        },
+        {
+          "id": 7725,
+          "type": "ls"
+        },
+        {
+          "id": 56769,
+          "type": "ls"
+        },
+        {
+          "id": 7724,
+          "type": "rs"
+        },
+        {
+          "id": 7725,
+          "type": "rs"
+        },
+        {
+          "id": 56769,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_M_gingerbreaddress",
+      "revision": 1000001210,
+      "parts": [
+        {
+          "id": 7728,
+          "type": "ch"
+        },
+        {
+          "id": 7729,
+          "type": "ch"
+        },
+        {
+          "id": 56770,
+          "type": "ch"
+        },
+        {
+          "id": 7728,
+          "type": "ls"
+        },
+        {
+          "id": 7729,
+          "type": "ls"
+        },
+        {
+          "id": 56770,
+          "type": "ls"
+        },
+        {
+          "id": 7728,
+          "type": "rs"
+        },
+        {
+          "id": 7729,
+          "type": "rs"
+        },
+        {
+          "id": 56770,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "jacket_F_gingerbreadshortcape",
+      "revision": 1000001209,
+      "parts": [
+        {
+          "id": 7730,
+          "type": "cc"
+        },
+        {
+          "id": 7731,
+          "type": "cc"
+        },
+        {
+          "id": 7732,
+          "type": "cc"
+        },
+        {
+          "id": 7730,
+          "type": "lc"
+        },
+        {
+          "id": 7731,
+          "type": "lc"
+        },
+        {
+          "id": 7732,
+          "type": "lc"
+        },
+        {
+          "id": 7730,
+          "type": "rc"
+        },
+        {
+          "id": 7731,
+          "type": "rc"
+        },
+        {
+          "id": 7732,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_M_gingerbreadshortcape",
+      "revision": 1000001208,
+      "parts": [
+        {
+          "id": 7733,
+          "type": "cc"
+        },
+        {
+          "id": 7734,
+          "type": "cc"
+        },
+        {
+          "id": 7735,
+          "type": "cc"
+        },
+        {
+          "id": 7733,
+          "type": "lc"
+        },
+        {
+          "id": 7734,
+          "type": "lc"
+        },
+        {
+          "id": 7735,
+          "type": "lc"
+        },
+        {
+          "id": 7733,
+          "type": "rc"
+        },
+        {
+          "id": 7734,
+          "type": "rc"
+        },
+        {
+          "id": 7735,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_winterprincesshair",
+      "revision": 1000001207,
+      "parts": [
+        {
+          "id": 7736,
+          "type": "hr"
+        },
+        {
+          "id": 7737,
+          "type": "hr"
+        },
+        {
+          "id": 7738,
+          "type": "hr"
+        },
+        {
+          "id": 7736,
+          "type": "hrb"
+        },
+        {
+          "id": 7737,
+          "type": "hrb"
+        },
+        {
+          "id": 7738,
+          "type": "hrb"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_winterprincesshair2",
+      "revision": 1000001206,
+      "parts": [
+        {
+          "id": 7739,
+          "type": "hr"
+        },
+        {
+          "id": 7740,
+          "type": "hr"
+        },
+        {
+          "id": 7739,
+          "type": "hrb"
+        },
+        {
+          "id": 7740,
+          "type": "hrb"
+        }
+      ]
+    },
+    {
+      "id": "acc_head_U_winterprincesstiara",
+      "revision": 1000001205,
+      "parts": [
+        {
+          "id": 7741,
+          "type": "he"
+        },
+        {
+          "id": 7742,
+          "type": "he"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_shortshag",
+      "revision": 1000001204,
+      "parts": [
+        {
+          "id": 7756,
+          "type": "hr"
+        },
+        {
+          "id": 7757,
+          "type": "hr"
+        },
+        {
+          "id": 7756,
+          "type": "hrb"
+        },
+        {
+          "id": 7757,
+          "type": "hrb"
+        }
+      ]
+    },
+    {
+      "id": "acc_head_U_themeparkheadband",
+      "revision": 1000001203,
+      "parts": [
+        {
+          "id": 7714,
+          "type": "he"
+        },
+        {
+          "id": 7715,
+          "type": "he"
+        },
+        {
+          "id": 7716,
+          "type": "he"
+        }
+      ]
+    },
+    {
+      "id": "acc_face_U_santamask",
+      "revision": 1000001202,
+      "parts": [
+        {
+          "id": 7748,
+          "type": "fa"
+        },
+        {
+          "id": 7749,
+          "type": "fa"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_xmastophat",
+      "revision": 1000001201,
+      "parts": [
+        {
+          "id": 7717,
+          "type": "ha"
+        },
+        {
+          "id": 7718,
+          "type": "ha"
+        },
+        {
+          "id": 7719,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "acc_chest_U_popbottle",
+      "revision": 1000001200,
+      "parts": [
+        {
+          "id": 7828,
+          "type": "ca"
+        },
+        {
+          "id": 7829,
+          "type": "ca"
+        }
+      ]
+    },
+    {
+      "id": "acc_chest_U_popbottlegold",
+      "revision": 1000001199,
+      "parts": [
+        {
+          "id": 7830,
+          "type": "ca"
+        }
+      ]
+    },
+    {
       "id": "jacket_F_nftwitchcape",
       "revision": 1000001198,
       "parts": [
