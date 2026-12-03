@@ -1,6 +1,98 @@
 ﻿{
   "libraries": [
     {
+      "id": "trousers_U_maxiskirt",
+      "revision": 1000001220,
+      "parts": [
+        {
+          "id": 7802,
+          "type": "lg"
+        },
+        {
+          "id": 7803,
+          "type": "lg"
+        }
+      ]
+    },
+    {
+      "id": "shirt_M_stripeshirt",
+      "revision": 1000001221,
+      "parts": [
+        {
+          "id": 7804,
+          "type": "ch"
+        },
+        {
+          "id": 7804,
+          "type": "ls"
+        },
+        {
+          "id": 7804,
+          "type": "rs"
+        },
+        {
+          "id": 7805,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "shirt_F_stripeshirt",
+      "revision": 1000001222,
+      "parts": [
+        {
+          "id": 7806,
+          "type": "ch"
+        },
+        {
+          "id": 7806,
+          "type": "ls"
+        },
+        {
+          "id": 7806,
+          "type": "rs"
+        },
+        {
+          "id": 7807,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "misc_U_bouquet",
+      "revision": 1000001223,
+      "parts": [
+        {
+          "id": 7812,
+          "type": "mc"
+        },
+        {
+          "id": 7812,
+          "type": "mcl"
+        },
+        {
+          "id": 7812,
+          "type": "mcr"
+        },
+        {
+          "id": 7812,
+          "type": "mco"
+        },
+        {
+          "id": 7812,
+          "type": "mcu"
+        },
+        {
+          "id": 7813,
+          "type": "mc"
+        },
+        {
+          "id": 7814,
+          "type": "mc"
+        }
+      ]
+    },
+    {
       "id": "pet_U_friendlygingerbread",
       "revision": 1000001215,
       "parts": [
