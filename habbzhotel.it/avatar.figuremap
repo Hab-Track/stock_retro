@@ -71755,6 +71755,10 @@
           "type": "ri"
         },
         {
+          "id": 317,
+          "type": "ri"
+        },
+        {
           "id": 667,
           "type": "ri"
         },
@@ -157617,6 +157621,328 @@
         {
           "id": "50000517",
           "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "acc_chest_U_woodnecklace",
+      "revision": 76258,
+      "parts": [
+        {
+          "id": 7821,
+          "type": "ca"
+        },
+        {
+          "id": 7822,
+          "type": "ca"
+        },
+        {
+          "id": 7823,
+          "type": "ca"
+        }
+      ]
+    },
+    {
+      "id": "acc_eye_U_nftgeometricglasses",
+      "revision": 76290,
+      "parts": [
+        {
+          "id": 7845,
+          "type": "ea"
+        }
+      ]
+    },
+    {
+      "id": "acc_head_U_woodearrings",
+      "revision": 76277,
+      "parts": [
+        {
+          "id": 7809,
+          "type": "he"
+        },
+        {
+          "id": 7810,
+          "type": "he"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_nftnordicbun",
+      "revision": 76286,
+      "parts": [
+        {
+          "id": 7842,
+          "type": "hr"
+        },
+        {
+          "id": 7842,
+          "type": "hrb"
+        },
+        {
+          "id": 7843,
+          "type": "hr"
+        },
+        {
+          "id": 7844,
+          "type": "hr"
+        },
+        {
+          "id": 7843,
+          "type": "hrb"
+        },
+        {
+          "id": 7844,
+          "type": "hrb"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_boxhead",
+      "revision": 76276,
+      "parts": [
+        {
+          "id": 7811,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_knitearflapcap",
+      "revision": 76282,
+      "parts": [
+        {
+          "id": 7839,
+          "type": "ha"
+        },
+        {
+          "id": 7840,
+          "type": "ha"
+        },
+        {
+          "id": 7841,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_nftsaunahat",
+      "revision": 76290,
+      "parts": [
+        {
+          "id": 7846,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "jacket_F_knittednordichoodie",
+      "revision": 76279,
+      "parts": [
+        {
+          "id": 7837,
+          "type": "cc"
+        },
+        {
+          "id": 7837,
+          "type": "lc"
+        },
+        {
+          "id": 7837,
+          "type": "rc"
+        },
+        {
+          "id": 7838,
+          "type": "cc"
+        },
+        {
+          "id": 7838,
+          "type": "lc"
+        },
+        {
+          "id": 7838,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_M_knittednordichoodie",
+      "revision": 76279,
+      "parts": [
+        {
+          "id": 7835,
+          "type": "cc"
+        },
+        {
+          "id": 7835,
+          "type": "lc"
+        },
+        {
+          "id": 7835,
+          "type": "rc"
+        },
+        {
+          "id": 7836,
+          "type": "cc"
+        },
+        {
+          "id": 7836,
+          "type": "lc"
+        },
+        {
+          "id": 7836,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "misc_U_patternumbrella",
+      "revision": 76277,
+      "parts": [
+        {
+          "id": 7832,
+          "type": "mc"
+        },
+        {
+          "id": 7832,
+          "type": "mcl"
+        },
+        {
+          "id": 7832,
+          "type": "mcr"
+        },
+        {
+          "id": 7832,
+          "type": "mco"
+        },
+        {
+          "id": 7832,
+          "type": "mcu"
+        },
+        {
+          "id": 7833,
+          "type": "mc"
+        },
+        {
+          "id": 7834,
+          "type": "mc"
+        },
+        {
+          "id": 7833,
+          "type": "mcl"
+        },
+        {
+          "id": 7834,
+          "type": "mcl"
+        },
+        {
+          "id": 7833,
+          "type": "mcr"
+        },
+        {
+          "id": 7834,
+          "type": "mcr"
+        }
+      ]
+    },
+    {
+      "id": "pet_U_boxkitty",
+      "revision": 76276,
+      "parts": [
+        {
+          "id": 7808,
+          "type": "pt"
+        },
+        {
+          "id": 7808,
+          "type": "ptl"
+        },
+        {
+          "id": 7808,
+          "type": "ptr"
+        }
+      ]
+    },
+    {
+      "id": "shirt_F_designerfrock",
+      "revision": 76263,
+      "parts": [
+        {
+          "id": 7815,
+          "type": "ch"
+        },
+        {
+          "id": 7815,
+          "type": "ls"
+        },
+        {
+          "id": 7815,
+          "type": "rs"
+        },
+        {
+          "id": 7816,
+          "type": "ch"
+        },
+        {
+          "id": 7817,
+          "type": "ch"
+        },
+        {
+          "id": 7816,
+          "type": "ls"
+        },
+        {
+          "id": 7817,
+          "type": "ls"
+        },
+        {
+          "id": 7816,
+          "type": "rs"
+        },
+        {
+          "id": 7817,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_M_designerfrock",
+      "revision": 76265,
+      "parts": [
+        {
+          "id": 7818,
+          "type": "ch"
+        },
+        {
+          "id": 7818,
+          "type": "ls"
+        },
+        {
+          "id": 7818,
+          "type": "rs"
+        },
+        {
+          "id": 7819,
+          "type": "ch"
+        },
+        {
+          "id": 7820,
+          "type": "ch"
+        },
+        {
+          "id": 7819,
+          "type": "ls"
+        },
+        {
+          "id": 7820,
+          "type": "ls"
+        },
+        {
+          "id": 7819,
+          "type": "rs"
+        },
+        {
+          "id": 7820,
+          "type": "rs"
         }
       ]
     }
