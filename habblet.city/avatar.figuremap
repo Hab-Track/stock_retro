@@ -1,6 +1,642 @@
 ﻿{
   "libraries": [
     {
+      "id": "misc_U_cyberlimbs",
+      "revision": 12787,
+      "parts": [
+        {
+          "id": 7673,
+          "type": "cc"
+        },
+        {
+          "id": 7673,
+          "type": "lc"
+        },
+        {
+          "id": 7673,
+          "type": "rc"
+        },
+        {
+          "id": 7674,
+          "type": "cc"
+        }
+      ]
+    },
+    {
+      "id": "trousers_U_paintoutfit",
+      "revision": 12786,
+      "parts": [
+        {
+          "id": 7704,
+          "type": "lg"
+        },
+        {
+          "id": 7705,
+          "type": "lg"
+        },
+        {
+          "id": 7706,
+          "type": "lg"
+        }
+      ]
+    },
+    {
+      "id": "shirt_F_paintoutfit",
+      "revision": 12785,
+      "parts": [
+        {
+          "id": 7701,
+          "type": "ch"
+        },
+        {
+          "id": 7701,
+          "type": "ls"
+        },
+        {
+          "id": 7701,
+          "type": "rs"
+        },
+        {
+          "id": 7702,
+          "type": "ch"
+        },
+        {
+          "id": 7703,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "shirt_M_paintoutfit",
+      "revision": 12784,
+      "parts": [
+        {
+          "id": 7698,
+          "type": "ch"
+        },
+        {
+          "id": 7698,
+          "type": "ls"
+        },
+        {
+          "id": 7698,
+          "type": "rs"
+        },
+        {
+          "id": 7699,
+          "type": "ch"
+        },
+        {
+          "id": 7700,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_recylcerpainthat",
+      "revision": 12783,
+      "parts": [
+        {
+          "id": 7668,
+          "type": "ha"
+        },
+        {
+          "id": 7669,
+          "type": "ha"
+        },
+        {
+          "id": 7670,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "face_U_nfthopefulface2",
+      "revision": 12782,
+      "parts": [
+        {
+          "id": 7665,
+          "type": "fc"
+        },
+        {
+          "id": 7666,
+          "type": "ey"
+        },
+        {
+          "id": 7667,
+          "type": "fc"
+        }
+      ]
+    },
+    {
+      "id": "face_U_nfthopefulface",
+      "revision": 12781,
+      "parts": [
+        {
+          "id": 7654,
+          "type": "fc"
+        },
+        {
+          "id": 7655,
+          "type": "ey"
+        },
+        {
+          "id": 7656,
+          "type": "fc"
+        }
+      ]
+    },
+    {
+      "id": "face_U_nftdeterminedface2",
+      "revision": 12780,
+      "parts": [
+        {
+          "id": 7662,
+          "type": "fc"
+        },
+        {
+          "id": 7663,
+          "type": "ey"
+        },
+        {
+          "id": 7664,
+          "type": "fc"
+        }
+      ]
+    },
+    {
+      "id": "face_U_nftdeterminedface",
+      "revision": 12779,
+      "parts": [
+        {
+          "id": 7651,
+          "type": "fc"
+        },
+        {
+          "id": 7652,
+          "type": "ey"
+        },
+        {
+          "id": 7653,
+          "type": "fc"
+        }
+      ]
+    },
+    {
+      "id": "misc_U_tomahawk",
+      "revision": 12778,
+      "parts": [
+        {
+          "id": 7623,
+          "type": "cc"
+        },
+        {
+          "id": 7623,
+          "type": "lc"
+        },
+        {
+          "id": 7623,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "misc_U_survivalsword",
+      "revision": 12777,
+      "parts": [
+        {
+          "id": 7689,
+          "type": "cc"
+        },
+        {
+          "id": 7689,
+          "type": "lc"
+        },
+        {
+          "id": 7689,
+          "type": "rc"
+        },
+        {
+          "id": 7690,
+          "type": "cc"
+        },
+        {
+          "id": 7691,
+          "type": "cc"
+        }
+      ]
+    },
+    {
+      "id": "misc_U_grenade",
+      "revision": 12776,
+      "parts": [
+        {
+          "id": 7636,
+          "type": "cc"
+        },
+        {
+          "id": 7636,
+          "type": "lc"
+        },
+        {
+          "id": 7636,
+          "type": "rc"
+        },
+        {
+          "id": 7637,
+          "type": "cc"
+        },
+        {
+          "id": 7638,
+          "type": "cc"
+        }
+      ]
+    },
+    {
+      "id": "shirt_F_survivaljumpsuit",
+      "revision": 12775,
+      "parts": [
+        {
+          "id": 7649,
+          "type": "ch"
+        },
+        {
+          "id": 7649,
+          "type": "ls"
+        },
+        {
+          "id": 7649,
+          "type": "rs"
+        },
+        {
+          "id": 7650,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "shirt_M_survivaljumpsuit",
+      "revision": 12774,
+      "parts": [
+        {
+          "id": 7647,
+          "type": "ch"
+        },
+        {
+          "id": 7647,
+          "type": "ls"
+        },
+        {
+          "id": 7647,
+          "type": "rs"
+        },
+        {
+          "id": 7648,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_survivalhood",
+      "revision": 12773,
+      "parts": [
+        {
+          "id": 7645,
+          "type": "ha"
+        },
+        {
+          "id": 7646,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "acc_face_U_survivalmask3",
+      "revision": 12772,
+      "parts": [
+        {
+          "id": 7643,
+          "type": "fa"
+        },
+        {
+          "id": 7644,
+          "type": "fa"
+        }
+      ]
+    },
+    {
+      "id": "acc_face_U_survivalmask2",
+      "revision": 12771,
+      "parts": [
+        {
+          "id": 7641,
+          "type": "fa"
+        },
+        {
+          "id": 7642,
+          "type": "fa"
+        }
+      ]
+    },
+    {
+      "id": "acc_face_U_survivalmask1",
+      "revision": 12770,
+      "parts": [
+        {
+          "id": 7639,
+          "type": "fa"
+        },
+        {
+          "id": 7640,
+          "type": "fa"
+        }
+      ]
+    },
+    {
+      "id": "acc_chest_U_mksftsword",
+      "revision": 12769,
+      "parts": [
+        {
+          "id": 7621,
+          "type": "ca"
+        },
+        {
+          "id": 7622,
+          "type": "ca"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_survivalbraid",
+      "revision": 12768,
+      "parts": [
+        {
+          "id": 7598,
+          "type": "hr"
+        },
+        {
+          "id": 7598,
+          "type": "hrb"
+        },
+        {
+          "id": 7599,
+          "type": "hr"
+        },
+        {
+          "id": 7600,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "misc_U_drone",
+      "revision": 12767,
+      "parts": [
+        {
+          "id": 7601,
+          "type": "cc"
+        },
+        {
+          "id": 7601,
+          "type": "lc"
+        },
+        {
+          "id": 7601,
+          "type": "rc"
+        },
+        {
+          "id": 7602,
+          "type": "cc"
+        },
+        {
+          "id": 7603,
+          "type": "cc"
+        }
+      ]
+    },
+    {
+      "id": "acc_chest_U_c26_bow3",
+      "revision": 12766,
+      "parts": [
+        {
+          "id": 7686,
+          "type": "ca"
+        },
+        {
+          "id": 7687,
+          "type": "ca"
+        },
+        {
+          "id": 7688,
+          "type": "ca"
+        }
+      ]
+    },
+    {
+      "id": "acc_chest_U_c26_bow2",
+      "revision": 12765,
+      "parts": [
+        {
+          "id": 7683,
+          "type": "ca"
+        },
+        {
+          "id": 7684,
+          "type": "ca"
+        }
+      ]
+    },
+    {
+      "id": "acc_chest_U_c26_bow",
+      "revision": 12764,
+      "parts": [
+        {
+          "id": 7680,
+          "type": "ca"
+        },
+        {
+          "id": 7681,
+          "type": "ca"
+        },
+        {
+          "id": 7682,
+          "type": "ca"
+        }
+      ]
+    },
+    {
+      "id": "acc_face_U_nft26_camopaint2",
+      "revision": 12763,
+      "parts": [
+        {
+          "id": 7697,
+          "type": "fa"
+        },
+        {
+          "id": 7697,
+          "type": "fc"
+        }
+      ]
+    },
+    {
+      "id": "acc_face_U_nft26_camopaint",
+      "revision": 12762,
+      "parts": [
+        {
+          "id": 7538,
+          "type": "fa"
+        },
+        {
+          "id": 7538,
+          "type": "fc"
+        }
+      ]
+    },
+    {
+      "id": "acc_eye_U_nft26_nightgoggles",
+      "revision": 12761,
+      "parts": [
+        {
+          "id": 7671,
+          "type": "ea"
+        },
+        {
+          "id": 7672,
+          "type": "ea"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_nft26_tacticalvest",
+      "revision": 12760,
+      "parts": [
+        {
+          "id": 7677,
+          "type": "cc"
+        },
+        {
+          "id": 7678,
+          "type": "cc"
+        },
+        {
+          "id": 7678,
+          "type": "lc"
+        },
+        {
+          "id": 7678,
+          "type": "rc"
+        },
+        {
+          "id": 7679,
+          "type": "cc"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_autumnberet2",
+      "revision": 12759,
+      "parts": [
+        {
+          "id": 7544,
+          "type": "ha"
+        },
+        {
+          "id": 7545,
+          "type": "ha"
+        },
+        {
+          "id": 7546,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "acc_chest_U_acornbackpack",
+      "revision": 12758,
+      "parts": [
+        {
+          "id": 7547,
+          "type": "ca"
+        },
+        {
+          "id": 7548,
+          "type": "ca"
+        },
+        {
+          "id": 7549,
+          "type": "ca"
+        }
+      ]
+    },
+    {
+      "id": "face_U_bloodbath2",
+      "revision": 12757,
+      "parts": [
+        {
+          "id": 7615,
+          "type": "hd"
+        },
+        {
+          "id": 7615,
+          "type": "bd"
+        },
+        {
+          "id": 7615,
+          "type": "lh"
+        },
+        {
+          "id": 7615,
+          "type": "rh"
+        },
+        {
+          "id": 7615,
+          "type": "fc"
+        },
+        {
+          "id": 7616,
+          "type": "hd"
+        },
+        {
+          "id": 7617,
+          "type": "ey"
+        }
+      ]
+    },
+    {
+      "id": "face_U_bloodbath",
+      "revision": 12756,
+      "parts": [
+        {
+          "id": 7612,
+          "type": "hd"
+        },
+        {
+          "id": 7612,
+          "type": "bd"
+        },
+        {
+          "id": 7612,
+          "type": "lh"
+        },
+        {
+          "id": 7612,
+          "type": "rh"
+        },
+        {
+          "id": 7612,
+          "type": "fc"
+        },
+        {
+          "id": 7613,
+          "type": "hd"
+        },
+        {
+          "id": 7614,
+          "type": "ey"
+        }
+      ]
+    },
+    {
       "id": "jacket_F_nftwitchcape",
       "revision": 12755,
       "parts": [
