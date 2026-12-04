@@ -125444,6 +125444,122 @@
           "type": "ha"
         }
       ]
+    },
+    {
+      "id": "pet_U_boxkitty",
+      "revision": 1,
+      "parts": [
+        {
+          "id": 96000010,
+          "type": "pt"
+        },
+        {
+          "id": 96000010,
+          "type": "ptl"
+        },
+        {
+          "id": 96000010,
+          "type": "ptr"
+        }
+      ]
+    },
+    {
+      "id": "jacket_M_nftsnowstorm",
+      "revision": 1,
+      "parts": [
+        {
+          "id": 96000013,
+          "type": "cc"
+        },
+        {
+          "id": 96000013,
+          "type": "lc"
+        },
+        {
+          "id": 96000014,
+          "type": "lc"
+        },
+        {
+          "id": 96000013,
+          "type": "rc"
+        },
+        {
+          "id": 96000014,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_iridescentraincoat",
+      "revision": 1,
+      "parts": [
+        {
+          "id": 96000015,
+          "type": "cc"
+        },
+        {
+          "id": 96000016,
+          "type": "cc"
+        },
+        {
+          "id": 96000017,
+          "type": "cc"
+        },
+        {
+          "id": 96000015,
+          "type": "lc"
+        },
+        {
+          "id": 96000016,
+          "type": "lc"
+        },
+        {
+          "id": 96000017,
+          "type": "lc"
+        },
+        {
+          "id": 96000015,
+          "type": "rc"
+        },
+        {
+          "id": 96000016,
+          "type": "rc"
+        },
+        {
+          "id": 96000017,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "shirt_M_nftmhandshirt",
+      "revision": 1,
+      "parts": [
+        {
+          "id": 96000016,
+          "type": "ch"
+        },
+        {
+          "id": 96000017,
+          "type": "ch"
+        },
+        {
+          "id": 96000016,
+          "type": "ls"
+        },
+        {
+          "id": 96000017,
+          "type": "ls"
+        },
+        {
+          "id": 96000016,
+          "type": "rs"
+        },
+        {
+          "id": 96000017,
+          "type": "rs"
+        }
+      ]
     }
   ]
 }
