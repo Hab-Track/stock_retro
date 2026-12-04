@@ -228596,7 +228596,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Effekt: Zähler steuern",
+        "name": "WIRED Effekt: Timer bedienen",
         "description": "Startet, stoppt, pausiert, setzt fort oder setzt die gewählten Wired-Zähler zurück.",
         "adurl": "",
         "offerid": 7871,
@@ -228625,7 +228625,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Wired Spielzähler",
+        "name": "WIRED Timer (Spielzähler)",
         "description": "Ein Zähler für Spiele: Startet er, beginnt das Spiel, stoppt er, ist es vorbei.",
         "adurl": "",
         "offerid": 7872,
@@ -228654,7 +228654,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Wired Spielzähler",
+        "name": "WIRED Timer (Spielzähler)",
         "description": "Ein Zähler für Spiele: Startet er, beginnt das Spiel, stoppt er, ist es vorbei.",
         "adurl": "",
         "offerid": 7873,
@@ -228683,7 +228683,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Auslöser: Zähler erreicht Zeit",
+        "name": "WIRED Auslöser: Timer erreicht programmierte Zeit",
         "description": "Effekte werden ausgelöst, wenn einer der gewählten Wired-Zähler die eingestellte Zeit erreicht.",
         "adurl": "",
         "offerid": 7874,
@@ -228712,7 +228712,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Kleiner Wiredzähler",
+        "name": "WIRED Timer (klein)",
         "description": "Ein Wired-Zähler, der die Zeit hochzählt. Mit Wired lässt er sich starten, stoppen und einstellen.",
         "adurl": "",
         "offerid": 7875,
@@ -228741,7 +228741,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Sanduhr-Zähler",
+        "name": "WIRED Sanduhr (Timer)",
         "description": "Ein Wired-Zähler, der die Zeit hochzählt. Mit Wired lässt er sich starten, stoppen und einstellen.",
         "adurl": "",
         "offerid": 7876,
@@ -228770,7 +228770,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Extra: Bedingungen auswerten",
+        "name": "WIRED Extra: Bedingungsoptionen",
         "description": "Legt fest, wie die Bedingungen des Stapels zählen: alle, mindestens eine, keine oder eine bestimmte Anzahl.",
         "adurl": "",
         "offerid": 7877,
@@ -459625,7 +459625,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Blob",
+        "name": "WIRED GAME: Blob",
         "description": "Bringt dem siegreichen Team 1 Punkt ein",
         "adurl": "",
         "offerid": 15836,
@@ -461104,7 +461104,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Blob",
+        "name": "WIRED GAME: Blob",
         "description": "Bringt dem siegreichen Team 1 Punkt ein",
         "adurl": "",
         "offerid": 15887,
@@ -464642,7 +464642,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Blob",
+        "name": "WIRED GAME: Blob",
         "description": "Bringt dem siegreichen Team 1 Punkt ein",
         "adurl": "",
         "offerid": 16009,
@@ -668560,7 +668560,7 @@
           "color": []
         },
         "name": "WIRED Bedingung: Mehr als x Sekunden sind vergangen",
-        "description": "Auslösen ist erst erlaubt, wenn seit dem Stellen des Timers mehr als x Sekunden vergangen sind.",
+        "description": "WIRED Bedingung: Mehr als x Sekunden sind seit Stellen des Timers vergangen",
         "adurl": "",
         "offerid": 22793,
         "buyout": true,
@@ -668646,7 +668646,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Auslöser: Möbelzustand ändert sich",
+        "name": "WIRED Auslöser: Möbel wird verwendet",
         "description": "Effekte werden ausgelöst, wenn ein Möbelzustand geändert wird, indem man auf das Möbelstück doppelklickt.",
         "adurl": "",
         "offerid": 22796,
@@ -668825,7 +668825,7 @@
         "excludeddynamic": false,
         "furniline": "",
         "id": 3674,
-        "name": "WIRED Effekt: Zu Möbelstück teleportieren",
+        "name": "WIRED Effekt: Zu Möbel teleportieren",
         "offerid": 22802,
         "partcolors": {
           "color": []
@@ -668849,7 +668849,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Auslöser: Ein Habbo sagt etwas",
+        "name": "WIRED Auslöser: User sagt etwas",
         "description": "Effekte werden ausgelöst, wenn ein Habbo ein bestimmtes Wort/Satz sagt.",
         "adurl": "",
         "offerid": 22803,
@@ -668936,7 +668936,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Auslöser: Habbo tritt von einem Gegenstand herunter",
+        "name": "WIRED Auslöser: User tritt von Möbel herunter",
         "description": "Effekte werden ausgelöst, wenn ein Habbo von einem Gegenstand heruntertritt.",
         "adurl": "",
         "offerid": 22806,
@@ -669081,7 +669081,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Auslöser: ein Habbo betritt den Raum",
+        "name": "WIRED Auslöser: User betritt den Raum",
         "description": "Effekte werden ausgelöst, wenn ein Habbo den Raum betritt.",
         "adurl": "",
         "offerid": 22811,
@@ -669318,7 +669318,7 @@
         "excludeddynamic": false,
         "furniline": "",
         "id": 3691,
-        "name": "WIRED Effekt: Timer zurücksetzen",
+        "name": "WIRED Effekt: Den programmierten Zeitpunkt zurücksetzen",
         "offerid": 22819,
         "partcolors": {
           "color": []
@@ -669371,7 +669371,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Bodenplatte mit Pfeil",
+        "name": "Pfeilplatte",
         "description": "Wohin?",
         "adurl": "",
         "offerid": 22821,
@@ -669579,7 +669579,7 @@
         "excludeddynamic": false,
         "furniline": "",
         "id": 3700,
-        "name": "WIRED Effekt: Möbelstück nimmt Zustand und Position ein",
+        "name": "WIRED Effekt: Möbel nimmt Zustand und Position ein",
         "offerid": 22828,
         "partcolors": {
           "color": []
@@ -669661,7 +669661,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Auslöser: Habbo tritt auf Gegenstand",
+        "name": "WIRED Auslöser: User tritt auf Möbel",
         "description": "Effekte werden ausgelöst, wenn ein Habbo auf einen Gegenstand tritt.",
         "adurl": "",
         "offerid": 22831,
@@ -673982,7 +673982,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Puzzlebox Bande",
+        "name": "Puzzlebox-Bande",
         "description": "Für dein Puzzlebox Labyrinth.",
         "adurl": "",
         "offerid": 22980,
@@ -705731,7 +705731,7 @@
         "excludeddynamic": false,
         "furniline": "",
         "id": 4947,
-        "name": "WIRED Effekt: Kickt User aus einem Raum",
+        "name": "WIRED Effekt: Benutzerrauswurf",
         "offerid": 24063,
         "partcolors": {
           "color": []
@@ -708594,7 +708594,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Auslöser: Periodisch lang",
+        "name": "WIRED Auslöser: Effekt wiederholen (lang)",
         "description": "Längere Spiele! Effekte werden jedesmal ausgelöst, wenn eine bestimmte Zeit abgelaufen ist. Wie periodische Auslöser, aber länger!",
         "adurl": "",
         "offerid": 24158,
@@ -708780,7 +708780,7 @@
         "classname": "wf_act_move_to_dir",
         "customparams": "13",
         "defaultdir": 2,
-        "description": "Dieser Effekt ändert die Richtung der Möbel. Wenn die Bewegung blockiert wird, ändert das Möbel abhängig von den Einstellungen die Richtung. Wenn sich ein Habbo neben dem Möbel befindet, wird der Wired Auslöser:Kollision aktiviert.",
+        "description": "Dieser Effekt ändert die Richtung der Möbel. Wenn die Bewegung blockiert wird, ändert das Möbel abhängig von den Einstellungen die Richtung. Wenn sich ein Habbo neben dem Möbel befindet, wird der Wired Auslöser: Kollision aktiviert.",
         "environment": "",
         "excludeddynamic": false,
         "furniline": "",
@@ -708995,7 +708995,7 @@
         "classname": "wf_act_chase",
         "customparams": "11",
         "defaultdir": 0,
-        "description": "Dieser Effekt bewegt die Möbel zum Habbo, der sich am nächsten in der selben Reihe befindet. Wenn sich ein Habbo neben diesem Möbel befindet, wird der Wired Auslöser:Kollision aktiviert.",
+        "description": "Dieser Effekt bewegt die Möbel zum Habbo, der sich am nächsten in der selben Reihe befindet. Wenn sich ein Habbo neben diesem Möbel befindet, wird der Wired Auslöser: Kollision aktiviert.",
         "environment": "",
         "excludeddynamic": false,
         "furniline": "",
@@ -709029,7 +709029,7 @@
         "excludeddynamic": false,
         "furniline": "",
         "id": 5056,
-        "name": "WIRED Bedingung: User ist Teammitglied",
+        "name": "WIRED Bedingung: Teammitglied",
         "offerid": 24172,
         "partcolors": {
           "color": []
@@ -709355,7 +709355,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Blob",
+        "name": "WIRED GAME: Blob",
         "description": "Bringt dem siegreichen Team 1 Punkt ein",
         "adurl": "",
         "offerid": 24183,
@@ -709384,8 +709384,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "Blob",
-        "description": "Bringt dem siegreichen Team 5 Punkte ein. Kann mit Statuswechsel-Wireds sichtbar gemacht werden (der Befehl:furni muss verwendet werden).",
+        "name": "WIRED GAME: Super Blob",
+        "description": "Bringt dem siegreichen Team 5 Punkte ein. Kann mit Statuswechsel-Wireds sichtbar gemacht werden (der Befehl :furni muss verwendet werden).",
         "adurl": "",
         "offerid": 24184,
         "buyout": true,
@@ -710143,7 +710143,7 @@
         "excludeddynamic": false,
         "furniline": "",
         "id": 5094,
-        "name": "WIRED Bedingung: User trägt Badges",
+        "name": "WIRED Bedingung: User trägt Badge",
         "offerid": 24210,
         "partcolors": {
           "color": []
@@ -710172,7 +710172,7 @@
         "excludeddynamic": false,
         "furniline": "",
         "id": 5095,
-        "name": "WIRED Bedingung: Tragen eines Avatar-Effekts",
+        "name": "WIRED Bedingung: User trägt Effekt",
         "offerid": 24211,
         "partcolors": {
           "color": []
@@ -720533,7 +720533,7 @@
         "excludeddynamic": false,
         "furniline": "",
         "id": 5443,
-        "name": "WIRED Negative Bedingung: Useranzahl NICHT innerhalb der Grenzen",
+        "name": "WIRED Bedingung: Useranzahl NICHT innerhalb der Grenzen",
         "offerid": 24559,
         "partcolors": {
           "color": []
@@ -720562,7 +720562,7 @@
         "excludeddynamic": false,
         "furniline": "",
         "id": 5444,
-        "name": "WIRED Negative Bedingung: User hat KEINEN Effekt",
+        "name": "WIRED Negative Bedingung: Tragen KEINEN Effekt",
         "offerid": 24560,
         "partcolors": {
           "color": []
@@ -720620,7 +720620,7 @@
         "excludeddynamic": false,
         "furniline": "",
         "id": 5446,
-        "name": "WIRED Negative Bedingung: User trägt KEIN Badge",
+        "name": "WIRED Negative Bedingung: Tragen KEIN Badge",
         "offerid": 24562,
         "partcolors": {
           "color": []
@@ -720644,7 +720644,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Bedingung: Möbelart stimmt überein",
+        "name": "WIRED Bedingung: Möbel stimmt überein",
         "description": "Auslösen ist erlaubt, wenn das auslösende Möbel eines der ausgewählten Möbel ist oder eines der selben Art.",
         "adurl": "",
         "offerid": 24563,
@@ -720702,7 +720702,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Bedingung: Möbeltyp stimmt NICHT überein",
+        "name": "WIRED Negative Bedingung: Möbel stimmt NICHT überein",
         "description": "Auslösen ist erlaubt, wenn das auslösende Möbel KEINES der ausgewählten Möbel ist oder NICHT eines der selben Art.",
         "adurl": "",
         "offerid": 24565,
@@ -720760,7 +720760,7 @@
         "classname": "wf_act_toggle_to_rnd",
         "customparams": "15",
         "defaultdir": 2,
-        "description": "Dieser Effekt ändert den Zustand der ausgewählten Möbel zufällig.",
+        "description": "Dieser Effekt ändert den Zustand des ausgewählten Möbelstücks zufällig.",
         "environment": "",
         "excludeddynamic": false,
         "furniline": "",
@@ -733458,7 +733458,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Bedingung: Zeitraum aktiv",
+        "name": "WIRED Bedingung: Datum und Uhrzeit",
         "description": "Ermöglicht dir ein spezifisches Datum/Zeitspanne einzustellen, in dem der Wired Effekt funktioniert.",
         "adurl": "",
         "offerid": 24977,
@@ -735733,7 +735733,7 @@
           "color": []
         },
         "name": "Blob",
-        "description": "Vergibt 1 Punkt an das sammelnde Team - kann mit dem Zustand verändern Wired sichtbar gemacht werden (du wirst das Kommando:furni verwenden müssen)",
+        "description": "Vergibt 1 Punkt an das sammelnde Team - kann mit dem Zustand verändern Wired sichtbar gemacht werden (du wirst das Kommando :furni verwenden müssen)",
         "adurl": "",
         "offerid": 25055,
         "buyout": false,
@@ -795159,7 +795159,7 @@
         "excludeddynamic": false,
         "furniline": "",
         "id": 7852,
-        "name": "WIRED Effekt: Bot gibt Handitem",
+        "name": "WIRED Effekt: Handitem geben",
         "offerid": 26968,
         "partcolors": {
           "color": []
@@ -795183,7 +795183,7 @@
         "classname": "wf_act_bot_move",
         "customparams": "22",
         "defaultdir": 0,
-        "description": "Durch diesen Effekt bewegt sich der Bot zu einem der ausgewählten Möbel.",
+        "description": "Durch diesen Effekt bewegt sich der Bot zu einem der ausgewählten Möbel. ",
         "environment": "",
         "excludeddynamic": false,
         "furniline": "",
@@ -795304,7 +795304,7 @@
         "excludeddynamic": false,
         "furniline": "",
         "id": 7857,
-        "name": "WIRED Effekt: Bot spricht oder schreit zu allen Usern",
+        "name": "WIRED Effekt: Bot spricht zu allen Usern",
         "offerid": 26973,
         "partcolors": {
           "color": []
@@ -909211,7 +909211,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Selektor: Möbel nach Höhe",
+        "name": "WIRED Selektor: Möbel mit Höhe",
         "description": "Wählt alle Bodenmöbel aus, deren Höhe zur Einstellung passt: kleiner, gleich oder größer.",
         "adurl": "",
         "offerid": 1100004559,
@@ -909298,7 +909298,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Selektor: Möbel in der Nachbarschaft",
+        "name": "WIRED Selektor: Möbel in der Nähe",
         "description": "Wählt Möbel auf den markierten Feldern rund um einen Habbo oder ein Möbel aus.",
         "adurl": "",
         "offerid": 1100004562,
@@ -909327,7 +909327,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Selektor: Möbel auf Möbeln",
+        "name": "WIRED Selektor: Möbel auf Möbel",
         "description": "Wählt Möbel aus, die auf, unter oder auf gleicher Höhe mit den Quellmöbeln stehen.",
         "adurl": "",
         "offerid": 1100004563,
@@ -909356,7 +909356,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Selektor: Gewählte Möbel",
+        "name": "WIRED Selektor: Ausgewählte Möbel",
         "description": "Wählt genau die Möbel aus, die du in der Box angeklickt hast.",
         "adurl": "",
         "offerid": 1100004564,
@@ -909385,7 +909385,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Selektor: Möbel aus dem Signal",
+        "name": "WIRED Selektor: Möbel vom Signal",
         "description": "Wählt die Möbel aus, die mit dem empfangenen Signal mitgekommen sind.",
         "adurl": "",
         "offerid": 1100004565,
@@ -909414,7 +909414,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Selektor: Habbos im Bereich",
+        "name": "WIRED Selektor: User im Bereich",
         "description": "Wählt alle Habbos in einem rechteckigen Bereich des Raums aus.",
         "adurl": "",
         "offerid": 1100004566,
@@ -909443,7 +909443,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Selektor: Habbos nach Aktion",
+        "name": "WIRED Selektor: User nach Aktion",
         "description": "Wählt Habbos aus, die gerade eine bestimmte Handlung ausführen, zum Beispiel winken, tanzen oder sitzen.",
         "adurl": "",
         "offerid": 1100004567,
@@ -909472,7 +909472,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Selektor: Habbos nach Name",
+        "name": "WIRED Selektor: User nach Name",
         "description": "Wählt Habbos, Bots und Haustiere nach ihrem Namen aus.",
         "adurl": "",
         "offerid": 1100004568,
@@ -909501,7 +909501,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Selektor: Habbos nach Typ",
+        "name": "WIRED Selektor: User nach Typ",
         "description": "Wählt Habbos, Bots oder Haustiere aus.",
         "adurl": "",
         "offerid": 1100004569,
@@ -909530,7 +909530,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Selektor: Habbos in einer Gruppe",
+        "name": "WIRED Selektor: User in Gruppe",
         "description": "Wählt alle Habbos aus, die Mitglied der Raumgruppe oder einer gewählten Gruppe sind.",
         "adurl": "",
         "offerid": 1100004570,
@@ -909559,7 +909559,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Selektor: Habbos mit Handitem",
+        "name": "WIRED Selektor: User mit Handitem",
         "description": "Wählt Habbos aus, die einen bestimmten Gegenstand in der Hand halten.",
         "adurl": "",
         "offerid": 1100004571,
@@ -909588,7 +909588,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Selektor: Habbos in der Nachbarschaft",
+        "name": "WIRED Selektor: User in Nähe",
         "description": "Wählt Habbos auf den markierten Feldern rund um einen Habbo oder ein Möbel aus.",
         "adurl": "",
         "offerid": 1100004572,
@@ -909617,7 +909617,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Selektor: Habbos auf Möbeln",
+        "name": "WIRED Selektor: User auf Möbel",
         "description": "Wählt die Habbos aus, die auf den gewählten Möbeln stehen.",
         "adurl": "",
         "offerid": 1100004573,
@@ -909646,7 +909646,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Selektor: Habbos aus dem Signal",
+        "name": "WIRED Selektor: User vom Signal",
         "description": "Wählt die Habbos aus, die mit dem empfangenen Signal mitgekommen sind.",
         "adurl": "",
         "offerid": 1100004574,
@@ -909675,7 +909675,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Selektor: Habbos im Team",
+        "name": "WIRED Selektor: User in Team",
         "description": "Wählt die Habbos eines bestimmten Teams oder aller Teams aus.",
         "adurl": "",
         "offerid": 1100004575,
@@ -909704,7 +909704,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Extra: Möbel filtern",
+        "name": "WIRED Filter: Filter auf X Möbel",
         "description": "Behält von den ausgewählten Möbeln nur eine bestimmte Anzahl.",
         "adurl": "",
         "offerid": 1100004576,
@@ -909733,7 +909733,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Extra: Habbos filtern",
+        "name": "WIRED Filter: Filter auf X User",
         "description": "Behält von den ausgewählten Habbos nur eine bestimmte Anzahl.",
         "adurl": "",
         "offerid": 1100004577,
@@ -930381,7 +930381,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Effekt: Zähler einstellen",
+        "name": "WIRED Effekt: Timer einstellen",
         "description": "Stellt die gewählten Wired-Zähler vor, zurück oder auf eine feste Zeit.",
         "adurl": "",
         "offerid": 1100005289,
@@ -930410,7 +930410,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Effekt: Einfrieren",
+        "name": "WIRED Effekt: Habbo einfrieren",
         "description": "Friert die Habbos aus der Auswahl ein, mit einem Effekt nach Wahl. Sie können nicht mehr laufen, bis sie aufgetaut werden.",
         "adurl": "",
         "offerid": 1100005290,
@@ -930468,7 +930468,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Effekt: User schieben und drehen",
+        "name": "WIRED Effekt: User bewegen und drehen",
         "description": "Schiebt die Habbos aus der Auswahl in eine Richtung und dreht sie.",
         "adurl": "",
         "offerid": 1100005292,
@@ -930497,7 +930497,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Negativer Effekt: Stapel aufrufen",
+        "name": "WIRED Negativer Effekt: Stapel ausführen",
         "description": "Führt andere Wired-Stapel aus, aber nur, wenn die Bedingungen dieses Stapels NICHT erfüllt sind.",
         "adurl": "",
         "offerid": 1100005293,
@@ -930584,7 +930584,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Effekt: Höhe setzen",
+        "name": "WIRED Effekt: Möbelhöhe einstellen",
         "description": "Setzt die gewählten Möbel auf eine bestimmte Höhe oder hebt und senkt sie.",
         "adurl": "",
         "offerid": 1100005296,
@@ -930614,7 +930614,7 @@
           "color": []
         },
         "name": "WIRED Effekt: Zufälliger Möbelzustand",
-        "description": "Dieser Effekt ändert den Zustand der ausgewählten Möbel zufällig.",
+        "description": "Dieser Effekt ändert den Zustand des ausgewählten Möbelstücks zufällig.",
         "adurl": "",
         "offerid": 1100005297,
         "buyout": true,
@@ -930642,7 +930642,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Effekt: Auftauen",
+        "name": "WIRED Effekt: Habbo auftauen",
         "description": "Taut eingefrorene Habbos wieder auf, sodass sie laufen können.",
         "adurl": "",
         "offerid": 1100005298,
@@ -930729,7 +930729,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Bedingung: Blickrichtung",
+        "name": "WIRED Bedingung: Richtung des Habbos",
         "description": "Erfüllt, wenn der Habbo in eine der gewählten Richtungen schaut.",
         "adurl": "",
         "offerid": 1100005301,
@@ -930758,7 +930758,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Bedingung: Zählerzeit passt",
+        "name": "WIRED Bedingung: Zeit auf dem Timer stimmt überein",
         "description": "Vergleicht die Zeit auf den gewählten Wired-Zählern mit der eingestellten Zeit: weniger, gleich oder mehr.",
         "adurl": "",
         "offerid": 1100005302,
@@ -930787,7 +930787,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Bedingung: Möbelhöhe passt",
+        "name": "WIRED Bedingung: Möbelhöhe stimmt überein",
         "description": "Erfüllt, wenn die gewählten Möbel auf der eingestellten Höhe stehen, darunter oder darüber.",
         "adurl": "",
         "offerid": 1100005303,
@@ -930816,7 +930816,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Bedingung: Datum passt",
+        "name": "WIRED Bedingung: Datum stimmt überein",
         "description": "Erfüllt, wenn das heutige Datum zur Einstellung passt, zum Beispiel ein bestimmter Tag, Monat oder Wochentag.",
         "adurl": "",
         "offerid": 1100005304,
@@ -930845,7 +930845,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Bedingung: Uhrzeit passt",
+        "name": "WIRED Bedingung: Uhrzeit stimmt überein",
         "description": "Erfüllt, wenn die aktuelle Uhrzeit zur Einstellung passt.",
         "adurl": "",
         "offerid": 1100005305,
@@ -930903,7 +930903,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Bedingung: Möbeltyp stimmt NICHT überein",
+        "name": "WIRED Negative Bedingung: Möbel stimmt NICHT überein",
         "description": "Auslösen ist erlaubt, wenn das auslösende Möbel KEINES der ausgewählten Möbel ist oder NICHT eines der selben Art.",
         "adurl": "",
         "offerid": 1100005307,
@@ -930932,7 +930932,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Negative Bedingung: Auslöser ist NICHT",
+        "name": "WIRED Negative Bedingung: Auslöser stimmt NICHT",
         "description": "Erfüllt, wenn der Auslöser NICHT der eingestellte ist: kein Habbo, Bot oder Haustier dieser Art bzw. mit diesem Namen.",
         "adurl": "",
         "offerid": 1100005308,
@@ -930961,7 +930961,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Negative Bedingung: User führt Handlung NICHT aus",
+        "name": "WIRED Negative Bedingung: User führt KEINE Handlung aus",
         "description": "Erfüllt, wenn der Habbo die gewählte Handlung gerade NICHT ausführt, zum Beispiel nicht winkt, tanzt oder sitzt.",
         "adurl": "",
         "offerid": 1100005309,
@@ -930990,7 +930990,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Negative Bedingung: User trägt KEIN Badge",
+        "name": "WIRED Negative Bedingung: Tragen KEIN Badge",
         "description": "Reagiert wenn der User kein Badge trägt",
         "adurl": "",
         "offerid": 1100005310,
@@ -931019,7 +931019,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Negative Bedingung: User hat KEINEN Effekt",
+        "name": "WIRED Negative Bedingung: Tragen KEINEN Effekt",
         "description": "Reagiert wenn der User keinen Effekt hat.",
         "adurl": "",
         "offerid": 1100005311,
@@ -931048,7 +931048,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Bedingung: Anzahl in der Auswahl",
+        "name": "WIRED Bedingung: Ausgewählte Menge",
         "description": "Zählt die Möbel oder Habbos in der Auswahl und vergleicht die Zahl mit dem eingestellten Wert.",
         "adurl": "",
         "offerid": 1100005312,
@@ -931077,7 +931077,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Bedingung: Möbelart stimmt überein",
+        "name": "WIRED Bedingung: Möbel stimmt überein",
         "description": "Auslösen ist erlaubt, wenn das auslösende Möbel eines der ausgewählten Möbel ist oder eines der selben Art.",
         "adurl": "",
         "offerid": 1100005313,
@@ -931106,7 +931106,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Bedingung: Auslöser ist",
+        "name": "WIRED Bedingung: Auslöser stimmt überein",
         "description": "Erfüllt, wenn der Auslöser der eingestellte ist: ein Habbo, Bot oder Haustier, auf Wunsch mit einem bestimmten Namen.",
         "adurl": "",
         "offerid": 1100005314,
@@ -931135,7 +931135,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Bedingung: User führt Handlung aus",
+        "name": "WIRED Bedingung: User führt eine Handlung aus",
         "description": "Erfüllt, wenn der Habbo gerade die gewählte Handlung ausführt, zum Beispiel winkt, tanzt, sitzt oder ein Schild hochhält.",
         "adurl": "",
         "offerid": 1100005315,
@@ -931169,7 +931169,7 @@
         "excludeddynamic": false,
         "furniline": "",
         "id": 1100005316,
-        "name": "WIRED Auslöser: User klickt User an",
+        "name": "WIRED Auslöser: User klickt auf User",
         "offerid": 1100005316,
         "partcolors": {
           "color": []
@@ -931198,7 +931198,7 @@
         "excludeddynamic": false,
         "furniline": "",
         "id": 1100005317,
-        "name": "WIRED Auslöser: User verlässt Raum",
+        "name": "WIRED Auslöser: User verlässt den Raum",
         "offerid": 1100005317,
         "partcolors": {
           "color": []
@@ -931309,7 +931309,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "WIRED Extra: Ausführungsgrenze",
+        "name": "WIRED Extra: Ausführungslimit",
         "description": "Begrenzt, wie oft der Stapel in einer bestimmten Zeit ausgelöst werden darf.",
         "adurl": "",
         "offerid": 1100005321,
@@ -949956,7 +949956,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Pfeilplatte (8 Richtungen)",
+        "name": "Pfeilplatte",
         "description": "Zeigt in eine von acht Richtungen.",
         "adurl": "",
         "offerid": 1100005964,
@@ -1016679,7 +1016679,7 @@
         "classname": "wf_act_cancel_transaction",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Effekt: Bezahlvorgang abbrechen",
+        "name": "WIRED-Effekt: Zahlung stornieren",
         "description": "Bricht den offenen Bezahlvorgang des Habbos ab.",
         "adurl": "",
         "offerid": 1100009621,
@@ -1016708,7 +1016708,7 @@
         "classname": "wf_act_give_currency",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Effekt: Taler aus Truhe geben",
+        "name": "WIRED Effekt: Gibt Währung aus der Truhe",
         "description": "Gibt dem Habbo Taler aus den ausgewählten Truhen.",
         "adurl": "",
         "offerid": 1100009622,
@@ -1016737,7 +1016737,7 @@
         "classname": "wf_act_give_furni",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Effekt: Möbel aus Truhe geben",
+        "name": "WIRED Effekt: Gibt Möbel aus der Truhe",
         "description": "Gibt dem Habbo Möbel aus den ausgewählten Truhen.",
         "adurl": "",
         "offerid": 1100009623,
@@ -1016766,7 +1016766,7 @@
         "classname": "wf_act_init_transaction",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Effekt: Bezahlvorgang starten",
+        "name": "WIRED-Effekt: Zahlung einleiten",
         "description": "Zeigt dem Habbo das Kauffenster für den ausgewählten Vertrag.",
         "adurl": "",
         "offerid": 1100009624,
@@ -1016795,7 +1016795,7 @@
         "classname": "wf_cnd_chest_has_item_type",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Bedingung: Truhe hat diese Möbelart",
+        "name": "WIRED Bedingung: Truhe enthält Möbeltyp",
         "description": "Prüft, ob die ausgewählten Truhen Möbel dieser Art enthalten.",
         "adurl": "",
         "offerid": 1100009625,
@@ -1016824,7 +1016824,7 @@
         "classname": "wf_cnd_chest_has_items",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Bedingung: Truhe hat genug",
+        "name": "WIRED Bedingung: Truhe hat X Items",
         "description": "Prüft, ob in den ausgewählten Truhen genug Möbel oder Taler liegen.",
         "adurl": "",
         "offerid": 1100009626,
@@ -1016853,7 +1016853,7 @@
         "classname": "wf_contract_payment",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Vertrag: Bezahlung",
+        "name": "WIRED-Vertrag: Zahlungsvertrag",
         "description": "Der Kunde bezahlt. Was danach passiert, bestimmst du mit Wired.",
         "adurl": "",
         "offerid": 1100009627,
@@ -1016882,7 +1016882,7 @@
         "classname": "wf_contract_reward",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Vertrag: Belohnung",
+        "name": "WIRED-Vertrag: Belohnungsvertrag",
         "description": "Der Kunde bekommt Ware aus deiner Truhe, ohne zu bezahlen.",
         "adurl": "",
         "offerid": 1100009628,
@@ -1016911,7 +1016911,7 @@
         "classname": "wf_contract_trade",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Vertrag: Kauf",
+        "name": "WIRED-Vertrag: Tauschvertrag",
         "description": "Der Kunde bezahlt und bekommt Ware aus deiner Truhe.",
         "adurl": "",
         "offerid": 1100009629,
@@ -1016940,7 +1016940,7 @@
         "classname": "wf_storage_coins1",
         "revision": 0,
         "category": "unknown",
-        "name": "Taler-Truhe",
+        "name": "Talertruhe",
         "description": "Sammelt Taler, zum Beispiel die Einnahmen aus deinem Shop.",
         "adurl": "",
         "offerid": 1100009630,
@@ -1016969,7 +1016969,7 @@
         "classname": "wf_storage_coins2",
         "revision": 0,
         "category": "unknown",
-        "name": "Taler-Truhe",
+        "name": "Talertruhe",
         "description": "Sammelt Taler, zum Beispiel die Einnahmen aus deinem Shop.",
         "adurl": "",
         "offerid": 1100009631,
@@ -1016998,7 +1016998,7 @@
         "classname": "wf_storage_furni_starter",
         "revision": 0,
         "category": "unknown",
-        "name": "Kleine Möbel-Truhe",
+        "name": "Starter-Möbeltruhe",
         "description": "Eine kleine Truhe für deine ersten Verkäufe.",
         "adurl": "",
         "offerid": 1100009632,
@@ -1017027,7 +1017027,7 @@
         "classname": "wf_storage_furni1",
         "revision": 0,
         "category": "unknown",
-        "name": "Möbel-Truhe",
+        "name": "Möbeltruhe",
         "description": "Lagert Möbel für deinen Shop. Mit einem Vertrag verkaufst du sie, auch wenn du offline bist.",
         "adurl": "",
         "offerid": 1100009633,
@@ -1017056,7 +1017056,7 @@
         "classname": "wf_storage_furni2",
         "revision": 0,
         "category": "unknown",
-        "name": "Möbel-Truhe",
+        "name": "Möbeltruhe",
         "description": "Lagert Möbel für deinen Shop. Mit einem Vertrag verkaufst du sie, auch wenn du offline bist.",
         "adurl": "",
         "offerid": 1100009634,
@@ -1017085,7 +1017085,7 @@
         "classname": "wf_trg_transaction_complete",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Auslöser: Bezahlung abgeschlossen",
+        "name": "WIRED-Auslöser: Transaktion abgeschlossen",
         "description": "Startet, wenn ein Habbo einen Vertrag bezahlt hat.",
         "adurl": "",
         "offerid": 1100009635,
@@ -1017114,7 +1017114,7 @@
         "classname": "wf_trg_transaction_fail",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Auslöser: Bezahlung abgelehnt",
+        "name": "WIRED-Auslöser: Transaktion fehlgeschlagen",
         "description": "Startet, wenn ein Bezahlvorgang abgebrochen wurde oder nicht geklappt hat.",
         "adurl": "",
         "offerid": 1100009636,
@@ -1021116,7 +1021116,7 @@
         "classname": "wf_act_click_conf",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Effekt: Klickverhalten",
+        "name": "WIRED-Effekt: Klickeinstellungen festlegen",
         "description": "Legt für den auslösenden Habbo fest, was ein Klick auf Habbos und Möbel bewirkt: normal, hinterherlaufen oder durchklicken. Gilt, bis er den Raum verlässt.",
         "adurl": "",
         "offerid": 1100009775,
@@ -1021145,7 +1021145,7 @@
         "classname": "wf_act_furni_to_user",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Effekt: Möbel zum Habbo bewegen",
+        "name": "WIRED Effekt: Möbel zu User bewegen",
         "description": "Bewegt die gewählten Möbel zum auslösenden Habbo.",
         "adurl": "",
         "offerid": 1100009776,
@@ -1021203,7 +1021203,7 @@
         "classname": "wf_act_log",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Effekt: Ins Raum-Log schreiben",
+        "name": "WIRED Effekt: Protokollieren",
         "description": "Schreibt einen Text ins Raum-Log der Wired Creator Tools. Praktisch, um Stapel zu testen.",
         "adurl": "",
         "offerid": 1100009778,
@@ -1021232,7 +1021232,7 @@
         "classname": "wf_act_move_furni_as_group",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Effekt: Möbel als Gruppe bewegen",
+        "name": "WIRED-Effekt: Möbel zu Möbel bewegen",
         "description": "Bewegt mehrere Möbel gemeinsam zu einem Habbo oder Möbel, ohne dass sich ihre Anordnung ändert. Ein Versatz ist möglich.",
         "adurl": "",
         "offerid": 1100009779,
@@ -1021261,7 +1021261,7 @@
         "classname": "wf_act_neg_log",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Negativer Effekt: Ins Raum-Log schreiben",
+        "name": "WIRED Negativer Effekt: Protokollieren",
         "description": "Schreibt einen Text ins Raum-Log, aber nur, wenn die Bedingungen dieses Stapels NICHT erfüllt sind.",
         "adurl": "",
         "offerid": 1100009780,
@@ -1021290,7 +1021290,7 @@
         "classname": "wf_act_place_furni",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Effekt: Möbel vorübergehend platzieren",
+        "name": "Wired-Effekt: Temporäres Möbel platzieren",
         "description": "Stellt eine Kopie eines Vorlage-Möbels an einen Habbo oder ein Möbel. Die Kopie ist nur vorübergehend da und verschwindet, wenn der Raum entladen wird.",
         "adurl": "",
         "offerid": 1100009781,
@@ -1021348,7 +1021348,7 @@
         "classname": "wf_act_rel_mov",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Effekt: Möbel relativ bewegen",
+        "name": "WIRED Effekt: Relative Möbelbewegung",
         "description": "Verschiebt die gewählten Möbel um eine feste Anzahl Felder nach links, rechts, oben oder unten.",
         "adurl": "",
         "offerid": 1100009783,
@@ -1021377,7 +1021377,7 @@
         "classname": "wf_act_remove_furni",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Effekt: Vorübergehende Möbel entfernen",
+        "name": "Wired-Effekt: Temporäres Möbel entfernen",
         "description": "Nimmt Möbel weg, die mit „Möbel vorübergehend platzieren“ gestellt wurden. Echte Möbel bleiben stehen.",
         "adurl": "",
         "offerid": 1100009784,
@@ -1021435,7 +1021435,7 @@
         "classname": "wf_act_send_message",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Effekt: Nachricht senden",
+        "name": "WIRED-Effekt: Link-Nachricht senden",
         "description": "Schickt über WIRED Links eine Nachricht an andere Links, auch in andere Räume. Dort startet „Nachricht empfangen“.",
         "adurl": "",
         "offerid": 1100009786,
@@ -1021464,7 +1021464,7 @@
         "classname": "wf_act_set_highlight",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Effekt: Hervorheben",
+        "name": "WIRED-Effekt: Hervorhebung festlegen",
         "description": "Hebt Möbel oder Habbos hervor: farbiger Umriss, Leuchten, Aufhellen oder Abdunkeln, auf Wunsch pulsierend. Für alle oder nur für den auslösenden Habbo.",
         "adurl": "",
         "offerid": 1100009787,
@@ -1021493,7 +1021493,7 @@
         "classname": "wf_act_set_visibility",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Effekt: Sichtbarkeit",
+        "name": "WIRED-Effekt: Sichtbarkeit festlegen",
         "description": "Macht Möbel oder Habbos unsichtbar oder wieder sichtbar, auf Wunsch mit sanftem Übergang. Für alle oder nur für den auslösenden Habbo.",
         "adurl": "",
         "offerid": 1100009788,
@@ -1021522,7 +1021522,7 @@
         "classname": "wf_act_teleport_to_room",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Effekt: In anderen Raum schicken",
+        "name": "WIRED Effekt: Raumteleportation",
         "description": "Schickt die Habbos aus der Auswahl in einen anderen Raum: in den Raum eines verbundenen Teleporters oder in eine eingegebene Raumnummer.",
         "adurl": "",
         "offerid": 1100009789,
@@ -1021551,7 +1021551,7 @@
         "classname": "wf_act_user_to_furni",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Effekt: Habbo zum Möbel bewegen",
+        "name": "WIRED Effekt: User zu Möbel bewegen",
         "description": "Lässt den auslösenden Habbo zu einem der gewählten Möbel laufen oder springen.",
         "adurl": "",
         "offerid": 1100009790,
@@ -1021609,7 +1021609,7 @@
         "classname": "wf_cnd_neg_has_var",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Negative Bedingung: Hat Variable NICHT",
+        "name": "WIRED Negative Bedingung: Hat KEINE Variable",
         "description": "Erfüllt, wenn die Möbel, die Habbos oder der Raum die gewählte Variable NICHT haben.",
         "adurl": "",
         "offerid": 1100009792,
@@ -1021638,7 +1021638,7 @@
         "classname": "wf_cnd_team_has_rank",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Bedingung: Team hat Platz",
+        "name": "WIRED Bedingung: Team gewinnt",
         "description": "Erfüllt, wenn das Team des Habbos oder ein gewähltes Team im laufenden Spiel auf dem eingestellten Platz liegt.",
         "adurl": "",
         "offerid": 1100009793,
@@ -1021667,7 +1021667,7 @@
         "classname": "wf_cnd_team_has_score",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Bedingung: Team hat Punkte",
+        "name": "WIRED Bedingung: Team hat Punktzahl",
         "description": "Vergleicht die Punkte des Teams im laufenden Spiel mit dem eingestellten Wert.",
         "adurl": "",
         "offerid": 1100009794,
@@ -1021696,7 +1021696,7 @@
         "classname": "wf_cnd_valid_moves",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Bedingung: Gültige Züge",
+        "name": "WIRED Bedingung: Kann Bewegungen ausführen",
         "description": "Erfüllt, wenn die Bewegungseffekte in diesem Stapel ihre Möbel wirklich bewegen können, ohne blockiert zu werden.",
         "adurl": "",
         "offerid": 1100009795,
@@ -1021725,7 +1021725,7 @@
         "classname": "wf_cnd_var_age_match",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Bedingung: Variablenalter passt",
+        "name": "WIRED Bedingung: Variablenalter",
         "description": "Prüft, wie lange es her ist, dass eine Variable angelegt oder zuletzt geändert wurde.",
         "adurl": "",
         "offerid": 1100009796,
@@ -1021754,7 +1021754,7 @@
         "classname": "wf_cnd_var_val_match",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Bedingung: Variablenwert passt",
+        "name": "WIRED Bedingung: Variablenwert",
         "description": "Vergleicht den Wert einer Variable mit einer Zahl oder dem Wert einer anderen Variable.",
         "adurl": "",
         "offerid": 1100009797,
@@ -1021783,7 +1021783,7 @@
         "classname": "wf_link",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Link",
+        "name": "WIRED-Link",
         "description": "Verbindet Räume: Nachrichten von „Nachricht senden“ kommen an allen Links im selben Netz an. Klick als Besitzer darauf, um ihn einzurichten.",
         "adurl": "",
         "offerid": 1100009798,
@@ -1021841,7 +1021841,7 @@
         "classname": "wf_slc_users_with_var",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Selektor: Habbos mit Variable",
+        "name": "WIRED Selektor: User mit Variable",
         "description": "Wählt Habbos aus, die eine bestimmte Variable haben, auf Wunsch nur mit passendem Wert.",
         "adurl": "",
         "offerid": 1100009800,
@@ -1021899,7 +1021899,7 @@
         "classname": "wf_trg_receive_message",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Auslöser: Nachricht empfangen",
+        "name": "WIRED-Auslöser: Link-Nachricht empfangen",
         "description": "Effekte werden ausgelöst, wenn einer der gewählten WIRED Links eine Nachricht empfängt.",
         "adurl": "",
         "offerid": 1100009802,
@@ -1021928,7 +1021928,7 @@
         "classname": "wf_trg_room_initializes",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Auslöser: Raum wird geladen",
+        "name": "WIRED-Auslöser: Raum initialisiert",
         "description": "Löst einmal aus, wenn der Raum geladen wird, also wenn ihn der erste Habbo betritt.",
         "adurl": "",
         "offerid": 1100009803,
@@ -1021957,7 +1021957,7 @@
         "classname": "wf_trg_var_changed",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Auslöser: Variable geändert",
+        "name": "WIRED Auslöser: Variable verändert",
         "description": "Effekte werden ausgelöst, wenn eine Variable angelegt, geändert oder entfernt wird.",
         "adurl": "",
         "offerid": 1100009804,
@@ -1021986,7 +1021986,7 @@
         "classname": "wf_var_context",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Variable: Kontext",
+        "name": "WIRED Variable: Kontext-Variable",
         "description": "Eine Variable, die nur während eines Durchlaufs gilt. Damit gibst du Werte von Box zu Box weiter.",
         "adurl": "",
         "offerid": 1100009805,
@@ -1022073,7 +1022073,7 @@
         "classname": "wf_var_furni",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Variable: Möbel",
+        "name": "WIRED Variable: Möbel-Variable",
         "description": "Legt eine Variable an, die Möbel haben können.",
         "adurl": "",
         "offerid": 1100009808,
@@ -1022102,7 +1022102,7 @@
         "classname": "wf_var_pointer",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Variable: Zeiger",
+        "name": "WIRED Variable: Zeiger-Variable",
         "description": "Zeigt auf eine andere Variable, die im Durchlauf feststeht. Lesen und Schreiben gehen dorthin.",
         "adurl": "",
         "offerid": 1100009809,
@@ -1022131,7 +1022131,7 @@
         "classname": "wf_var_quest_chain",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Variable: Questreihe",
+        "name": "Wired Variable: Quest",
         "description": "Liest den Fortschritt eines Habbos in einer Questreihe.",
         "adurl": "",
         "offerid": 1100009810,
@@ -1022160,7 +1022160,7 @@
         "classname": "wf_var_quest",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Variable: Quest",
+        "name": "Wired Variable: Quest",
         "description": "Liest den Fortschritt eines Habbos in einer Quest.",
         "adurl": "",
         "offerid": 1100009811,
@@ -1022189,7 +1022189,7 @@
         "classname": "wf_var_reference",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Variable: Referenz",
+        "name": "WIRED Variable: Aus einem anderen Raum",
         "description": "Liest eine geteilte Variable aus einem anderen deiner Räume.",
         "adurl": "",
         "offerid": 1100009812,
@@ -1022218,7 +1022218,7 @@
         "classname": "wf_var_room",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Variable: Raum",
+        "name": "WIRED Variable: Globale Variable",
         "description": "Legt eine Variable für den ganzen Raum an.",
         "adurl": "",
         "offerid": 1100009813,
@@ -1022247,7 +1022247,7 @@
         "classname": "wf_var_user",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Variable: Habbo",
+        "name": "WIRED Variable: User-Variable",
         "description": "Legt eine Variable an, die Habbos haben können.",
         "adurl": "",
         "offerid": 1100009814,
@@ -1022334,7 +1022334,7 @@
         "classname": "wf_xtra_custom_contract",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Extra: Eigener Vertrag",
+        "name": "WIRED Add-on: Flexibler Vertrag",
         "description": "Macht aus „Bezahlvorgang starten“ einen eigenen Vertrag: was der Habbo bezahlt und was er dafür aus deinen Truhen bekommt.",
         "adurl": "",
         "offerid": 1100009817,
@@ -1022363,7 +1022363,7 @@
         "classname": "wf_xtra_exec_in_order",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Extra: In Reihenfolge",
+        "name": "WIRED Extra: Ausführung in Reihenfolge",
         "description": "Die Effekte dieses Stapels laufen in ihrer Reihenfolge im Stapel ab, von unten nach oben. Zu sehen vor allem bei Möbelbewegungen.",
         "adurl": "",
         "offerid": 1100009818,
@@ -1022392,7 +1022392,7 @@
         "classname": "wf_xtra_filter_furni_by_var",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Extra: Möbel nach Variable filtern",
+        "name": "WIRED Filter: Möbel mit der höchsten/niedrigsten Variable",
         "description": "Behält die Möbel mit dem höchsten oder niedrigsten Wert einer Variable.",
         "adurl": "",
         "offerid": 1100009819,
@@ -1022421,7 +1022421,7 @@
         "classname": "wf_xtra_filter_users_by_var",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Extra: Habbos nach Variable filtern",
+        "name": "WIRED Filter: User mit der höchsten/niedrigsten Variable",
         "description": "Behält die Habbos mit dem höchsten oder niedrigsten Wert einer Variable.",
         "adurl": "",
         "offerid": 1100009820,
@@ -1022450,7 +1022450,7 @@
         "classname": "wf_xtra_link_speaker",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Extra: Link-Sprecher",
+        "name": "WIRED-Link-Lautsprecher",
         "description": "Zeigt Nachrichten, die über die gewählten WIRED Links ankommen, allen im Raum an.",
         "adurl": "",
         "offerid": 1100009821,
@@ -1022479,7 +1022479,7 @@
         "classname": "wf_xtra_mov_carry_users",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Extra: Habbos mitnehmen",
+        "name": "WIRED Extra: User tragen",
         "description": "Habbos, die auf einem bewegten Möbel stehen, fahren mit.",
         "adurl": "",
         "offerid": 1100009822,
@@ -1022537,7 +1022537,7 @@
         "classname": "wf_xtra_mov_no_animation",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Extra: Bewegen ohne Animation",
+        "name": "WIRED Extra: Bewegungsanimation ausschalten",
         "description": "Bewegte Möbel springen sofort ans Ziel, ohne sichtbare Bewegung.",
         "adurl": "",
         "offerid": 1100009824,
@@ -1022566,7 +1022566,7 @@
         "classname": "wf_xtra_mov_physics",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Extra: Physik",
+        "name": "WIRED Extra: Bewegungsoptionen",
         "description": "Legt fest, wie sich Möbel bewegen: Höhe halten, durch Möbel oder Habbos hindurch und welche Möbel den Weg versperren.",
         "adurl": "",
         "offerid": 1100009825,
@@ -1022595,7 +1022595,7 @@
         "classname": "wf_xtra_rotate_to_dir",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Extra: Projektil",
+        "name": "WIRED Add-on: Projektil",
         "description": "Lässt bewegte Möbel wie ein Geschoss in eine Richtung fliegen, mit Weite, Tempo und Bogen nach Wahl.",
         "adurl": "",
         "offerid": 1100009826,
@@ -1022624,7 +1022624,7 @@
         "classname": "wf_xtra_scan_chest_furni_by_type",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Extra: Truhe nach Möbelart zählen",
+        "name": "WIRED Scanner Add-on: Truhen-Möbel vom Typ",
         "description": "Zählt, wie viele Möbel einer Art in den gewählten Truhen liegen, und legt die Zahl in eine Variable.",
         "adurl": "",
         "offerid": 1100009827,
@@ -1022653,7 +1022653,7 @@
         "classname": "wf_xtra_text_input_variable",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Extra: Zahl aus dem Chat",
+        "name": "WIRED Text-Extra: Variable erfassen",
         "description": "Nimmt eine Zahl oder ein Wort aus dem, was der Habbo sagt, und legt sie in eine Variable.",
         "adurl": "",
         "offerid": 1100009828,
@@ -1022682,7 +1022682,7 @@
         "classname": "wf_xtra_text_output_furni_name",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Extra: Platzhalter Möbelname",
+        "name": "WIRED Text Add-on: Möbelname Placeholder",
         "description": "Stellt einen Platzhalter bereit, der in Wired-Texten durch den Namen eines Möbels ersetzt wird.",
         "adurl": "",
         "offerid": 1100009829,
@@ -1022711,7 +1022711,7 @@
         "classname": "wf_xtra_text_output_username",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Extra: Platzhalter Habbo-Name",
+        "name": "WIRED Text-Extra: Usernamen ausgeben",
         "description": "Stellt einen Platzhalter bereit, der in Wired-Texten durch den Namen eines Habbos ersetzt wird.",
         "adurl": "",
         "offerid": 1100009830,
@@ -1022740,7 +1022740,7 @@
         "classname": "wf_xtra_text_output_variable",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Extra: Variable als Text",
+        "name": "WIRED Text-Extra: Variable ausgeben",
         "description": "Stellt einen Platzhalter bereit, der in Wired-Texten durch den Wert einer Variable ersetzt wird.",
         "adurl": "",
         "offerid": 1100009831,
@@ -1022769,7 +1022769,7 @@
         "classname": "wf_xtra_var_import",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Extra: Zusätze übernehmen",
+        "name": "Variablen Extra: Importieren",
         "description": "Übernimmt Textverbinder, Stufensystem und Anzeigen, die in einem anderen deiner Räume mit „Zusätze teilen“ freigegeben wurden.",
         "adurl": "",
         "offerid": 1100009832,
@@ -1022798,7 +1022798,7 @@
         "classname": "wf_xtra_var_leaderboard",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Extra: Rangliste",
+        "name": "Variablen Extra: Rangliste",
         "description": "Zeigt eine Rangliste nach dem Wert einer Variable an.",
         "adurl": "",
         "offerid": 1100009833,
@@ -1022827,7 +1022827,7 @@
         "classname": "wf_xtra_var_lvlup_system",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Extra: Stufensystem",
+        "name": "Variablen Extra: Levelsystem",
         "description": "Macht aus einer Variable ein Stufensystem: Erfahrungspunkte werden zu Stufen.",
         "adurl": "",
         "offerid": 1100009834,
@@ -1022856,7 +1022856,7 @@
         "classname": "wf_xtra_var_share",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Extra: Zusätze teilen",
+        "name": "Variablen Extra: Teilen",
         "description": "Gibt Textverbinder, Stufensystem und Anzeigen dieser Variable für deine anderen Räume frei.",
         "adurl": "",
         "offerid": 1100009835,
@@ -1022885,7 +1022885,7 @@
         "classname": "wf_xtra_var_text_connector",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Extra: Textverbinder",
+        "name": "Variablen Extra: Text-Verknüpfung",
         "description": "Ordnet den Zahlen einer Variable Texte zu, zum Beispiel 1 = Rot und 2 = Blau.",
         "adurl": "",
         "offerid": 1100009836,
@@ -1022914,7 +1022914,7 @@
         "classname": "wf_xtra_var_time_util",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Extra: Zeitwerkzeuge",
+        "name": "Variablen Extra: Zeit-Verknüpfung",
         "description": "Zerlegt einen Zeitwert in Teile wie Tag, Monat, Stunde oder Minute.",
         "adurl": "",
         "offerid": 1100009837,
@@ -1022943,7 +1022943,7 @@
         "classname": "wf_xtra_varfx_boss",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Extra: Anzeige Endgegner",
+        "name": "Variable FX: Boss Gesundheitsleiste",
         "description": "Zeigt den Wert einer Variable als Lebensleiste eines Endgegners an.",
         "adurl": "",
         "offerid": 1100009838,
@@ -1022972,7 +1022972,7 @@
         "classname": "wf_xtra_varfx_hp",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Extra: Anzeige Lebenspunkte",
+        "name": "Variable FX: Gesundheitspunkte",
         "description": "Zeigt den Wert einer Variable als Lebenspunkte über dem Habbo an.",
         "adurl": "",
         "offerid": 1100009839,
@@ -1023001,7 +1023001,7 @@
         "classname": "wf_xtra_varfx_levelling",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Extra: Anzeige Stufe",
+        "name": "Variable FX: Levelling-Fortschritt",
         "description": "Zeigt den Wert einer Variable als Stufe mit Fortschritt an.",
         "adurl": "",
         "offerid": 1100009840,
@@ -1023030,7 +1023030,7 @@
         "classname": "wf_xtra_varfx_number",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Extra: Anzeige Zahl",
+        "name": "Variable FX: Nummern-Anzeige",
         "description": "Zeigt den Wert einer Variable als Zahl an.",
         "adurl": "",
         "offerid": 1100009841,
@@ -1023059,7 +1023059,7 @@
         "classname": "wf_xtra_varfx_prog",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Extra: Anzeige Fortschritt",
+        "name": "Variable FX: Fortschrittsbalken",
         "description": "Zeigt den Wert einer Variable als Fortschrittsbalken an.",
         "adurl": "",
         "offerid": 1100009842,
@@ -1023088,7 +1023088,7 @@
         "classname": "wf_xtra_varfx_status",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Extra: Anzeige Status",
+        "name": "Variable FX: Status-Balken",
         "description": "Zeigt den Wert einer Variable als Statusbalken an.",
         "adurl": "",
         "offerid": 1100009843,
@@ -1023117,7 +1023117,7 @@
         "classname": "wf_trg_receive_dataframe",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Auslöser: Datenpaket empfangen",
+        "name": "WIRED-Auslöser: Link-Datenframe empfangen",
         "description": "Effekte werden ausgelöst, wenn über einen WIRED Link ein Datenpaket ankommt. Die Werte landen in Variablen.",
         "adurl": "",
         "offerid": 1100009844,
@@ -1023262,7 +1023262,7 @@
         "classname": "wf_act_send_dataframe",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Effekt: Datenpaket senden",
+        "name": "WIRED-Effekt: Link-Datenframe senden",
         "description": "Schickt die Werte von Variablen über WIRED Links an andere Links, auch in andere Räume.",
         "adurl": "",
         "offerid": 1100009849,
@@ -1023291,7 +1023291,7 @@
         "classname": "wf_label",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Label",
+        "name": "WIRED-Beschriftung",
         "description": "Zeigt einen Text als Sprechblase über dem Möbel. Text, Farbe und Sichtbarkeit lassen sich einstellen und mit Wired ändern.",
         "adurl": "",
         "offerid": 1100009850,
@@ -1023320,7 +1023320,7 @@
         "classname": "wf_room_linker",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Raumverbinder",
+        "name": "WIRED Raum-Verlinker",
         "description": "Ein Paar wie ein Teleporter: „In anderen Raum schicken“ bringt Habbos damit in den Raum des verbundenen Raumverbinders.",
         "adurl": "",
         "offerid": 1100009851,
@@ -1023494,7 +1023494,7 @@
         "classname": "wf_xtra_var_web_api",
         "revision": 0,
         "category": "unknown",
-        "name": "WIRED Extra: Variablen-Web-API",
+        "name": "Variable Global Add-on: Web API",
         "description": "Erlaubt, Variablen dieses Raums mit einem Schlüssel über eine Web-Schnittstelle zu lesen und zu schreiben. Muss im Hotel eingeschaltet sein.",
         "adurl": "",
         "offerid": 1100009857,
