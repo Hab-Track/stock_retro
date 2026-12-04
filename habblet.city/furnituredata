@@ -2,6 +2,35 @@
   "roomitemtypes": {
     "furnitype": [
       {
+        "id": 886667613,
+        "classname": "EquipamentoVintage",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 2,
+        "partcolors": {
+          "color": []
+        },
+        "name": "TV do Assustado",
+        "description": "O Podcast do Assustado apresenta…",
+        "adurl": "",
+        "offerid": 886667613,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
         "id": 886667612,
         "classname": "shadow_rare_dragon_candy",
         "revision": 0,
@@ -737,7 +766,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_cprim26_5000",
+        "name": "Conquista Prismática - 5000 Pontos de Conquista",
         "description": "",
         "adurl": "",
         "offerid": 886667564,
@@ -766,7 +795,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_cprim26_1500",
+        "name": "Conquista Prismática - 1500 Pontos de Conquista",
         "description": "",
         "adurl": "",
         "offerid": 886667563,
@@ -795,7 +824,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_cprim26_500",
+        "name": "Conquista Prismática - 500 Pontos de Conquista",
         "description": "",
         "adurl": "",
         "offerid": 886667562,
