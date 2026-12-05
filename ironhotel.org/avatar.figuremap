@@ -86950,7 +86950,7 @@
     },
     {
       "id": "hair_U_ClubedoLaco",
-      "revision": 998789946,
+      "revision": 998789954,
       "parts": [
         {
           "id": 110000872,
@@ -87039,27 +87039,27 @@
       ]
     },
     {
-      "id": "shirt_U_AlunoModelo",
+      "id": "shirt_U_AlunoModelo1",
       "revision": 998789953,
       "parts": [
         {
-          "id": 998789953,
+          "id": 3897489,
           "type": "ch"
         },
         {
-          "id": 998789954,
+          "id": 3897490,
+          "type": "ch"
+        },
+        {
+          "id": 3897490,
           "type": "ls"
         },
         {
-          "id": 998789954,
+          "id": 3897490,
           "type": "rs"
         },
         {
-          "id": 998789960,
-          "type": "ch"
-        },
-        {
-          "id": 998789960,
+          "id": 3897492,
           "type": "ch"
         }
       ]
