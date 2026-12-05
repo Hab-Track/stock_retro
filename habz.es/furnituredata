@@ -1240465,6 +1240465,28 @@
         "canstandon": false,
         "cansiton": false,
         "canlayon": false
+      },
+      {
+        "id": 2000016748,
+        "classname": "yt_background",
+        "revision": 1235868,
+        "category": "general",
+        "xdim": 1,
+        "ydim": 1,
+        "name": "yt background",
+        "description": "Añadido con el importador de furnis",
+        "adurl": "",
+        "offerid": 2000016748,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "interactiontype": "yt_bg"
       }
     ]
   },
