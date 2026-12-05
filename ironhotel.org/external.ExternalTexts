@@ -767,7 +767,7 @@
   "badge_desc_ACH_MonsterPlantQuestCompleted": "Por concluir %limit% missões da planta-monstro",
   "badge_desc_ACH_MonsterPlantShapeCollector": "Por juntar %limit% formas de planta-monstro",
   "badge_desc_ACH_MonsterPlantTreater": "Por cuidar de %limit% plantas-monstro",
-  "badge_desc_ACH_MonsterPlantUnluckyGardener": "Por falhar %limitvezes em pegar a semente ao cruzar plantas-monstro",
+  "badge_desc_ACH_MonsterPlantUnluckyGardener": "Por falhar %limit% vezes em pegar a semente ao cruzar plantas-monstro",
   "badge_desc_ACH_Motto1": "Por mudar seu estado pela primeira vez.",
   "badge_desc_ACH_Motto1_HHCA": "Por mudar seu estado e nos deixar saber o que você está pensando. Vale 10 pixels.",
   "badge_desc_ACH_MusicCollector": "Eu adquiri %limit% músicas!",
@@ -4330,7 +4330,7 @@
   "badge_name_ACH_MGM8": "Baile VIII",
   "badge_name_ACH_MGM9": "Festa IX",
   "badge_name_ACH_MonsterPlantBreeder": "Reprodutor de planta-monstro %roman%",
-  "badge_name_ACH_MonsterPlantColorCollector": "%realname% é um Colecionador de cores de plantas-monstro %roman%",
+  "badge_name_ACH_MonsterPlantColorCollector": "Colecionador de cores de plantas-monstro %roman%",
   "badge_name_ACH_MonsterPlantGardenOfDeath": "Jardineiro da morte %roman%",
   "badge_name_ACH_MonsterPlantHealer": "Curador de planta-monstro %roman%",
   "badge_name_ACH_MonsterPlantQuestCompleted": "Aventureiro de planta-monstro %roman%",
@@ -55071,5 +55071,9 @@
   "badge_name_ORLE0027": "Anel Mikaelson ",
   "badge_desc_ORLE0027": "O feitiço de Esther que baniu o fogo do sol; a joia ancestral que blinda a família original contra a luz, permitindo que a linhagem primordial governe o mundo de dia.",
   "earnings.notify.icon": "https://cdn.ironhotel.org/static_iron/c_images/notifications/1791839035-lucros.png",
-  "campaign.calendar.natal26.title": "Calendário de Natal 2026"
+  "campaign.calendar.natal26.title": "Calendário de Natal 2026",
+  "infostand.pet.raritylevel.11": "Secreta",
+  "inventory.pets.retire": "Mandar ao Retiro",
+  "inventory.pets.retire.title": "Mandar o seu mascote para o retiro?",
+  "inventory.pets.retire.desc": "O Retiro dos Mascotes vai cuidá-los muito bem para sempre. Esse mascote não aparecerá mais no seu inventário e não estará mais disponível para você. Essa ação não pode ser desfeita. Continuar?"
 }
