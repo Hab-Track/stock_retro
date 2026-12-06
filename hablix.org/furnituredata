@@ -501018,12 +501018,12 @@
         "name": "Golden Sakura",
         "description": "CF_350_goldenbranch desc",
         "adurl": "",
-        "offerid": -1,
-        "buyout": false,
+        "offerid": 33923,
+        "buyout": true,
         "rentofferid": -1,
         "rentbuyout": false,
         "bc": false,
-        "excludeddynamic": false,
+        "excludeddynamic": true,
         "customparams": "",
         "specialtype": 1,
         "canstandon": false,
@@ -522809,8 +522809,8 @@
         "name": "Survivalist Emplacement",
         "description": "nft_h26_emplacement desc",
         "adurl": "",
-        "offerid": 35040,
-        "buyout": true,
+        "offerid": -1,
+        "buyout": false,
         "rentofferid": -1,
         "rentbuyout": false,
         "bc": false,
@@ -528606,7 +528606,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "nft_emerald_penguin_5000 name",
+        "name": "Emerald Penguin",
         "description": "nft_emerald_penguin_5000 desc",
         "adurl": "",
         "offerid": -1,
@@ -528635,7 +528635,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "nft_h26_candycanedragonlamp name",
+        "name": "Candy Cane Dragon Lamp",
         "description": "nft_h26_candycanedragonlamp desc",
         "adurl": "",
         "offerid": -1,
@@ -528664,7 +528664,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "nft_h26_iceskaterack name",
+        "name": "Ice Skate Rack",
         "description": "nft_h26_iceskaterack desc",
         "adurl": "",
         "offerid": -1,
@@ -528693,7 +528693,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "nft_h26_nutcrackerfrank name",
+        "name": "Nutcracker Frank",
         "description": "nft_h26_nutcrackerfrank desc",
         "adurl": "",
         "offerid": -1,
@@ -528722,7 +528722,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "nft_h26_santa3000figure name",
+        "name": "Santa3000 Action Figure",
         "description": "nft_h26_santa3000figure desc",
         "adurl": "",
         "offerid": -1,
@@ -528751,7 +528751,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "nft_h26_whackapenguin name",
+        "name": "Whack-a-Penguin Machine",
         "description": "nft_h26_whackapenguin desc",
         "adurl": "",
         "offerid": -1,
@@ -528780,7 +528780,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "nft_h26_xmastree_bronze name",
+        "name": "Bronze Xmas Tree",
         "description": "nft_h26_xmastree_bronze desc",
         "adurl": "",
         "offerid": -1,
@@ -528809,7 +528809,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "nft_h26_xmastree_gold name",
+        "name": "Gold Xmas Tree",
         "description": "nft_h26_xmastree_gold desc",
         "adurl": "",
         "offerid": -1,
@@ -528838,7 +528838,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "nft_h26_xmastree_silver name",
+        "name": "Silver Xmas Tree",
         "description": "nft_h26_xmastree_silver desc",
         "adurl": "",
         "offerid": -1,
@@ -528867,7 +528867,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "nft_h26_xmastree_trippy name",
+        "name": "Trippy Xmas Tree",
         "description": "nft_h26_xmastree_trippy desc",
         "adurl": "",
         "offerid": -1,
@@ -529019,7 +529019,7 @@
         "buyout": true,
         "rentofferid": -1,
         "rentbuyout": false,
-        "bc": false,
+        "bc": true,
         "excludeddynamic": false,
         "customparams": "",
         "specialtype": 1,
@@ -529251,7 +529251,7 @@
         "buyout": true,
         "rentofferid": -1,
         "rentbuyout": false,
-        "bc": false,
+        "bc": true,
         "excludeddynamic": false,
         "customparams": "",
         "specialtype": 1,
@@ -529534,14 +529534,14 @@
         "partcolors": {
           "color": []
         },
-        "name": "Theme Park Tote",
+        "name": "Theme Park Tote (non-crackable)",
         "description": "xmas_c26_parktoteb desc",
         "adurl": "",
-        "offerid": -1,
+        "offerid": 35542,
         "buyout": false,
         "rentofferid": -1,
         "rentbuyout": false,
-        "bc": false,
+        "bc": true,
         "excludeddynamic": false,
         "customparams": "",
         "specialtype": 1,
@@ -529744,7 +529744,7 @@
         "buyout": true,
         "rentofferid": -1,
         "rentbuyout": false,
-        "bc": false,
+        "bc": true,
         "excludeddynamic": false,
         "customparams": "248",
         "specialtype": 1,
@@ -529882,7 +529882,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_r26_merryarcade name",
+        "name": "Merry Arcade Machine",
         "description": "xmas_r26_merryarcade desc",
         "adurl": "",
         "offerid": -1,
@@ -529911,7 +529911,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_r26_minimerrygoround name",
+        "name": "Miniature Merry-Go-Round",
         "description": "xmas_r26_minimerrygoround desc",
         "adurl": "",
         "offerid": -1,
@@ -529940,7 +529940,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "clothing_nft26_candycanecane name",
+        "name": "Candy Cane Cane",
         "description": "clothing_nft26_candycanecane desc",
         "adurl": "",
         "offerid": -1,
@@ -529969,7 +529969,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "clothing_nft26_candycanehair name",
+        "name": "Candy Cane Hair",
         "description": "clothing_nft26_candycanehair desc",
         "adurl": "",
         "offerid": -1,
@@ -530114,7 +530114,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "clothing_nft26_nutcrackerface name",
+        "name": "Nutcracker’s Face",
         "description": "clothing_nft26_nutcrackerface desc",
         "adurl": "",
         "offerid": -1,
@@ -530143,7 +530143,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "clothing_nft26_nutcrackerhat name",
+        "name": "Nutcracker’s Hat",
         "description": "clothing_nft26_nutcrackerhat desc",
         "adurl": "",
         "offerid": -1,
@@ -530172,7 +530172,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "clothing_nft26_penguinheadband name",
+        "name": "Penguin Headband",
         "description": "clothing_nft26_penguinheadband desc",
         "adurl": "",
         "offerid": -1,
@@ -530201,7 +530201,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "clothing_nft26_polarbearhat name",
+        "name": "Floppy Polar Bear Hat",
         "description": "clothing_nft26_polarbearhat desc",
         "adurl": "",
         "offerid": -1,
@@ -530230,7 +530230,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "clothing_nft26_snowcoat name",
+        "name": "Snowstorm Coat",
         "description": "clothing_nft26_snowcoat desc",
         "adurl": "",
         "offerid": -1,
@@ -530259,7 +530259,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "clothing_nft26_starchestprint name",
+        "name": "Starry Chest Print",
         "description": "clothing_nft26_starchestprint desc",
         "adurl": "",
         "offerid": -1,
@@ -530288,7 +530288,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "clothing_nft26_starcrown name",
+        "name": "Crown of Starlight",
         "description": "clothing_nft26_starcrown desc",
         "adurl": "",
         "offerid": -1,
@@ -530317,7 +530317,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "clothing_nft26_starfriend name",
+        "name": "Starlit Friend",
         "description": "clothing_nft26_starfriend desc",
         "adurl": "",
         "offerid": -1,
@@ -530346,7 +530346,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "clothing_nft26_starkeyring name",
+        "name": "Star Keyring",
         "description": "clothing_nft26_starkeyring desc",
         "adurl": "",
         "offerid": -1,
@@ -530375,7 +530375,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "nft_h26_candycanecandle name",
+        "name": "Candy Cane Candle",
         "description": "nft_h26_candycanecandle desc",
         "adurl": "",
         "offerid": -1,
@@ -530404,11 +530404,11 @@
         "partcolors": {
           "color": []
         },
-        "name": "nft_h26_nutbowl name",
-        "description": "nft_h26_nutbowl desc",
+        "name": "Festive Nut Bowl",
+        "description": "Festive Nutbowl",
         "adurl": "",
-        "offerid": -1,
-        "buyout": false,
+        "offerid": 35376,
+        "buyout": true,
         "rentofferid": -1,
         "rentbuyout": false,
         "bc": false,
@@ -530926,7 +530926,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_cloth_c26_winterprincesshair name",
+        "name": "Winter Princess Hair",
         "description": "xmas_cloth_c26_winterprincesshair desc",
         "adurl": "",
         "offerid": -1,
@@ -530984,10 +530984,10 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_cloth_r26_polarbearcub name",
+        "name": "Polar Bear Cub",
         "description": "xmas_cloth_r26_polarbearcub desc",
         "adurl": "",
-        "offerid": -1,
+        "offerid": 35553,
         "buyout": false,
         "rentofferid": -1,
         "rentbuyout": false,
@@ -531013,7 +531013,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_cloth_r26_reindeerscarf name",
+        "name": "Plush Reindeer Scarf",
         "description": "xmas_cloth_r26_reindeerscarf desc",
         "adurl": "",
         "offerid": -1,
@@ -533433,11 +533433,11 @@
         "partcolors": {
           "color": []
         },
-        "name": "nft_h26_candycane name",
+        "name": "Sweet Candy Cane",
         "description": "nft_h26_candycane desc",
         "adurl": "",
-        "offerid": -1,
-        "buyout": false,
+        "offerid": 35505,
+        "buyout": true,
         "rentofferid": -1,
         "rentbuyout": false,
         "bc": false,
@@ -552861,7 +552861,7 @@
         "classname": "nft_h26_candycaneheart",
         "revision": 76088,
         "category": "other",
-        "name": "nft_h26_candycaneheart name",
+        "name": "Candy Cane Heart",
         "description": "nft_h26_candycaneheart desc",
         "adurl": "",
         "offerid": -1,
