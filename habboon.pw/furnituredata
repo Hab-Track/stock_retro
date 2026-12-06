@@ -373281,7 +373281,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "trophy_snowstorm_bronze name",
+        "name": "Bronze Dragon Trophy",
         "description": "trophy_snowstorm_bronze desc",
         "adurl": "",
         "offerid": -1,
@@ -373310,7 +373310,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "trophy_snowstorm_silver name",
+        "name": "Silver Dragon Trophy",
         "description": "trophy_snowstorm_silver desc",
         "adurl": "",
         "offerid": -1,
@@ -373368,7 +373368,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "trophy_snowstorm_gold name",
+        "name": "Gold Dragon Trophy",
         "description": "trophy_snowstorm_gold desc",
         "adurl": "",
         "offerid": -1,
@@ -570458,6 +570458,35 @@
           "color": []
         },
         "name": "Tyrian Dragon Lamp",
+        "description": "",
+        "adurl": "",
+        "offerid": -1,
+        "buyout": true,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": true,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 0,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 30178,
+        "classname": "origins_rare_icecream*1040\n",
+        "revision": 1337,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Tyrian Ice Cream Machine",
         "description": "",
         "adurl": "",
         "offerid": -1,
