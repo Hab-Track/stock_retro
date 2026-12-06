@@ -2,6 +2,818 @@
   "roomitemtypes": {
     "furnitype": [
       {
+        "id": 886667659,
+        "classname": "op_mihawk_leviathan_rip",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 3,
+        "partcolors": {
+          "color": []
+        },
+        "name": "op_mihawk_leviathan_rip",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667659,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667658,
+        "classname": "dbz_habberge_flaming_egg_rip",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "dbz_habberge_flaming_egg_rip",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667658,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667656,
+        "classname": "lotus_dragonlamp_champagne",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "lotus_dragonlamp_champagne",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667656,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667655,
+        "classname": "shadow_cyandragonlampv2",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "shadow_cyandragonlampv2",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667655,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667654,
+        "classname": "Meni08_Cubinho_de_magma",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Meni08_Cubinho_de_magma",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667654,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667653,
+        "classname": "Mine01_Enderman",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Mine01_Enderman",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667653,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667652,
+        "classname": "Mine02_Pillager",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Mine02_Pillager",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667652,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667651,
+        "classname": "Mnine07_Cubo_de_magma",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 2,
+        "ydim": 2,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Mnine07_Cubo_de_magma",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667651,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667650,
+        "classname": "Mine03_Piglin",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Mine03_Piglin",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667650,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667649,
+        "classname": "Mnine04_Piglin_Zumbi",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Mnine04_Piglin_Zumbi",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667649,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667648,
+        "classname": "Mine06_Creeper",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Mine06_Creeper",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667648,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667647,
+        "classname": "Mine05_Blaze",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Mine05_Blaze",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667647,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667646,
+        "classname": "Abelha_Minecraft",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Abelha_Minecraft",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667646,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667645,
+        "classname": "Iron_Golem_Minecraft",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Iron_Golem_Minecraft",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667645,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667644,
+        "classname": "Jquei_de_Galinha_Minecraft",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Jquei_de_Galinha_Minecraft",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667644,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667643,
+        "classname": "Cristal_do_End_Minecraft",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Cristal_do_End_Minecraft",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667643,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667642,
+        "classname": "Devastador_Minecraft",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Devastador_Minecraft",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667642,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667641,
+        "classname": "Galinha_Minecraft",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Galinha_Minecraft",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667641,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667640,
+        "classname": "Lhama_Minecraft",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Lhama_Minecraft",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667640,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667639,
+        "classname": "Lobo_Minecraft",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Lobo_Minecraft",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667639,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667638,
+        "classname": "Aranha_Minecraft",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Aranha_Minecraft",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667638,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667637,
+        "classname": "Cavalo_Branco_Minecraft",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Cavalo_Branco_Minecraft",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667637,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667636,
+        "classname": "Vaca_Minecraft",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Vaca_Minecraft",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667636,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667635,
+        "classname": "Strider_Minecraft",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Strider_Minecraft",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667635,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667634,
+        "classname": "Personagem_minecraft",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Personagem_minecraft",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667634,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667633,
+        "classname": "Porco_Minecraft",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Porco_Minecraft",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667633,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667632,
+        "classname": "Portal_do_End_Cristal",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 2,
+        "ydim": 2,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Portal_do_End_Cristal",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667632,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667631,
+        "classname": "Portal_do_Nether",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 2,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Portal_do_Nether",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667631,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
         "id": 886667630,
         "classname": "irinc_lotus_minibeanstalk",
         "revision": 0,
@@ -160,7 +972,7 @@
         "name": "Sorveteira Translúcida LTD",
         "description": "Edição Limitada de Black Friday - Dez/2026",
         "adurl": "",
-        "offerid": 886667625,
+        "offerid": -1,
         "buyout": false,
         "rentofferid": -1,
         "rentbuyout": false,
@@ -189,7 +1001,7 @@
         "name": "Serpente de Areia Mediterrânea LTD",
         "description": "Edição Limitada de Black Friday - Dez/2026",
         "adurl": "",
-        "offerid": 886667624,
+        "offerid": -1,
         "buyout": false,
         "rentofferid": -1,
         "rentbuyout": false,
@@ -392,7 +1204,7 @@
         "name": "Mini Leviathan LTD",
         "description": "Edição Limitada de Black Friday - Dez/2026",
         "adurl": "",
-        "offerid": 886667617,
+        "offerid": -1,
         "buyout": false,
         "rentofferid": -1,
         "rentbuyout": false,
@@ -1407,7 +2219,7 @@
         "name": "Gnomo Rosa Negra LTD",
         "description": "Edição Limitada de Black Friday - Dez/2026",
         "adurl": "",
-        "offerid": 886667559,
+        "offerid": -1,
         "buyout": false,
         "rentofferid": -1,
         "rentbuyout": false,
@@ -1433,8 +2245,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "cat_c26_habblet",
-        "description": "",
+        "name": "Felix, o gatinho de colo LTD",
+        "description": "Edição Limitada de Black Friday - Dez/2026",
         "adurl": "",
         "offerid": 886667558,
         "buyout": false,
@@ -1445,7 +2257,7 @@
         "customparams": "",
         "specialtype": 1,
         "canstandon": false,
-        "cansiton": false,
+        "cansiton": true,
         "canlayon": false,
         "furniline": "null",
         "environment": "",
@@ -1463,7 +2275,7 @@
           "color": []
         },
         "name": "Vitrine Colecionista Gigante",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667557,
         "buyout": false,
@@ -1523,7 +2335,7 @@
         "name": "Tokyo Drift Rosa LTD",
         "description": "Edição Limitada de Black Friday - Dez/2026 - Criado por: Chase",
         "adurl": "",
-        "offerid": 886667555,
+        "offerid": -1,
         "buyout": false,
         "rentofferid": -1,
         "rentbuyout": false,
@@ -1608,7 +2420,7 @@
           "color": []
         },
         "name": "Tokyo Drift Azul",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667550,
         "buyout": false,
@@ -1637,7 +2449,7 @@
           "color": []
         },
         "name": "Tokyo Drift Verde",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667549,
         "buyout": false,
@@ -1666,7 +2478,7 @@
           "color": []
         },
         "name": "Tokyo Drift Roxo",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667548,
         "buyout": false,
@@ -1753,7 +2565,7 @@
           "color": []
         },
         "name": "Vaso Grego de Mármore",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667544,
         "buyout": false,
@@ -1782,7 +2594,7 @@
           "color": []
         },
         "name": "Vaso Grego de Barro",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667543,
         "buyout": false,
@@ -1811,7 +2623,7 @@
           "color": []
         },
         "name": "Vaso Grego Decorado",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667542,
         "buyout": false,
@@ -1840,7 +2652,7 @@
           "color": []
         },
         "name": "Piso Grego de Mármore",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667541,
         "buyout": false,
@@ -1869,7 +2681,7 @@
           "color": []
         },
         "name": "Mesa Grega de Mármore",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667540,
         "buyout": false,
@@ -1898,7 +2710,7 @@
           "color": []
         },
         "name": "Mesinha Grega de Mármore",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667539,
         "buyout": false,
@@ -1927,7 +2739,7 @@
           "color": []
         },
         "name": "Base de Pilar Grego",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667538,
         "buyout": false,
@@ -1956,7 +2768,7 @@
           "color": []
         },
         "name": "Mármore Grego ",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667537,
         "buyout": false,
@@ -1985,7 +2797,7 @@
           "color": []
         },
         "name": "Parede de Pilar Grego",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667536,
         "buyout": false,
@@ -2014,7 +2826,7 @@
           "color": []
         },
         "name": "Portão Grego de Mármore",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667535,
         "buyout": false,
@@ -2043,7 +2855,7 @@
           "color": []
         },
         "name": "Pilar Grego de Mármore",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667534,
         "buyout": false,
@@ -2072,7 +2884,7 @@
           "color": []
         },
         "name": "Pilar Quebrado de Mármore",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667533,
         "buyout": false,
@@ -2101,7 +2913,7 @@
           "color": []
         },
         "name": "Batente Grego de Mármore",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667532,
         "buyout": false,
@@ -2130,7 +2942,7 @@
           "color": []
         },
         "name": "Batente Grego do Submundo",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667531,
         "buyout": false,
@@ -2159,7 +2971,7 @@
           "color": []
         },
         "name": "Pilar Grego do Submundo",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667530,
         "buyout": false,
@@ -2188,7 +3000,7 @@
           "color": []
         },
         "name": "Portão Grego do Submundo",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667529,
         "buyout": false,
@@ -2217,7 +3029,7 @@
           "color": []
         },
         "name": "Parede de Pilar do Submundo",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667528,
         "buyout": false,
@@ -2246,7 +3058,7 @@
           "color": []
         },
         "name": "Mármore Grego do Submundo",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667527,
         "buyout": false,
@@ -2275,7 +3087,7 @@
           "color": []
         },
         "name": "Base de Pilar do Submundo",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667526,
         "buyout": false,
@@ -2304,7 +3116,7 @@
           "color": []
         },
         "name": "Mesa Grande do Submundo",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667525,
         "buyout": false,
@@ -2333,7 +3145,7 @@
           "color": []
         },
         "name": "Mesa Grega do Submundo",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667524,
         "buyout": false,
@@ -2362,7 +3174,7 @@
           "color": []
         },
         "name": "Piso Grego do Submundo",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667523,
         "buyout": false,
@@ -2391,7 +3203,7 @@
           "color": []
         },
         "name": "Vaso Grego do Sudmundo",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667522,
         "buyout": false,
@@ -2420,7 +3232,7 @@
           "color": []
         },
         "name": "Pilar Quebrado do Submundo",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667521,
         "buyout": false,
@@ -2451,7 +3263,7 @@
         "name": "Raro Poltrona Panetone",
         "description": "Recompensas de Prestígio 2026!",
         "adurl": "",
-        "offerid": 886667518,
+        "offerid": -1,
         "buyout": false,
         "rentofferid": -1,
         "rentbuyout": false,
@@ -2797,7 +3609,7 @@
           "color": []
         },
         "name": "Pelúcia Dragãozinho",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667504,
         "buyout": false,
@@ -2826,7 +3638,7 @@
           "color": []
         },
         "name": "Pelúcia Scream",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667503,
         "buyout": false,
@@ -2855,7 +3667,7 @@
           "color": []
         },
         "name": "Pelúcia Abacatudo",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667502,
         "buyout": false,
@@ -3231,8 +4043,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "seawood_mayhemvinyl",
-        "description": "",
+        "name": "Disco de Vinil Mayhem",
+        "description": "Edição limitada na cor laranja",
         "adurl": "",
         "offerid": 886667346,
         "buyout": false,
@@ -4160,7 +4972,7 @@
           "color": []
         },
         "name": "Máquina Bubble Juice de Uva",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667311,
         "buyout": false,
@@ -4189,7 +5001,7 @@
           "color": []
         },
         "name": "Máquina Bubble Juice de Laranja",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667310,
         "buyout": false,
@@ -4218,7 +5030,7 @@
           "color": []
         },
         "name": "Máquina Bubble Juice Cola",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667309,
         "buyout": false,
@@ -4307,7 +5119,7 @@
         "name": "Assento Mão Gigante Prateado LTD",
         "description": "Edição Limitada de Black Friday - Dez/2026",
         "adurl": "",
-        "offerid": 886667306,
+        "offerid": -1,
         "buyout": false,
         "rentofferid": -1,
         "rentbuyout": false,
@@ -4365,7 +5177,7 @@
         "name": "Raro Globo Executivo",
         "description": "Recompensas de Prestígio 2026!",
         "adurl": "",
-        "offerid": 886667304,
+        "offerid": -1,
         "buyout": false,
         "rentofferid": -1,
         "rentbuyout": false,
@@ -4394,7 +5206,7 @@
         "name": "Raro Banheira de Dinheiro",
         "description": "Recompensas de Prestígio 2026!",
         "adurl": "",
-        "offerid": 886667303,
+        "offerid": -1,
         "buyout": false,
         "rentofferid": -1,
         "rentbuyout": false,
@@ -4423,7 +5235,7 @@
         "name": "Raro Ovo do Dragão Imperial LTD",
         "description": "Edição Limitada de Black Friday - Dez/2026",
         "adurl": "",
-        "offerid": 886667302,
+        "offerid": -1,
         "buyout": false,
         "rentofferid": -1,
         "rentbuyout": false,
@@ -4452,7 +5264,7 @@
         "name": "Raro Balanço Lunar",
         "description": "Recompensas de Prestígio 2026!",
         "adurl": "",
-        "offerid": 886667301,
+        "offerid": -1,
         "buyout": false,
         "rentofferid": -1,
         "rentbuyout": false,
@@ -5030,7 +5842,7 @@
           "color": []
         },
         "name": "Lâmpada Sheji",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667273,
         "buyout": false,
@@ -5059,7 +5871,7 @@
           "color": []
         },
         "name": "Mesa Lateral Sheji",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667272,
         "buyout": false,
@@ -5088,7 +5900,7 @@
           "color": []
         },
         "name": "Mesa Sheji",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667271,
         "buyout": false,
@@ -5117,7 +5929,7 @@
           "color": []
         },
         "name": "Barraca de Mercado Sheji",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667270,
         "buyout": false,
@@ -5146,7 +5958,7 @@
           "color": []
         },
         "name": "Poltrona Sheji",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667269,
         "buyout": false,
@@ -5175,7 +5987,7 @@
           "color": []
         },
         "name": "Sofá Sheji",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667268,
         "buyout": false,
@@ -5204,7 +6016,7 @@
           "color": []
         },
         "name": "Portão Sheji",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667267,
         "buyout": false,
@@ -5233,7 +6045,7 @@
           "color": []
         },
         "name": "Biombo Baixo Sheji",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667266,
         "buyout": false,
@@ -5262,7 +6074,7 @@
           "color": []
         },
         "name": "Canto de Estante Sheji",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667265,
         "buyout": false,
@@ -5291,7 +6103,7 @@
           "color": []
         },
         "name": "Sofá Sheji",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667264,
         "buyout": false,
@@ -5320,7 +6132,7 @@
           "color": []
         },
         "name": "Luminária Pato Sheji",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667263,
         "buyout": false,
@@ -5349,7 +6161,7 @@
           "color": []
         },
         "name": "Cadeira Clássica Sheji",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667262,
         "buyout": false,
@@ -5378,7 +6190,7 @@
           "color": []
         },
         "name": "Cadeira Confortável Sheji",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667261,
         "buyout": false,
@@ -5407,7 +6219,7 @@
           "color": []
         },
         "name": "Banqueta Sheji",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667260,
         "buyout": false,
@@ -5436,7 +6248,7 @@
           "color": []
         },
         "name": "Divisória Simples Sheji",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667259,
         "buyout": false,
@@ -5465,7 +6277,7 @@
           "color": []
         },
         "name": "Estante Sheji",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667258,
         "buyout": false,
@@ -5494,7 +6306,7 @@
           "color": []
         },
         "name": "Mesa de Jantar do Pirata",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667257,
         "buyout": false,
@@ -5523,7 +6335,7 @@
           "color": []
         },
         "name": "Banco do Pirata",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667256,
         "buyout": false,
@@ -5552,7 +6364,7 @@
           "color": []
         },
         "name": "Estante do Tesouro",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667255,
         "buyout": false,
@@ -5581,7 +6393,7 @@
           "color": []
         },
         "name": "Lâmpada do Pirata",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667254,
         "buyout": false,
@@ -5610,7 +6422,7 @@
           "color": []
         },
         "name": "Portão Velho",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667253,
         "buyout": false,
@@ -5639,7 +6451,7 @@
           "color": []
         },
         "name": "Keg Pirata",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667252,
         "buyout": false,
@@ -5668,7 +6480,7 @@
           "color": []
         },
         "name": "Bar Pub Irlandês",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667251,
         "buyout": false,
@@ -5697,7 +6509,7 @@
           "color": []
         },
         "name": "Mesa Pub Irlandês",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667250,
         "buyout": false,
@@ -5726,7 +6538,7 @@
           "color": []
         },
         "name": "Barril Pub Irlandês",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667249,
         "buyout": false,
@@ -5755,7 +6567,7 @@
           "color": []
         },
         "name": "Mesa do Pirata",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667248,
         "buyout": false,
@@ -5784,7 +6596,7 @@
           "color": []
         },
         "name": "Divisória do Corsário",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667247,
         "buyout": false,
@@ -5813,7 +6625,7 @@
           "color": []
         },
         "name": "Banco do Pirata",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667246,
         "buyout": false,
@@ -5842,7 +6654,7 @@
           "color": []
         },
         "name": "Vela do Pirata",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667245,
         "buyout": false,
@@ -5871,7 +6683,7 @@
           "color": []
         },
         "name": "Pelúcia do Pirata",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667244,
         "buyout": false,
@@ -5900,7 +6712,7 @@
           "color": []
         },
         "name": "Banco do Pirata",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667243,
         "buyout": false,
@@ -5929,7 +6741,7 @@
           "color": []
         },
         "name": "Beliche do Pirata",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667242,
         "buyout": false,
@@ -5958,7 +6770,7 @@
           "color": []
         },
         "name": "Cama do Senhor Pirata",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667241,
         "buyout": false,
@@ -5987,7 +6799,7 @@
           "color": []
         },
         "name": "Balcão de Pirata",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667240,
         "buyout": false,
@@ -6016,7 +6828,7 @@
           "color": []
         },
         "name": "MiniBar de Barril",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667239,
         "buyout": false,
@@ -6045,7 +6857,7 @@
           "color": []
         },
         "name": "Pilar de Canto",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886667238,
         "buyout": false,
@@ -11061,7 +11873,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "sc26_xmaswalldisplay",
+        "name": "Vitrine de Parede de Festival",
         "description": "",
         "adurl": "",
         "offerid": 886666465,
@@ -11090,7 +11902,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "sc26_xmasshopstand",
+        "name": "Barraquinha de Festa",
         "description": "",
         "adurl": "",
         "offerid": 886666464,
@@ -11119,7 +11931,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "sc26_xmasmerch",
+        "name": "Mercadorias Natalinas",
         "description": "",
         "adurl": "",
         "offerid": 886666463,
@@ -11148,7 +11960,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "sc26_popcornbucket",
+        "name": "Balde de Pipoca Natalino",
         "description": "",
         "adurl": "",
         "offerid": 886666462,
@@ -11293,7 +12105,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "nft_sc26_festivepopcorncart",
+        "name": "Carrinho de Pipoca Festivo",
         "description": "",
         "adurl": "",
         "offerid": 886666457,
@@ -11322,7 +12134,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "nft_h26_nutbowl",
+        "name": "Tigela Natalina de Nozes",
         "description": "",
         "adurl": "",
         "offerid": 886666456,
@@ -11351,7 +12163,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "nft_h26_candycanecandle",
+        "name": "Vela Doces Natalinos",
         "description": "",
         "adurl": "",
         "offerid": 886666455,
@@ -11496,7 +12308,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "nft_h26_whackapenguin",
+        "name": "Máquina Bate-Pinguim",
         "description": "",
         "adurl": "",
         "offerid": 886666450,
@@ -11583,7 +12395,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "nft_h26_iceskaterack",
+        "name": "Suporte para Patins de Natal",
         "description": "",
         "adurl": "",
         "offerid": 886666447,
@@ -11612,7 +12424,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "nft_h26_candycaneheart",
+        "name": "Divisória Doce Coração",
         "description": "",
         "adurl": "",
         "offerid": 886666446,
@@ -11728,7 +12540,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_stuffedstocking",
+        "name": "Meia Natalina",
         "description": "",
         "adurl": "",
         "offerid": 886666442,
@@ -11757,7 +12569,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_themeparkbackground",
+        "name": "Vista do Parque de Diversões",
         "description": "",
         "adurl": "",
         "offerid": 886666441,
@@ -11786,7 +12598,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_candycanebumpercar",
+        "name": "Carrinho Bate-Bate",
         "description": "",
         "adurl": "",
         "offerid": 886666440,
@@ -11798,7 +12610,7 @@
         "customparams": "",
         "specialtype": 1,
         "canstandon": false,
-        "cansiton": false,
+        "cansiton": true,
         "canlayon": false,
         "furniline": "null",
         "environment": "",
@@ -11815,7 +12627,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_candycanelamppost",
+        "name": "Poste de Luz Natalino",
         "description": "",
         "adurl": "",
         "offerid": 886666439,
@@ -11844,7 +12656,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_candycanelane",
+        "name": "Piso de Doces",
         "description": "",
         "adurl": "",
         "offerid": 886666438,
@@ -11855,7 +12667,7 @@
         "excludeddynamic": false,
         "customparams": "",
         "specialtype": 1,
-        "canstandon": false,
+        "canstandon": true,
         "cansiton": false,
         "canlayon": false,
         "furniline": "null",
@@ -11873,7 +12685,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_gingerbreadcutoutthin",
+        "name": "Placa Fina Biscoito ",
         "description": "",
         "adurl": "",
         "offerid": 886666437,
@@ -11902,7 +12714,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_gingerbreadcutout",
+        "name": "Placa Biscoito Natalino",
         "description": "",
         "adurl": "",
         "offerid": 886666436,
@@ -11931,7 +12743,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_giftduck",
+        "name": "Pato Embrulhado para presente",
         "description": "",
         "adurl": "",
         "offerid": 886666435,
@@ -11960,7 +12772,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_giantgingerbreadhouse",
+        "name": "Casa Gigante de Biscoito",
         "description": "",
         "adurl": "",
         "offerid": 886666434,
@@ -12018,7 +12830,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_desksnowman",
+        "name": "Boneco de Neve de Mesa",
         "description": "",
         "adurl": "",
         "offerid": 886666432,
@@ -12047,7 +12859,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_cupsnowman",
+        "name": "Boneco de Neve de Copo",
         "description": "",
         "adurl": "",
         "offerid": 886666431,
@@ -12076,7 +12888,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_decorhouse",
+        "name": "Decoração de Vila Natalina",
         "description": "",
         "adurl": "",
         "offerid": 886666430,
@@ -12105,7 +12917,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_candycanelanecurve",
+        "name": "Piso de Doces Curvado",
         "description": "",
         "adurl": "",
         "offerid": 886666429,
@@ -12116,7 +12928,7 @@
         "excludeddynamic": false,
         "customparams": "",
         "specialtype": 1,
-        "canstandon": false,
+        "canstandon": true,
         "cansiton": false,
         "canlayon": false,
         "furniline": "null",
@@ -12134,7 +12946,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_gingerbreadplate",
+        "name": "Prato de Biscoito de Natal",
         "description": "",
         "adurl": "",
         "offerid": 886666428,
@@ -12163,7 +12975,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_monorail",
+        "name": "Monotrilho de Doces",
         "description": "",
         "adurl": "",
         "offerid": 886666427,
@@ -12192,7 +13004,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_holidaymocktail",
+        "name": "Coquetel sem Álcool Natalino",
         "description": "",
         "adurl": "",
         "offerid": 886666426,
@@ -12221,7 +13033,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_monorailcorner",
+        "name": "Esquina Monotrilho de Doces",
         "description": "",
         "adurl": "",
         "offerid": 886666425,
@@ -12250,7 +13062,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_parkcottage",
+        "name": "Cabana Parque Temático",
         "description": "",
         "adurl": "",
         "offerid": 886666424,
@@ -12261,7 +13073,7 @@
         "excludeddynamic": false,
         "customparams": "",
         "specialtype": 1,
-        "canstandon": false,
+        "canstandon": true,
         "cansiton": false,
         "canlayon": false,
         "furniline": "null",
@@ -12279,7 +13091,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_parkentrance",
+        "name": "Portão de Entrada Parque Doce",
         "description": "",
         "adurl": "",
         "offerid": 886666423,
@@ -12290,7 +13102,7 @@
         "excludeddynamic": false,
         "customparams": "",
         "specialtype": 1,
-        "canstandon": false,
+        "canstandon": true,
         "cansiton": false,
         "canlayon": false,
         "furniline": "null",
@@ -12308,7 +13120,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_parktrashcan",
+        "name": "Lixeira Parque Temático",
         "description": "",
         "adurl": "",
         "offerid": 886666422,
@@ -12337,7 +13149,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_parktoteb",
+        "name": "Ecobag de Parque Temática",
         "description": "",
         "adurl": "",
         "offerid": 886666421,
@@ -12366,7 +13178,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_reindeerplush",
+        "name": "Rena de Pelúcia",
         "description": "",
         "adurl": "",
         "offerid": 886666420,
@@ -12395,7 +13207,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_reindeerringtoss",
+        "name": "Jogo das Argolas de Rena",
         "description": "",
         "adurl": "",
         "offerid": 886666419,
@@ -12424,7 +13236,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_snowduck",
+        "name": "Pato de Neve",
         "description": "",
         "adurl": "",
         "offerid": 886666418,
@@ -12453,7 +13265,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_santaplush",
+        "name": "Papai Noel de Pelúcia",
         "description": "",
         "adurl": "",
         "offerid": 886666417,
@@ -12482,7 +13294,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_teacup",
+        "name": "Brinquedo das Xícaras Mágicas",
         "description": "",
         "adurl": "",
         "offerid": 886666416,
@@ -12494,7 +13306,7 @@
         "customparams": "",
         "specialtype": 1,
         "canstandon": false,
-        "cansiton": false,
+        "cansiton": true,
         "canlayon": false,
         "furniline": "null",
         "environment": "",
@@ -12511,7 +13323,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_snowglobe",
+        "name": "Globo de Neve Natalino",
         "description": "",
         "adurl": "",
         "offerid": 886666415,
@@ -12540,7 +13352,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_ticketbooth",
+        "name": "Bilheteria de Parque Temática",
         "description": "",
         "adurl": "",
         "offerid": 886666414,
@@ -12569,7 +13381,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_xmasmonorailsleigh",
+        "name": "Monotrilho de Doces",
         "description": "",
         "adurl": "",
         "offerid": 886666413,
@@ -12581,7 +13393,7 @@
         "customparams": "",
         "specialtype": 1,
         "canstandon": false,
-        "cansiton": false,
+        "cansiton": true,
         "canlayon": false,
         "furniline": "null",
         "environment": "",
@@ -12598,7 +13410,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_xmaspopcorn",
+        "name": "Balde de Pipoca Festivo",
         "description": "",
         "adurl": "",
         "offerid": 886666412,
@@ -12627,7 +13439,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "xmas_c26_xmastreeballtoss",
+        "name": "Jogo de Arremesso Árvore Natalina",
         "description": "",
         "adurl": "",
         "offerid": 886666411,
@@ -27099,7 +27911,7 @@
           "color": []
         },
         "name": "TV Antiga",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886665353,
         "buyout": false,
@@ -27157,7 +27969,7 @@
           "color": []
         },
         "name": "Planta Exótica",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886665351,
         "buyout": false,
@@ -27331,7 +28143,7 @@
           "color": []
         },
         "name": "Respingo de Tinta",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886665343,
         "buyout": false,
@@ -27360,7 +28172,7 @@
           "color": []
         },
         "name": "Mesa Respingada de Tinta",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886665342,
         "buyout": false,
@@ -27389,7 +28201,7 @@
           "color": []
         },
         "name": "Respingo de Tinta",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886665341,
         "buyout": false,
@@ -27418,7 +28230,7 @@
           "color": []
         },
         "name": "Prateleira Respingada de Tinta",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886665340,
         "buyout": false,
@@ -27447,7 +28259,7 @@
           "color": []
         },
         "name": "Lâmpada  Respingada de Tinta",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886665339,
         "buyout": false,
@@ -27476,7 +28288,7 @@
           "color": []
         },
         "name": "Cavalete Respingada de Tinta",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886665338,
         "buyout": false,
@@ -27505,7 +28317,7 @@
           "color": []
         },
         "name": "Armário Respingada de Tinta",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886665337,
         "buyout": false,
@@ -27534,7 +28346,7 @@
           "color": []
         },
         "name": "Sofá Respingada de Tinta",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886665336,
         "buyout": false,
@@ -27563,7 +28375,7 @@
           "color": []
         },
         "name": "Coluna  Respingada de Tinta",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886665335,
         "buyout": false,
@@ -27592,7 +28404,7 @@
           "color": []
         },
         "name": "Cadeira Respingada de Tinta",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886665334,
         "buyout": false,
@@ -27621,7 +28433,7 @@
           "color": []
         },
         "name": "Busto Respingado de Tinta",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886665333,
         "buyout": false,
@@ -27650,7 +28462,7 @@
           "color": []
         },
         "name": "Latas de Tinta Coloridas",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886665332,
         "buyout": false,
@@ -27679,7 +28491,7 @@
           "color": []
         },
         "name": "Materiais de Arte",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886665331,
         "buyout": false,
@@ -94443,7 +95255,7 @@
           "color": []
         },
         "name": "DVD de Prata",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886658907,
         "buyout": false,
@@ -94472,7 +95284,7 @@
           "color": []
         },
         "name": "DVD de Bronze",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886658906,
         "buyout": false,
@@ -94501,7 +95313,7 @@
           "color": []
         },
         "name": "DVD de Ouro",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886658905,
         "buyout": false,
@@ -94530,7 +95342,7 @@
           "color": []
         },
         "name": "Pôster O Recepcionista",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886658904,
         "buyout": false,
@@ -94559,7 +95371,7 @@
           "color": []
         },
         "name": "Pôster Homens de Preto",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886658903,
         "buyout": false,
@@ -94588,7 +95400,7 @@
           "color": []
         },
         "name": "Pôster O Senhor dos Mobis",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886658902,
         "buyout": false,
@@ -94704,7 +95516,7 @@
           "color": []
         },
         "name": "TV Portátil",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886658898,
         "buyout": false,
@@ -94733,7 +95545,7 @@
           "color": []
         },
         "name": "Poltrona de Cinema",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886658897,
         "buyout": false,
@@ -112017,7 +112829,7 @@
           "color": []
         },
         "name": "Prateleira Pequena",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886655527,
         "buyout": false,
@@ -112046,7 +112858,7 @@
           "color": []
         },
         "name": "Planta Outonal",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886655526,
         "buyout": false,
@@ -112075,7 +112887,7 @@
           "color": []
         },
         "name": "Cama de Casal",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886655525,
         "buyout": false,
@@ -117575,7 +118387,7 @@
           "color": []
         },
         "name": "Separador de Display",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886654802,
         "buyout": false,
@@ -118126,7 +118938,7 @@
           "color": []
         },
         "name": "Estante Grande de Chalé",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886654783,
         "buyout": false,
@@ -118155,7 +118967,7 @@
           "color": []
         },
         "name": "Guirlanda de Chalé",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886654782,
         "buyout": false,
@@ -118184,7 +118996,7 @@
           "color": []
         },
         "name": "Vela de Chalé",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886654781,
         "buyout": false,
@@ -122592,7 +123404,7 @@
           "color": []
         },
         "name": "Baú Antigo Rosa",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886654573,
         "buyout": false,
@@ -122621,7 +123433,7 @@
           "color": []
         },
         "name": "Baú Antigo Verde",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886654572,
         "buyout": false,
@@ -122650,7 +123462,7 @@
           "color": []
         },
         "name": "Baú Antigo Branco",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886654571,
         "buyout": false,
@@ -122679,7 +123491,7 @@
           "color": []
         },
         "name": "Baú Antigo Preto",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886654570,
         "buyout": false,
@@ -122708,7 +123520,7 @@
           "color": []
         },
         "name": "Baú Antigo Azul",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886654569,
         "buyout": false,
@@ -122737,7 +123549,7 @@
           "color": []
         },
         "name": "Baú Antigo Vermelho",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886654568,
         "buyout": false,
@@ -124740,7 +125552,7 @@
         "name": "Raro Mini Dino Robô",
         "description": "Recompensas de Prestígio 2026!",
         "adurl": "",
-        "offerid": 886654489,
+        "offerid": -1,
         "buyout": false,
         "rentofferid": -1,
         "rentbuyout": false,
@@ -128247,7 +129059,7 @@
           "color": []
         },
         "name": "Ursinho de Pelúcia Amado",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886654362,
         "buyout": false,
@@ -128276,7 +129088,7 @@
           "color": []
         },
         "name": "Ursinha de Pelúcia Generosa",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886654361,
         "buyout": false,
@@ -128305,7 +129117,7 @@
           "color": []
         },
         "name": "Ursinho de Pelúcia Boa Sorte",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886654360,
         "buyout": false,
@@ -128334,7 +129146,7 @@
           "color": []
         },
         "name": "Ursinho de Pelúcia Divertido",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886654359,
         "buyout": false,
@@ -128363,7 +129175,7 @@
           "color": []
         },
         "name": "Ursinho de Pelúcia Animado",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886654358,
         "buyout": false,
@@ -154115,7 +154927,7 @@
           "color": []
         },
         "name": "Nuvem dos Ursinhos Carinhosos",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886652155,
         "buyout": false,
@@ -154144,7 +154956,7 @@
           "color": []
         },
         "name": "Meio do Nuvemóvel",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886652154,
         "buyout": false,
@@ -154173,7 +154985,7 @@
           "color": []
         },
         "name": "Frente do Nuvemóvel",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886652153,
         "buyout": false,
@@ -154202,7 +155014,7 @@
           "color": []
         },
         "name": "Traseira de Nuvemóvel",
-        "description": "",
+        "description": "Black Friday - Novembro/2026",
         "adurl": "",
         "offerid": 886652152,
         "buyout": false,
@@ -154465,7 +155277,7 @@
         "name": "Raro Bule Clássico Oriental",
         "description": "Recompensas de Prestígio 2026!",
         "adurl": "",
-        "offerid": 886651976,
+        "offerid": -1,
         "buyout": false,
         "rentofferid": -1,
         "rentbuyout": false,
@@ -166964,7 +167776,7 @@
         "name": "Raro Poltrona-banana",
         "description": "Recompensas de Prestígio 2026!",
         "adurl": "",
-        "offerid": 886650117,
+        "offerid": -1,
         "buyout": false,
         "rentofferid": -1,
         "rentbuyout": false,
@@ -429617,7 +430429,7 @@
         "name": "Raro Estátua Deusa Prateada",
         "description": "Recompensas de Prestígio 2026!",
         "adurl": "",
-        "offerid": 886608004,
+        "offerid": -1,
         "buyout": false,
         "rentofferid": -1,
         "rentbuyout": false,
@@ -429646,7 +430458,7 @@
         "name": "Raro Estátua Deus Prateado",
         "description": "Recompensas de Prestígio 2026!",
         "adurl": "",
-        "offerid": 886608003,
+        "offerid": -1,
         "buyout": false,
         "rentofferid": -1,
         "rentbuyout": false,
