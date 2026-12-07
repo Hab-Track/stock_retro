@@ -76372,8 +76372,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition Wired: Accrédité",
-        "description": "Cet condition vérifie si l'utilisateur est accrédité dans l'appartement.",
+        "name": "Condition Wired: Accrédité",
+        "description": "Cette condition vérifie si l'utilisateur est accrédité dans l'appartement.",
         "adurl": "",
         "offerid": 29638644,
         "buyout": false,
@@ -76401,8 +76401,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition Wired: Pas Accrédité",
-        "description": "Cet condition vérifie si l'utilisateur n'est pas accrédité dans l'appartement.",
+        "name": "Condition Wired: Pas Accrédité",
+        "description": "Cette condition vérifie si l'utilisateur n'est pas accrédité dans l'appartement.",
         "adurl": "",
         "offerid": 29638645,
         "buyout": false,
@@ -94062,7 +94062,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition Wired: Membre du Clan ID",
+        "name": "Condition Wired: Membre du Clan ID",
         "description": "Cette condition vérifie si l'utilisateur est membre du Groupe ID.",
         "adurl": "",
         "offerid": 42398881,
@@ -94091,7 +94091,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition Wired: Pas Membre du Clan ID",
+        "name": "Condition Wired: Pas Membre du Clan ID",
         "description": "Cette condition vérifie si l'utilisateur est pas membre du Groupe ID.",
         "adurl": "",
         "offerid": 42398882,
@@ -94149,7 +94149,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Ancien condition WIRED : Le déclencheur est activé sur mobi",
+        "name": "Ancienne condition WIRED : Le déclencheur est activé sur mobi",
         "description": "Mobi : Ancien condition WIRED : Le déclencheur est activé sur mobi.",
         "adurl": "",
         "offerid": 42398884,
@@ -203395,7 +203395,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: Au moins 1 condition vraie",
+        "name": "Condition WIRED: Au moins 1 condition vraie",
         "description": "Cette condition vérifie si une des conditions est bien validé.",
         "adurl": "",
         "offerid": 66871599,
@@ -232888,8 +232888,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: Possède les win-win",
-        "description": "Cet condition vérifie si l'utilisateur possède les win-win.",
+        "name": "Condition WIRED: Possède les win-win",
+        "description": "Cette condition vérifie si l'utilisateur possède les win-win.",
         "adurl": "",
         "offerid": 10232245,
         "buyout": false,
@@ -232917,8 +232917,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: Possède pas les win-win",
-        "description": "Cet condition vérifie si l'utilisateur ne possède pas les win-win.",
+        "name": "Condition WIRED: Possède pas les win-win",
+        "description": "Cette condition vérifie si l'utilisateur ne possède pas les win-win.",
         "adurl": "",
         "offerid": 10232246,
         "buyout": false,
@@ -235788,7 +235788,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: L'état et la position des mobis correspondent",
+        "name": "Condition WIRED: L'état et la position des mobis correspondent",
         "description": "Effet déclenché si l'état et la position des mobis seléctionnés correspondent. (Version fixe, comprend la hauteur)",
         "adurl": "",
         "offerid": 49053373,
@@ -320671,8 +320671,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: A porté mobis",
-        "description": "Mobi : condition WIRED: A porté mobis.",
+        "name": "Condition WIRED: À portée de mobis",
+        "description": "Mobi : Condition WIRED: À portée de mobis.",
         "adurl": "",
         "offerid": 14692338,
         "buyout": false,
@@ -320700,8 +320700,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: N'est pas à porté mobis",
-        "description": "Mobi : condition WIRED: N'est pas à porté mobis.",
+        "name": "Condition WIRED: N'est pas à portée de mobis",
+        "description": "Mobi : Condition WIRED: N'est pas à portée de mobis.",
         "adurl": "",
         "offerid": 14692339,
         "buyout": false,
@@ -320729,8 +320729,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: Personne dans une équipe",
-        "description": "Mobi : condition WIRED: Personne dans une équipe.",
+        "name": "Condition WIRED: Personne dans une équipe",
+        "description": "Mobi : Condition WIRED: Personne dans une équipe.",
         "adurl": "",
         "offerid": 14692340,
         "buyout": false,
@@ -320816,7 +320816,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: A le Tag Global",
+        "name": "Condition WIRED: A le Tag Global",
         "description": "Cette condition vérifie si l'utilisateur à le Tag Global. (A voir)",
         "adurl": "",
         "offerid": 96013464,
@@ -320845,8 +320845,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: N'a pas le Tag Global",
-        "description": "Cet condition vérifie si l'utilisateur à le Tag Global. (A voir)",
+        "name": "Condition WIRED: N'a pas le Tag Global",
+        "description": "Cette condition vérifie si l'utilisateur à le Tag Global. (A voir)",
         "adurl": "",
         "offerid": 96013465,
         "buyout": false,
@@ -320990,7 +320990,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: Comparaison Tag Global",
+        "name": "Condition WIRED: Comparaison Tag Global",
         "description": "Cette condition comparaison les Tags, utilisez: ><, == et !=",
         "adurl": "",
         "offerid": 44593077,
@@ -322904,7 +322904,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: N'est pas à porté de mobis",
+        "name": "Condition WIRED: N'est pas à portée de mobis",
         "description": "Cette condition vérifie si le joueur n'est à x cases d'un des mobis sélectionnés.",
         "adurl": "",
         "offerid": 17817961,
@@ -322933,7 +322933,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: A porté de mobis",
+        "name": "Condition WIRED: À portée de mobis",
         "description": "Cette condition vérifie si le joueur est à x cases d'un des mobis sélectionnés.",
         "adurl": "",
         "offerid": 17817962,
@@ -326297,8 +326297,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: Est à portée d'un joueur",
-        "description": "Cette condition vérifie si un autre joueur se trouve à X cases ou moins du joueur (1 = cases voisines, 1.5 = diagonales comprises).",
+        "name": "Condition WIRED: A une variable",
+        "description": "Cette condition vérifie si l'utilisateur ou le mobi sélectionné possède la variable choisie. Pour vérifier l'inverse, utilise la condition WIRED : N'a pas de variable.",
         "adurl": "",
         "offerid": 66172880,
         "buyout": false,
@@ -326326,8 +326326,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: N'est pas à portée d'un joueur",
-        "description": "Cette condition vérifie qu'aucun autre joueur ne se trouve à X cases ou moins du joueur (1 = cases voisines, 1.5 = diagonales comprises).",
+        "name": "Condition WIRED: N'a pas de variable",
+        "description": "Cette condition vérifie si l'utilisateur ou le mobi sélectionné n'a PAS la variable choisie. Pour vérifier l'inverse, utilise la condition WIRED : A une variable.",
         "adurl": "",
         "offerid": 66172881,
         "buyout": false,
@@ -448010,8 +448010,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED : Peut effectuer des mouvements",
-        "description": "Mobi : condition WIRED : Peut effectuer des mouvements.",
+        "name": "Condition WIRED : Peut effectuer des mouvements",
+        "description": "Mobi : Condition WIRED : Peut effectuer des mouvements.",
         "adurl": "",
         "offerid": 71053056,
         "buyout": false,
@@ -490234,8 +490234,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: Hors créneaux",
-        "description": "Cet condition vérifie si nous sommes hors créneaux horraire. (Format: 02:00:00-03:00:00)",
+        "name": "Condition WIRED: Hors créneaux",
+        "description": "Cette condition vérifie si nous sommes hors créneaux horraire. (Format: 02:00:00-03:00:00)",
         "adurl": "",
         "offerid": 98944182,
         "buyout": false,
@@ -490263,8 +490263,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: Créneaux",
-        "description": "Cet condition vérifie si nous sommes dans le bon créneaux horraire. (Format: 02:00:00-03:00:00)",
+        "name": "Condition WIRED: Créneaux",
+        "description": "Cette condition vérifie si nous sommes dans le bon créneaux horraire. (Format: 02:00:00-03:00:00)",
         "adurl": "",
         "offerid": 98944183,
         "buyout": false,
@@ -501544,8 +501544,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED : Sélection de la quantité",
-        "description": "Mobi : condition WIRED : Sélection de la quantité.",
+        "name": "Condition WIRED : Sélection de la quantité",
+        "description": "Mobi : Condition WIRED : Sélection de la quantité.",
         "adurl": "",
         "offerid": 29441205,
         "buyout": false,
@@ -510476,8 +510476,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED : Direction de l'utilisateur",
-        "description": "Mobi : condition WIRED : Direction de l'utilisateur.",
+        "name": "Condition WIRED : Direction de l'utilisateur",
+        "description": "Mobi : Condition WIRED : Direction de l'utilisateur.",
         "adurl": "",
         "offerid": 75529563,
         "buyout": false,
@@ -512999,8 +512999,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED : L'altitude du mobi correspond",
-        "description": "Mobi : condition WIRED : L'altitude du mobi correspond.",
+        "name": "Condition WIRED : L'altitude du mobi correspond",
+        "description": "Mobi : Condition WIRED : L'altitude du mobi correspond.",
         "adurl": "",
         "offerid": 12745920,
         "buyout": false,
@@ -513231,8 +513231,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "supplément WIRED : Mouvement physiques",
-        "description": "Mobi : supplément WIRED : Mouvement physiques.",
+        "name": "Supplément WIRED : Mouvement physiques",
+        "description": "Mobi : Supplément WIRED : Mouvement physiques.",
         "adurl": "",
         "offerid": 12745928,
         "buyout": false,
@@ -629927,8 +629927,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED : Correspondances de contre-temps",
-        "description": "Mobi : condition WIRED : Correspondances de contre-temps.",
+        "name": "Condition WIRED : Correspondances de contre-temps",
+        "description": "Mobi : Condition WIRED : Correspondances de contre-temps.",
         "adurl": "",
         "offerid": 87853391,
         "buyout": false,
@@ -629956,8 +629956,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED : Correspondance des dates",
-        "description": "Mobi : condition WIRED : Correspondance des dates.",
+        "name": "Condition WIRED : Correspondance des dates",
+        "description": "Mobi : Condition WIRED : Correspondance des dates.",
         "adurl": "",
         "offerid": 87853392,
         "buyout": false,
@@ -629985,8 +629985,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED : Correspondance des temps",
-        "description": "Mobi : condition WIRED : Correspondance des temps.",
+        "name": "Condition WIRED : Correspondance des temps",
+        "description": "Mobi : Condition WIRED : Correspondance des temps.",
         "adurl": "",
         "offerid": 87853393,
         "buyout": false,
@@ -630101,8 +630101,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED : L'équipe gagne",
-        "description": "Mobi : condition WIRED : L'équipe gagne.",
+        "name": "Condition WIRED : L'équipe gagne",
+        "description": "Mobi : Condition WIRED : L'équipe gagne.",
         "adurl": "",
         "offerid": 87853397,
         "buyout": false,
@@ -630130,8 +630130,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED : L'équipe a marqué des points",
-        "description": "Mobi : condition WIRED : L'équipe a marqué des points.",
+        "name": "Condition WIRED : L'équipe a marqué des points",
+        "description": "Mobi : Condition WIRED : L'équipe a marqué des points.",
         "adurl": "",
         "offerid": 87853398,
         "buyout": false,
@@ -630159,8 +630159,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED : Correspondance des déclencheurs",
-        "description": "Mobi : condition WIRED : Correspondance des déclencheurs.",
+        "name": "Condition WIRED : Correspondance des déclencheurs",
+        "description": "Mobi : Condition WIRED : Correspondance des déclencheurs.",
         "adurl": "",
         "offerid": 87853399,
         "buyout": false,
@@ -630188,8 +630188,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED : L'utilisateur effectue une action",
-        "description": "Mobi : condition WIRED : L'utilisateur effectue une action.",
+        "name": "Condition WIRED : L'utilisateur effectue une action",
+        "description": "Mobi : Condition WIRED : L'utilisateur effectue une action.",
         "adurl": "",
         "offerid": 87853400,
         "buyout": false,
@@ -678705,7 +678705,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: Possède le Tag",
+        "name": "Condition WIRED: Possède le Tag",
         "description": "Cette condition vérifie si l'utilisateur possède un tag.",
         "adurl": "",
         "offerid": 45644000,
@@ -678734,7 +678734,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: Au moins un joueur dans une équipe",
+        "name": "Condition WIRED: Au moins un joueur dans une équipe",
         "description": "Cette condition vérifie si il y'a au moins un joueur dans une équipe.",
         "adurl": "",
         "offerid": 45644001,
@@ -678763,7 +678763,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: Aucun joueur dans une équipe",
+        "name": "Condition WIRED: Aucun joueur dans une équipe",
         "description": "Cette condition vérifie si il y'a aucun joueur dans une équipe.",
         "adurl": "",
         "offerid": 45644002,
@@ -678792,7 +678792,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: Compare l'état",
+        "name": "Condition WIRED: Compare l'état",
         "description": "Cette condition vérifie si l'état correspond, utilisez: un nombre simplement ou >, < et !",
         "adurl": "",
         "offerid": 45644003,
@@ -678821,7 +678821,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: N'a pas les points classement",
+        "name": "Condition WIRED: N'a pas les points classement",
         "description": "Cette condition vérifie si l'utilisateur ne possède pas les points au classement.",
         "adurl": "",
         "offerid": 45644004,
@@ -678850,7 +678850,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: Pas de Tag",
+        "name": "Condition WIRED: Pas de Tag",
         "description": "Cette condition vérifie si l'utilisateur ne possède pas le Tag.",
         "adurl": "",
         "offerid": 45644005,
@@ -678879,7 +678879,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: A les points classement",
+        "name": "Condition WIRED: A les points classement",
         "description": "Cette condition vérifie si l'utilisateur possède bien les points au classement.",
         "adurl": "",
         "offerid": 45644006,
@@ -686797,7 +686797,7 @@
           "color": []
         },
         "name": "État WIRED: Danse",
-        "description": "Cet condition déclenche les effets uniquement si le joueur danse.",
+        "description": "Cette condition déclenche les effets uniquement si le joueur danse.",
         "adurl": "",
         "offerid": 14531598,
         "buyout": false,
@@ -686825,8 +686825,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: Ne danse pas",
-        "description": "Cet condition déclenche les effets uniquement si le joueur ne danse pas.",
+        "name": "Condition WIRED: Ne danse pas",
+        "description": "Cette condition déclenche les effets uniquement si le joueur ne danse pas.",
         "adurl": "",
         "offerid": 14531599,
         "buyout": false,
@@ -687289,8 +687289,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: Mute",
-        "description": "Cet condition vérifie si l'utilisateur est en sourdine.",
+        "name": "Condition WIRED: Mute",
+        "description": "Cette condition vérifie si l'utilisateur est en sourdine.",
         "adurl": "",
         "offerid": 92789297,
         "buyout": false,
@@ -687318,8 +687318,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: No Mute",
-        "description": "Cet condition vérifié si l'utilisateur n'est pas en sourdine.",
+        "name": "Condition WIRED: No Mute",
+        "description": "Cette condition vérifié si l'utilisateur n'est pas en sourdine.",
         "adurl": "",
         "offerid": 92789298,
         "buyout": false,
@@ -687405,8 +687405,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition Wired: Possède l'objet en main",
-        "description": "Cet condition vérifie si l'utilisateur possède bien le handitem.",
+        "name": "Condition Wired: Possède l'objet en main",
+        "description": "Cette condition vérifie si l'utilisateur possède bien le handitem.",
         "adurl": "",
         "offerid": 92789301,
         "buyout": false,
@@ -687898,7 +687898,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition Wired: Possède les points type",
+        "name": "Condition Wired: Possède les points type",
         "description": "Cette condition vérifie si l'utilisateur possède bien les diamants requis.",
         "adurl": "",
         "offerid": 20341865,
@@ -687927,7 +687927,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: Rank",
+        "name": "Condition WIRED: Rank",
         "description": "Cette condition vérifie si l'utilisateur possède le rank demandé.",
         "adurl": "",
         "offerid": 20341866,
@@ -687956,7 +687956,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: N'est pas Rank",
+        "name": "Condition WIRED: N'est pas Rank",
         "description": "Cette condition vérifie si l'utilisateur ne possède pas le rank demandé.",
         "adurl": "",
         "offerid": 20341867,
@@ -687985,7 +687985,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: Humeur",
+        "name": "Condition WIRED: Humeur",
         "description": "Cet effet déclenche les effets uniquement si le joueur possède le terme dans son humeur.",
         "adurl": "",
         "offerid": 20341868,
@@ -688130,7 +688130,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition Wired: Possède pas les points type",
+        "name": "Condition Wired: Possède pas les points type",
         "description": "Cette condition vérifie si l'utilisateur ne possède pas les points type.",
         "adurl": "",
         "offerid": 20341873,
@@ -688246,7 +688246,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: Au moins un joueur sur les mobis.",
+        "name": "Condition WIRED: Au moins un joueur sur les mobis.",
         "description": "Cette condition vérifie si il y'a au moins un joueur sur les mobis sélectionnés.",
         "adurl": "",
         "offerid": 20341877,
@@ -927160,7 +927160,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: Moins de x secondes après la relance du minuteur",
+        "name": "Condition WIRED: Moins de x secondes après la relance du minuteur",
         "description": "Effet déclenché si moins de x secondes se sont écoulées depuis la dernière relance du minuteur",
         "adurl": "",
         "offerid": 3682,
@@ -927450,7 +927450,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: Il y a un utilisateur sur chaque mobi",
+        "name": "Condition WIRED: Il y a un utilisateur sur chaque mobi",
         "description": "Effet déclenché s'il y a un utilisateur sur chaque mobi sélectionné.",
         "adurl": "",
         "offerid": 3692,
@@ -927508,7 +927508,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: L'utilisateur est sur l'un des mobis sélectionnés",
+        "name": "Condition WIRED: L'utilisateur est sur l'un des mobis sélectionnés",
         "description": "Effet déclenché si l'utilisateur se trouve sur l'un des mobis sélectionnés.",
         "adurl": "",
         "offerid": 3694,
@@ -927537,7 +927537,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: L'état et la position des mobis correspondent",
+        "name": "Condition WIRED: L'état et la position des mobis correspondent",
         "description": "Effet déclenché si l'état et la position des mobis seléctionnés correspondent.",
         "adurl": "",
         "offerid": 3695,
@@ -932177,7 +932177,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition  WIRED: Doit être recouvert par un mobi",
+        "name": "Condition WIRED: Doit être recouvert par un mobi",
         "description": "L'effet se déclenche si l'un des mobis sélectionnés est recouvert par un autre.",
         "adurl": "",
         "offerid": 3857,
@@ -944648,7 +944648,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: Membre du Groupe",
+        "name": "Condition WIRED: Membre du Groupe",
         "description": "Se déclenche quand c'est une salle de groupe et que l'utilisateur est membre de ce groupe",
         "adurl": "",
         "offerid": 4281,
@@ -967099,7 +967099,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: Membre d'une équipe",
+        "name": "Condition WIRED: Membre d'une équipe",
         "description": "condition remplie si l'avatar est un membre de l'équipe prédéfinie",
         "adurl": "",
         "offerid": 5056,
@@ -968213,7 +968213,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: L'utilisateur porte le Badge",
+        "name": "Condition WIRED: L'utilisateur porte le Badge",
         "description": "Les effets se déclenchent lorsque l'utilisateur déclencheur porte le badge défini.",
         "adurl": "",
         "offerid": 5094,
@@ -968242,7 +968242,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: L'utilisateur porte l'effet",
+        "name": "Condition WIRED: L'utilisateur porte l'effet",
         "description": "Les effets se déclenchent lorsque l'utilisateur déclencheur porte l'effet défini.",
         "adurl": "",
         "offerid": 5095,
@@ -978458,7 +978458,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition négative WIRED: L'utilisateur n'est PAS sur l'un des mobis sélectionnés",
+        "name": "Condition négative WIRED: L'utilisateur n'est PAS sur l'un des mobis sélectionnés",
         "description": "Se déclenche si le déclencheur n'est pas sur l'un des mobis choisis",
         "adurl": "",
         "offerid": 5438,
@@ -978487,7 +978487,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition négative WIRED : PAS Membre de l'Équipe",
+        "name": "Condition négative WIRED : PAS Membre de l'Équipe",
         "description": "condition l'utilisateur n'est pas membre de l'équipe",
         "adurl": "",
         "offerid": 5439,
@@ -978516,7 +978516,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition négative WIRED: N'a PAS de mobis dessus",
+        "name": "Condition négative WIRED: N'a PAS de mobis dessus",
         "description": "Les effets se déclenchent lorsqu'AUCUN des mobis sélectionnés n'a d'autre mobi sur lui.",
         "adurl": "",
         "offerid": 5440,
@@ -978545,7 +978545,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition négative WIRED: Il n'y a PAS d'utilisateur dessus",
+        "name": "Condition négative WIRED: Il n'y a PAS d'utilisateur dessus",
         "description": "Les effets se déclenchent lorsqu'il n'y a PAS d'utilisateurs sur les mobis sélectionnés.",
         "adurl": "",
         "offerid": 5441,
@@ -978603,7 +978603,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition négative WIRED: La limite d'utilisateur n'est PAS atteinte",
+        "name": "Condition négative WIRED: La limite d'utilisateur n'est PAS atteinte",
         "description": "Déclenchement autorisé si le nombre d'utilisateurs dans la salle n'est pas dans les limites définies",
         "adurl": "",
         "offerid": 5443,
@@ -978632,7 +978632,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: L'utilisateur NE porte PAS l'effet",
+        "name": "Condition WIRED: L'utilisateur NE porte PAS l'effet",
         "description": "Les effets se déclenchent lorsque l'utilisateur déclencheur NE porte PAS l'effet défini.",
         "adurl": "",
         "offerid": 5444,
@@ -978661,7 +978661,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: Nombre d'utilisateurs dans la salle",
+        "name": "Condition WIRED: Nombre d'utilisateurs dans la salle",
         "description": "Se déclenche si le nombre d'utilisateurs dans la salle est dans la limite définie.",
         "adurl": "",
         "offerid": 5445,
@@ -978690,7 +978690,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: L'utilisateur NE porte PAS le Badge",
+        "name": "Condition WIRED: L'utilisateur NE porte PAS le Badge",
         "description": "Les effets se déclenchent lorsque l'utilisateur déclencheur NE porte PAS le badge défini.",
         "adurl": "",
         "offerid": 5446,
@@ -978719,7 +978719,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: Types de Mobis correspond",
+        "name": "Condition WIRED: Types de Mobis correspond",
         "description": "Se déclenche si le mobi déclencheur est l'un des mobis choisi ou du même type.",
         "adurl": "",
         "offerid": 5447,
@@ -978748,7 +978748,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition négative WIRED: PAS membre du groupe",
+        "name": "Condition négative WIRED: PAS membre du groupe",
         "description": "Les effets se déclenchent lorsqu'il s'agit d'une salle de groupe et que l'utilisateur n'en est PAS membre.",
         "adurl": "",
         "offerid": 5448,
@@ -978777,7 +978777,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition négative : Types de mobis ne correspondent pas",
+        "name": "Condition négative : Types de mobis ne correspondent pas",
         "description": "Le déclenchement est autorisé si le mobi défini par le déclencheur n'est PAS un des mobis choisis ou n'est PAS du même type",
         "adurl": "",
         "offerid": 5449,
@@ -978864,7 +978864,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition négative : états des mobis NE correspondent PAS",
+        "name": "Condition négative : états des mobis NE correspondent PAS",
         "description": "Déclenchement est autorisé si les états des mobis sélectionnés ne correspondent pas.",
         "adurl": "",
         "offerid": 5452,
@@ -991533,7 +991533,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: La date et l'heure correspondent",
+        "name": "Condition WIRED: La date et l'heure correspondent",
         "description": "Les effets se déclenchent lorsque la date et l'heure actuelles sont dans les limites définies.",
         "adurl": "",
         "offerid": 5861,
@@ -1053287,7 +1053287,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED : L'utilisateur a un objet",
+        "name": "Condition WIRED : L'utilisateur a un objet",
         "description": "Le déclenchement est permis si l'utilisateur tient l'objet sélectionné.",
         "adurl": "",
         "offerid": 7854,
@@ -1165461,7 +1165461,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition Wired: Le Mobis du signal correspond",
+        "name": "Condition Wired: Le Mobis du signal correspond",
         "description": "Se déclenche si le mobi déclencheur est l'un des mobis choisi ou du même type.",
         "adurl": "",
         "offerid": 100000163,
