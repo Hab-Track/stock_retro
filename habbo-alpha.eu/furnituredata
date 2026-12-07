@@ -326297,8 +326297,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: Est à porté",
-        "description": "Cet condition vérifie si le joueur est à portée de X cases d'un autre joueur.",
+        "name": "condition WIRED: Est à portée d'un joueur",
+        "description": "Cette condition vérifie si un autre joueur se trouve à X cases ou moins du joueur (1 = cases voisines, 1.5 = diagonales comprises).",
         "adurl": "",
         "offerid": 66172880,
         "buyout": false,
@@ -326326,8 +326326,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "condition WIRED: N'est pas à porté",
-        "description": "Cet condition vérifie si le joueur n'est pas à portée de X cases d'un autre joueur.",
+        "name": "condition WIRED: N'est pas à portée d'un joueur",
+        "description": "Cette condition vérifie qu'aucun autre joueur ne se trouve à X cases ou moins du joueur (1 = cases voisines, 1.5 = diagonales comprises).",
         "adurl": "",
         "offerid": 66172881,
         "buyout": false,
