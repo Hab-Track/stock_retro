@@ -302874,7 +302874,8 @@
         "revision": 54031,
         "specialtype": 1,
         "xdim": 1,
-        "ydim": 1
+        "ydim": 1,
+        "interactiontype": "vendingmachine"
       },
       {
         "adurl": "",
@@ -1238762,7 +1238763,8 @@
         "canlayon": false,
         "furniline": "",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "interactiontype": "vendingmachine"
       },
       {
         "id": 2000016684,
