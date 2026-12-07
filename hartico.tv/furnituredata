@@ -1239183,14 +1239183,8 @@
         "classname": "nft_h24_xmas_haf_rastasanta",
         "revision": 0,
         "category": "",
-        "defaultdir": 0,
-        "xdim": 1,
-        "ydim": 1,
-        "partcolors": {
-          "color": []
-        },
-        "name": "Muñeco de acción Santa NFT",
-        "description": "Un furni de coleccionista",
+        "name": "Muñeco de acción Santa",
+        "description": "Custom exclusivo de los HarticoAwards 2026.",
         "adurl": "",
         "offerid": 134741,
         "buyout": false,
@@ -1239200,12 +1239194,18 @@
         "excludeddynamic": false,
         "customparams": "",
         "specialtype": 0,
+        "furniline": "",
+        "environment": "",
+        "rare": false,
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
         "canstandon": false,
         "cansiton": false,
         "canlayon": false,
-        "furniline": "",
-        "environment": "",
-        "rare": false
+        "partcolors": {
+          "color": []
+        }
       },
       {
         "id": 134742,
