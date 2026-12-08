@@ -2,6 +2,93 @@
   "roomitemtypes": {
     "furnitype": [
       {
+        "id": 886667730,
+        "classname": "tronoHerabella_Chase_Habbet",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "tronoHerabella_Chase_Habbet",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667730,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667729,
+        "classname": "Habblet_natal26_49",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Biscoito de Gengibre",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667729,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667728,
+        "classname": "hd_dragon_Habblet",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "hd_dragon_Habblet",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667728,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
         "id": 886667727,
         "classname": "club_sofa",
         "revision": 0,
@@ -8776,7 +8863,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "np_unixmas",
+        "name": "Pegasus Invernal",
         "description": "",
         "adurl": "",
         "offerid": 886666756,
@@ -8805,7 +8892,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "np_shoyxmas",
+        "name": "Voux Invernal",
         "description": "",
         "adurl": "",
         "offerid": 886666755,
@@ -8834,7 +8921,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "np_lupexmas",
+        "name": "Lupin Invernal",
         "description": "",
         "adurl": "",
         "offerid": 886666754,
@@ -8863,7 +8950,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "np_kougraxmas",
+        "name": "Tiger Invernal",
         "description": "",
         "adurl": "",
         "offerid": 886666753,
@@ -8892,7 +8979,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "np_kachxmas",
+        "name": "Katy Invernal",
         "description": "",
         "adurl": "",
         "offerid": 886666752,
@@ -8921,7 +9008,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "np_eyriexmas",
+        "name": "Griffin Invernal",
         "description": "",
         "adurl": "",
         "offerid": 886666751,
@@ -8950,7 +9037,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "np_draikxmas",
+        "name": "Draco Invernal",
         "description": "",
         "adurl": "",
         "offerid": 886666750,
@@ -9008,7 +9095,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "np_brucexmas",
+        "name": "Pingu Invernal",
         "description": "",
         "adurl": "",
         "offerid": 886666748,
@@ -9037,7 +9124,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "np_aishaxmas",
+        "name": "Uxie Invernal",
         "description": "",
         "adurl": "",
         "offerid": 886666747,
@@ -9066,7 +9153,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "np_acaraxmas",
+        "name": "Mell Invernal",
         "description": "",
         "adurl": "",
         "offerid": 886666746,
@@ -38704,8 +38791,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "easter13_sub",
-        "description": "",
+        "name": "Submarino Azul LTD",
+        "description": "Edição Limitada de Black Friday - Dezembro/2026",
         "adurl": "",
         "offerid": 886664713,
         "buyout": false,
@@ -957706,7 +957793,7 @@
           "color": []
         },
         "name": "Miss Olympus",
-        "description": "Trabalhada por artesãos mais qualificados do Brasil. *Edição Limitada*",
+        "description": "",
         "adurl": "",
         "offerid": 10006231,
         "buyout": false,
