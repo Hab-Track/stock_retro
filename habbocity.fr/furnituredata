@@ -1383355,7 +1383355,7 @@
         "defaultdir": 0,
         "xdim": 1,
         "ydim": 1,
-        "name": "Tableau cramoisi",
+        "name": "Table cramoisi",
         "description": "Ce mobilier n'a pas de description.",
         "adurl": "",
         "offerid": 1425663784,
@@ -1383369,7 +1383369,12 @@
         "enableCursor": false,
         "furniline": "",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "partcolors": {
+          "color": [
+            ""
+          ]
+        }
       },
       {
         "id": 1425660464,
