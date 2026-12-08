@@ -1116402,6 +1116402,875 @@
         "canstandon": false,
         "cansiton": true,
         "canlayon": false
+      },
+      {
+        "id": 886667599,
+        "classname": "Habblet_natal26_46",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Alberello di Glassa",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667570,
+        "classname": "raro_arvore_lubot2",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Albero di Natale di Diamanti",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667729,
+        "classname": "Habblet_natal26_49",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Biscotto di Pan di Zenzero",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667590,
+        "classname": "ate_cekyaatt",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Divano Letto Natalizio",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667597,
+        "classname": "ate_ybtikilikoltuk",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Divano Natalizio a Due Posti",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667515,
+        "classname": "Habblet_natal26_45",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Finestra Dolce",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667600,
+        "classname": "Habblet_natal26_47",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Glassa Extra Dolce",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667591,
+        "classname": "ate_ybtortu",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Passatoia Natalizia",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667598,
+        "classname": "ate_ybtteklikoltuk",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Poltrona Natalizia",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667592,
+        "classname": "ate_geyikresmi",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Quadro della Renna",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667601,
+        "classname": "Habblet_natal26_48",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Sassolino di Pan di Zenzero",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667595,
+        "classname": "ate_noelsandalye",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Sedia di Natale",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667732,
+        "classname": "Habblet_natal26_50",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Staccionata di Pan di Zenzero",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667594,
+        "classname": "ate_noelmasa",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Tavolino di Natale",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667593,
+        "classname": "ate_hediyemasasi",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Tavolo dei Regali",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667596,
+        "classname": "ate_ybtmasa",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Tavolo Natalizio",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667634,
+        "classname": "Personagem_minecraft",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Abitante del Villaggio",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667646,
+        "classname": "Abelha_Minecraft",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Ape Cubica",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667637,
+        "classname": "Cavalo_Branco_Minecraft",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Cavallo Bianco Cubico",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667643,
+        "classname": "Cristal_do_End_Minecraft",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Cristallo dell'End",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667654,
+        "classname": "Meni08_Cubinho_de_magma",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Cubetto di Magma",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667651,
+        "classname": "Mnine07_Cubo_de_magma",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Cubo di Magma",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667642,
+        "classname": "Devastador_Minecraft",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Devastatore",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667731,
+        "classname": "Ender_Dragon_Phy",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Drago dell'End",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667644,
+        "classname": "Jquei_de_Galinha_Minecraft",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Fantino sul Pollo",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667641,
+        "classname": "Galinha_Minecraft",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Gallina Cubica",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667645,
+        "classname": "Iron_Golem_Minecraft",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Golem di Ferro",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667640,
+        "classname": "Lhama_Minecraft",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Lama Cubico",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667639,
+        "classname": "Lobo_Minecraft",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Lupo Cubico",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667633,
+        "classname": "Porco_Minecraft",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Maiale Cubico",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667636,
+        "classname": "Vaca_Minecraft",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Mucca Cubica",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667631,
+        "classname": "Portal_do_Nether",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Portale del Nether",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667632,
+        "classname": "Portal_do_End_Cristal",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Portale dell'End",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667638,
+        "classname": "Aranha_Minecraft",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Ragno Cubico",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667635,
+        "classname": "Strider_Minecraft",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Strider",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667647,
+        "classname": "Mine05_Blaze",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Testa di Blaze",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667648,
+        "classname": "Mine06_Creeper",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Testa di Creeper",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667653,
+        "classname": "Mine01_Enderman",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Testa di Enderman",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667650,
+        "classname": "Mine03_Piglin",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Testa di Piglin",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667649,
+        "classname": "Mnine04_Piglin_Zumbi",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Testa di Piglin Zombi",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667652,
+        "classname": "Mine02_Pillager",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Testa di Predone",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667558,
+        "classname": "cat_c26_habblet",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Felix il Gattino da Grembo LTD",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667625,
+        "classname": "papi2025_trippy_rbicm",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Gelatiera Trasparente LTD",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667617,
+        "classname": "irinc_lotus_minileviathan",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Mini Leviatano LTD",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667550,
+        "classname": "TokyoDriftBlue_AChase_Habblet",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Tokyo Drift Azzurra",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667555,
+        "classname": "TokyoDriftPink_AChase_Habblet",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Tokyo Drift Rosa LTD",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667549,
+        "classname": "TokyoDriftGreen_AChase_Habblet",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Tokyo Drift Verde",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667548,
+        "classname": "TokyoDriftPurp_AChase_Habblet",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Tokyo Drift Viola",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667557,
+        "classname": "wccn_h24_extrashowcase",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Vetrina del Collezionista Gigante",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667620,
+        "classname": "irinc_lotus_minibigben",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Mini Big Ben",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667627,
+        "classname": "gon_mini_sofa_mamute",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Mini Divano Mammut",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667618,
+        "classname": "irinc_lotus_minigarden",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Mini Giardino",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667554,
+        "classname": "irinc_lotus_minikraken",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Mini Kraken",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667621,
+        "classname": "irinc_lotus_minilamp",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Mini Lampada Lunare",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667628,
+        "classname": "gon_mini_leviathan_black",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Mini Leviatano Nero",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667630,
+        "classname": "irinc_lotus_minibeanstalk",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Mini Pianta di Fagioli Magici",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667678,
+        "classname": "irinc_lotus_minisamovar",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Mini Samovar",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667615,
+        "classname": "irinc_lotus_minitrex",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Mini Teschio di T-Rex",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667493,
+        "classname": "hlive_r26_plushieapplejack",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Peluche Applejack",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667494,
+        "classname": "hlive_r26_plushiefluttershy",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Peluche Fluttershy",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667495,
+        "classname": "hlive_r26_plushiepinkiepie",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Peluche Pinkie Pie",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667496,
+        "classname": "hlive_r26_plushierainbowdash",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Peluche Rainbow Dash",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667497,
+        "classname": "hlive_r26_plushierarity",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Peluche Rarity",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667498,
+        "classname": "hlive_r26_plushietwilight",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Peluche Twilight Sparkle",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667569,
+        "classname": "Ange_de_la_Nature_ilo",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Angelo della Natura",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667513,
+        "classname": "diamond_paint41",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Cavalletto Architettura Classica",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667562,
+        "classname": "Habblet_cprim26_500",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Conquista Prismatica 500 Punti",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667563,
+        "classname": "Habblet_cprim26_1500",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Conquista Prismatica 1500 Punti",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667564,
+        "classname": "Habblet_cprim26_5000",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Conquista Prismatica 5000 Punti",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667728,
+        "classname": "hd_dragon_Habblet",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Draghetto Nero",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667622,
+        "classname": "lipe_sunset_icecreammch",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Gelatiera del Tramonto",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667489,
+        "classname": "davehologram",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Ologramma di Dave",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667681,
+        "classname": "shadow_smallpetal",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Prato di Petali",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667553,
+        "classname": "seawood_sparks",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Scintille Marine",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667511,
+        "classname": "diamond_paint39",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Scultura Il Pensatore",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667512,
+        "classname": "diamond_paint40",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Scultura Zaffiro",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667603,
+        "classname": "shadow_rare_submarine_candy",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Sottomarino di Caramella",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667730,
+        "classname": "tronoHerabella_Chase_Habbet",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Trono di Herabella",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667613,
+        "classname": "EquipamentoVintage",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "TV dello Spaventato",
+        "customparams": "",
+        "specialtype": 1
       }
     ]
   },
@@ -1131646,6 +1132515,776 @@
         "rentbuyout": false,
         "bc": false,
         "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667418,
+        "classname": "wccn_bauble_1",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 1",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667419,
+        "classname": "wccn_bauble_2",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 2",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667420,
+        "classname": "wccn_bauble_3",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 3",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667421,
+        "classname": "wccn_bauble_4",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 4",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667422,
+        "classname": "wccn_bauble_5",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 5",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667423,
+        "classname": "wccn_bauble_6",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 6",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667424,
+        "classname": "wccn_bauble_7",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 7",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667425,
+        "classname": "wccn_bauble_8",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 8",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667426,
+        "classname": "wccn_bauble_9",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 9",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667427,
+        "classname": "wccn_bauble_10",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 10",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667428,
+        "classname": "wccn_bauble_11",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 11",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667429,
+        "classname": "wccn_bauble_12",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 12",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667430,
+        "classname": "wccn_bauble_13",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 13",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667431,
+        "classname": "wccn_bauble_14",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 14",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667432,
+        "classname": "wccn_bauble_15",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 15",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667433,
+        "classname": "wccn_bauble_16",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 16",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667434,
+        "classname": "wccn_bauble_17",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 17",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667435,
+        "classname": "wccn_bauble_18",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 18",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667436,
+        "classname": "wccn_bauble_19",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 19",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667437,
+        "classname": "wccn_bauble_20",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 20",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667438,
+        "classname": "wccn_bauble_21",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 21",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667439,
+        "classname": "wccn_bauble_22",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 22",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667440,
+        "classname": "wccn_bauble_23",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 23",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667441,
+        "classname": "wccn_bauble_24",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 24",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667442,
+        "classname": "wccn_bauble_25",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 25",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667443,
+        "classname": "wccn_bauble_26",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 26",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667444,
+        "classname": "wccn_bauble_27",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 27",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667445,
+        "classname": "wccn_bauble_28",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 28",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667446,
+        "classname": "wccn_bauble_29",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 29",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667447,
+        "classname": "wccn_bauble_30",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 30",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667448,
+        "classname": "wccn_bauble_31",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 31",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667449,
+        "classname": "wccn_bauble_32",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 32",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667450,
+        "classname": "wccn_bauble_33",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 33",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667451,
+        "classname": "wccn_bauble_34",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 34",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667452,
+        "classname": "wccn_bauble_35",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 35",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667453,
+        "classname": "wccn_bauble_36",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 36",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667454,
+        "classname": "wccn_bauble_37",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 37",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667455,
+        "classname": "wccn_bauble_38",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 38",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667456,
+        "classname": "wccn_bauble_39",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 39",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667457,
+        "classname": "wccn_bauble_40",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 40",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667458,
+        "classname": "wccn_bauble_41",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 41",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667459,
+        "classname": "wccn_bauble_42",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 42",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667460,
+        "classname": "wccn_bauble_43",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 43",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667461,
+        "classname": "wccn_bauble_44",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 44",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667462,
+        "classname": "wccn_bauble_45",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 45",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667463,
+        "classname": "wccn_bauble_46",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 46",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667464,
+        "classname": "wccn_bauble_47",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 47",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667465,
+        "classname": "wccn_bauble_48",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 48",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667466,
+        "classname": "wccn_bauble_49",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 49",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667467,
+        "classname": "wccn_bauble_50",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 50",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667468,
+        "classname": "wccn_bauble_51",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 51",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667469,
+        "classname": "wccn_bauble_52",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 52",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667470,
+        "classname": "wccn_bauble_53",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 53",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667471,
+        "classname": "wccn_bauble_54",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 54",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667472,
+        "classname": "wccn_bauble_55",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 55",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667473,
+        "classname": "wccn_bauble_56",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 56",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667474,
+        "classname": "wccn_bauble_57",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 57",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667475,
+        "classname": "wccn_bauble_58",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 58",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667476,
+        "classname": "wccn_bauble_59",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 59",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667477,
+        "classname": "wccn_bauble_60",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 60",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667478,
+        "classname": "wccn_bauble_61",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 61",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667479,
+        "classname": "wccn_bauble_62",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 62",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667480,
+        "classname": "wccn_bauble_63",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 63",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667481,
+        "classname": "wccn_bauble_64",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 64",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667482,
+        "classname": "wccn_bauble_65",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 65",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667483,
+        "classname": "wccn_bauble_66",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 66",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667484,
+        "classname": "wccn_bauble_67",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 67",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667485,
+        "classname": "wccn_bauble_68",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 68",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667486,
+        "classname": "wccn_bauble_69",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 69",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 886667487,
+        "classname": "wccn_bauble_70",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Pallina da Parete 70",
         "customparams": "",
         "specialtype": 1
       }
