@@ -2,6 +2,35 @@
   "roomitemtypes": {
     "furnitype": [
       {
+        "id": 18000,
+        "classname": "rk1_zorro_albino",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 0,
+        "ydim": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Zorro albino",
+        "description": "",
+        "adurl": "",
+        "offerid": 18000,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 0,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "",
+        "environment": "",
+        "rare": false
+      },
+      {
         "id": 27460,
         "classname": "conf_chooser_disable",
         "revision": 0,
