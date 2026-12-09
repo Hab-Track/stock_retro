@@ -1383975,6 +1383975,35 @@
         "furniline": "",
         "environment": "",
         "rare": false
+      },
+      {
+        "id": 1425660489,
+        "classname": "es_26_nombre",
+        "revision": 500002,
+        "category": "",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "name": "Nombre glacé",
+        "description": "dans combien de temps seras-tu gelé?",
+        "adurl": "",
+        "offerid": 1425663810,
+        "buyout": true,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": true,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 0,
+        "enableCursor": false,
+        "furniline": "",
+        "environment": "",
+        "rare": false,
+        "partcolors": {
+          "color": [
+            ""
+          ]
+        }
       }
     ],
     "wallitemtype": [
