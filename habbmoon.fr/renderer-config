@@ -1,5 +1,5 @@
 ﻿{
-  "ui.theme": "habbomoon",
+  "ui.theme": "air",
   "socket.url": "wss://nitro.habbmoon.fr:2096",
   "asset.url": "https://cdn.habbmoon.fr/nitro-assets",
   "image.library.url": "https://cdn.habbmoon.fr/swf/c_images/",
@@ -39,6 +39,10 @@
   "system.pong.interval.ms": 20000,
   "room.color.skip.transition": true,
   "room.landscapes.enabled": true,
+  "system.debug.overlay": false,
+  "system.debug.overlay.min_rank": 16,
+  "system.render.on_demand": true,
+  "room.zoom.enabled": true,
   "avatar.mandatory.libraries": [
     "bd:1",
     "li:0"
