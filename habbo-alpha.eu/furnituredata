@@ -953934,7 +953934,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Potion de recroisement 3 (rareté de plantes de 9 à 10)",
+        "name": "mnstr_rebreed_3",
         "description": "Restaure la possibilité de croisement pour les plantes d'un niveau de rareté de 9á10.",
         "adurl": "",
         "offerid": 4608,
@@ -953943,7 +953943,7 @@
         "rentbuyout": false,
         "bc": false,
         "excludeddynamic": false,
-        "customparams": "16",
+        "customparams": "",
         "specialtype": 21,
         "canstandon": false,
         "cansiton": false,
