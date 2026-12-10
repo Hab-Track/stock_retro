@@ -2,6 +2,64 @@
   "roomitemtypes": {
     "furnitype": [
       {
+        "id": 886667735,
+        "classname": "Habblet_cprim26_10000",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Habblet_cprim26_10000",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667735,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667734,
+        "classname": "Habblet_natal26_51",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 2,
+        "ydim": 2,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Árvore de Gengibre com Cobertura",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667734,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
         "id": 886667733,
         "classname": "hygge_r27_animalplush",
         "revision": 0,
@@ -24,7 +82,7 @@
         "customparams": "",
         "specialtype": 1,
         "canstandon": false,
-        "cansiton": false,
+        "cansiton": true,
         "canlayon": false,
         "furniline": "null",
         "environment": "",
@@ -99,8 +157,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "tronoHerabella_Chase_Habbet",
-        "description": "",
+        "name": "Trono da Rainha de Copas",
+        "description": "Bellarosi x Hera x Chase",
         "adurl": "",
         "offerid": 886667730,
         "buyout": false,
@@ -111,7 +169,7 @@
         "customparams": "",
         "specialtype": 1,
         "canstandon": false,
-        "cansiton": false,
+        "cansiton": true,
         "canlayon": false,
         "furniline": "null",
         "environment": "",
@@ -186,7 +244,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "club_sofa",
+        "name": "Sofá Club HC",
         "description": "",
         "adurl": "",
         "offerid": 886667727,
@@ -302,7 +360,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hcsohva",
+        "name": "Sofá Trono",
         "description": "",
         "adurl": "",
         "offerid": 886667723,
@@ -314,7 +372,7 @@
         "customparams": "",
         "specialtype": 1,
         "canstandon": false,
-        "cansiton": false,
+        "cansiton": true,
         "canlayon": false,
         "furniline": "null",
         "environment": "",
@@ -743,7 +801,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Meni08_Cubinho_de_magma",
+        "name": "Cubo de Magma ",
         "description": "",
         "adurl": "",
         "offerid": 886667654,
@@ -772,7 +830,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Mine01_Enderman",
+        "name": "Enderman",
         "description": "",
         "adurl": "",
         "offerid": 886667653,
@@ -801,7 +859,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Mine02_Pillager",
+        "name": "Pillager",
         "description": "",
         "adurl": "",
         "offerid": 886667652,
@@ -830,7 +888,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Mnine07_Cubo_de_magma",
+        "name": "Cubo de Magma",
         "description": "",
         "adurl": "",
         "offerid": 886667651,
@@ -859,7 +917,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Mine03_Piglin",
+        "name": "Piglin",
         "description": "",
         "adurl": "",
         "offerid": 886667650,
@@ -888,7 +946,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Mnine04_Piglin_Zumbi",
+        "name": "Piglin Zumbi",
         "description": "",
         "adurl": "",
         "offerid": 886667649,
@@ -917,7 +975,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Mine06_Creeper",
+        "name": "Creeper",
         "description": "",
         "adurl": "",
         "offerid": 886667648,
@@ -946,7 +1004,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Mine05_Blaze",
+        "name": "Blaze",
         "description": "",
         "adurl": "",
         "offerid": 886667647,
@@ -975,7 +1033,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Abelha_Minecraft",
+        "name": "Abelha",
         "description": "",
         "adurl": "",
         "offerid": 886667646,
@@ -1004,7 +1062,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Iron_Golem_Minecraft",
+        "name": "Golem de Ferro",
         "description": "",
         "adurl": "",
         "offerid": 886667645,
@@ -1033,7 +1091,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Jquei_de_Galinha_Minecraft",
+        "name": "Zumbi",
         "description": "",
         "adurl": "",
         "offerid": 886667644,
@@ -1062,7 +1120,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Cristal_do_End_Minecraft",
+        "name": "Cristal do End",
         "description": "",
         "adurl": "",
         "offerid": 886667643,
@@ -1091,7 +1149,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Devastador_Minecraft",
+        "name": "Devastador",
         "description": "",
         "adurl": "",
         "offerid": 886667642,
@@ -1120,7 +1178,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Galinha_Minecraft",
+        "name": "Galinha",
         "description": "",
         "adurl": "",
         "offerid": 886667641,
@@ -1149,7 +1207,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Lhama_Minecraft",
+        "name": "Lhama",
         "description": "",
         "adurl": "",
         "offerid": 886667640,
@@ -1178,7 +1236,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Lobo_Minecraft",
+        "name": "Lobo",
         "description": "",
         "adurl": "",
         "offerid": 886667639,
@@ -1207,7 +1265,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Aranha_Minecraft",
+        "name": "Aranha",
         "description": "",
         "adurl": "",
         "offerid": 886667638,
@@ -1236,7 +1294,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Cavalo_Branco_Minecraft",
+        "name": "Cavalo",
         "description": "",
         "adurl": "",
         "offerid": 886667637,
@@ -1265,7 +1323,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Vaca_Minecraft",
+        "name": "Vaca",
         "description": "",
         "adurl": "",
         "offerid": 886667636,
@@ -1294,7 +1352,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Strider_Minecraft",
+        "name": "Strider",
         "description": "",
         "adurl": "",
         "offerid": 886667635,
@@ -1323,7 +1381,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Personagem_minecraft",
+        "name": "Personagens Minecraft",
         "description": "",
         "adurl": "",
         "offerid": 886667634,
@@ -1352,7 +1410,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Porco_Minecraft",
+        "name": "Porco",
         "description": "",
         "adurl": "",
         "offerid": 886667633,
@@ -1381,7 +1439,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Portal_do_End_Cristal",
+        "name": "Portal do End",
         "description": "",
         "adurl": "",
         "offerid": 886667632,
@@ -1410,7 +1468,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Portal_do_Nether",
+        "name": "Portal do Nether",
         "description": "",
         "adurl": "",
         "offerid": 886667631,
@@ -19042,8 +19100,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet26_vamp",
-        "description": "",
+        "name": "Mestre da Temporada 2026 - Vamp",
+        "description": "Por terminar o ano de 2026 no elo Mestre!",
         "adurl": "",
         "offerid": 886666224,
         "buyout": false,
@@ -19071,8 +19129,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet26_miss",
-        "description": "",
+        "name": "Mestre da Temporada 2026 - Miss",
+        "description": "Por terminar o ano de 2026 no elo Mestre!",
         "adurl": "",
         "offerid": 886666223,
         "buyout": false,
@@ -19100,8 +19158,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet26_magaliz",
-        "description": "",
+        "name": "Mestre Temporada 2026 - Magaliz",
+        "description": "Por terminar o ano de 2026 no elo Mestre!",
         "adurl": "",
         "offerid": 886666222,
         "buyout": false,
@@ -19129,8 +19187,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet26_khozze",
-        "description": "",
+        "name": "Mestre Temporada 2026 - Khozze",
+        "description": "Por terminar o ano de 2026 no elo Mestre!",
         "adurl": "",
         "offerid": 886666221,
         "buyout": false,
@@ -19158,8 +19216,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet26_gabriela",
-        "description": "",
+        "name": "Mestre Temporada 2026 - Gabriela",
+        "description": "Por terminar o ano de 2026 no elo Mestre!",
         "adurl": "",
         "offerid": 886666220,
         "buyout": false,
@@ -19187,8 +19245,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet26_deandra",
-        "description": "",
+        "name": "Mestre da Temporada 2026 - Deandra",
+        "description": "Por terminar o ano de 2026 no elo Mestre!",
         "adurl": "",
         "offerid": 886666219,
         "buyout": false,
@@ -19216,8 +19274,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet26_canucci",
-        "description": "",
+        "name": "Mestre Temporada 2026 - Canucci",
+        "description": "Por terminar o ano de 2026 no elo Mestre!",
         "adurl": "",
         "offerid": 886666218,
         "buyout": false,
