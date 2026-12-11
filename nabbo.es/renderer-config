@@ -14,7 +14,7 @@
   "external.texts.version": "25",
   "ui.texts.version": "15",
   "external.samples.url": "${hof.furni.url}/mp3/sound_machine_sample_%sample%.mp3",
-  "furnidata.url": "https://swfs.nabbo.es/gamedata/json/v84-rare-names-20261206/FurnitureData.v84-rare-names-20261206.json",
+  "furnidata.url": "https://swfs.nabbo.es/gamedata/json/v85-capsule-hippos-20261211/FurnitureData.v85-capsule-hippos-20261211.json",
   "productdata.url": "${gamedata.url}/json/ProductData.json",
   "avatar.actions.url": "${gamedata.url}/json/HabboAvatarActions.json",
   "avatar.figuredata.url": "${gamedata.url}/json/FigureData_new.json",
@@ -604,7 +604,7 @@
   ],
   "preload.assets.urls": [],
   "gamedata": "https://swfs3.nabbo.es",
-  "furnidata.compact.url": "https://swfs.nabbo.es/gamedata/json/v84-rare-names-20261206/FurnitureData.compact.v84-rare-names-20261206.json",
+  "furnidata.compact.url": "https://swfs.nabbo.es/gamedata/json/v85-capsule-hippos-20261211/FurnitureData.compact.v85-capsule-hippos-20261211.json",
   "furnidata.i18n": true,
   "nabbo.gestures.requests": true
 }
