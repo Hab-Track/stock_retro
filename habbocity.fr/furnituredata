@@ -855375,7 +855375,7 @@
         "xdim": 1,
         "ydim": 1,
         "name": "Disquette",
-        "description": "Ce mobilier n'a pas de description.",
+        "description": "Nos meilleurs souvenirs ..",
         "offerid": 1425641930,
         "buyout": true,
         "rentofferid": -1,
@@ -855389,7 +855389,12 @@
         "canlayon": false,
         "furniline": "",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "partcolors": {
+          "color": [
+            ""
+          ]
+        }
       },
       {
         "id": 1425638609,
