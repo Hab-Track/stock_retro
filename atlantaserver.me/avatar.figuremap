@@ -119794,6 +119794,42 @@
           "type": "sd"
         }
       ]
+    },
+    {
+      "id": "shirt_M_chivas",
+      "revision": 998786960,
+      "parts": [
+        {
+          "id": 233167,
+          "type": "ch"
+        },
+        {
+          "id": 233167,
+          "type": "ls"
+        },
+        {
+          "id": 233167,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_F_chivas",
+      "revision": 998786961,
+      "parts": [
+        {
+          "id": 233168,
+          "type": "ch"
+        },
+        {
+          "id": 233168,
+          "type": "ls"
+        },
+        {
+          "id": 233168,
+          "type": "rs"
+        }
+      ]
     }
   ]
 }
