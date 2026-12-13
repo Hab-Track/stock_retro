@@ -537858,6 +537858,35 @@
         "furniline": "nft2027",
         "environment": "",
         "rare": false
+      },
+      {
+        "id": 800089,
+        "classname": "wf_act_regenerate_map",
+        "revision": 0,
+        "category": "other",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "WIRED Effect: Regenerate Maps",
+        "description": "WIRED Effect: Regenerate Maps",
+        "adurl": "",
+        "offerid": 800089,
+        "buyout": true,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "",
+        "environment": "",
+        "rare": false
       }
     ]
   },
