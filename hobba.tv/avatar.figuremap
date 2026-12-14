@@ -102161,32 +102161,32 @@
       ]
     },
     {
-      "id": "shirt_U_tv26adidastrackjckt",
-      "revision": 27272727,
+      "id": "jacket_U_adidastrackjckt",
+      "revision": 27272728,
       "parts": [
         {
           "id": "100000132",
-          "type": "ch"
+          "type": "cc"
+        },
+        {
+          "id": "100000133",
+          "type": "cc"
         },
         {
           "id": "100000132",
-          "type": "ls"
+          "type": "lc"
+        },
+        {
+          "id": "100000133",
+          "type": "lc"
         },
         {
           "id": "100000132",
-          "type": "rs"
+          "type": "rc"
         },
         {
           "id": "100000133",
-          "type": "ch"
-        },
-        {
-          "id": "100000133",
-          "type": "ls"
-        },
-        {
-          "id": "100000133",
-          "type": "rs"
+          "type": "rc"
         }
       ]
     },
@@ -114228,7 +114228,7 @@
     },
     {
       "id": "shirt_U_26SupCyber",
-      "revision": 27272727,
+      "revision": 27272728,
       "parts": [
         {
           "id": "110000856",
@@ -114347,6 +114347,328 @@
         {
           "id": "150000165",
           "type": "lc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_tv26ToninoShangrilaBomber",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "260000024",
+          "type": "cc"
+        },
+        {
+          "id": "260000025",
+          "type": "cc"
+        },
+        {
+          "id": "260000026",
+          "type": "cc"
+        },
+        {
+          "id": "260000024",
+          "type": "lc"
+        },
+        {
+          "id": "260000025",
+          "type": "lc"
+        },
+        {
+          "id": "260000026",
+          "type": "lc"
+        },
+        {
+          "id": "260000024",
+          "type": "rc"
+        },
+        {
+          "id": "260000025",
+          "type": "rc"
+        },
+        {
+          "id": "260000026",
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_tv26HachaGrax",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "90000199",
+          "type": "cc"
+        },
+        {
+          "id": "90000200",
+          "type": "cc"
+        },
+        {
+          "id": "90000201",
+          "type": "cc"
+        },
+        {
+          "id": "90000199",
+          "type": "lc"
+        },
+        {
+          "id": "90000200",
+          "type": "lc"
+        },
+        {
+          "id": "90000201",
+          "type": "lc"
+        },
+        {
+          "id": "90000199",
+          "type": "rc"
+        },
+        {
+          "id": "90000200",
+          "type": "rc"
+        },
+        {
+          "id": "90000201",
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_26VestidoHanami",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "150000166",
+          "type": "ch"
+        },
+        {
+          "id": "150000167",
+          "type": "ch"
+        },
+        {
+          "id": "150000166",
+          "type": "ls"
+        },
+        {
+          "id": "150000166",
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_tv26BlusaCami",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "90000198",
+          "type": "ch"
+        },
+        {
+          "id": "90000198",
+          "type": "ls"
+        },
+        {
+          "id": "90000198",
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_tv26manekinashirt",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "40000121",
+          "type": "ch"
+        },
+        {
+          "id": "40000122",
+          "type": "ch"
+        },
+        {
+          "id": "40000123",
+          "type": "ch"
+        },
+        {
+          "id": "40000121",
+          "type": "ls"
+        },
+        {
+          "id": "40000122",
+          "type": "ls"
+        },
+        {
+          "id": "40000123",
+          "type": "ls"
+        },
+        {
+          "id": "40000124",
+          "type": "ls"
+        },
+        {
+          "id": "40000121",
+          "type": "rs"
+        },
+        {
+          "id": "40000122",
+          "type": "rs"
+        },
+        {
+          "id": "40000123",
+          "type": "rs"
+        },
+        {
+          "id": "40000124",
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_tv26marcelineshirt",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "40000120",
+          "type": "ch"
+        },
+        {
+          "id": "40000120",
+          "type": "ls"
+        },
+        {
+          "id": "40000120",
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "acc_waist_U_26Cinturoncadena",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "110000922",
+          "type": "wa"
+        },
+        {
+          "id": "110000923",
+          "type": "wa"
+        }
+      ]
+    },
+    {
+      "id": "acc_chest_U_26MansonCollar",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "110000919",
+          "type": "ca"
+        },
+        {
+          "id": "110000920",
+          "type": "ca"
+        }
+      ]
+    },
+    {
+      "id": "trousers_U_26Pantalonesbaggi",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "110000921",
+          "type": "lg"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_26AltonMasonChaqueta",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "110000917",
+          "type": "cc"
+        },
+        {
+          "id": "110000918",
+          "type": "cc"
+        },
+        {
+          "id": "110000917",
+          "type": "lc"
+        },
+        {
+          "id": "110000918",
+          "type": "lc"
+        },
+        {
+          "id": "110000917",
+          "type": "rc"
+        },
+        {
+          "id": "110000918",
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "misc_U_lightstickbts",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "250000001",
+          "type": "mcl"
+        },
+        {
+          "id": "250000002",
+          "type": "mcr"
+        },
+        {
+          "id": "250000001",
+          "type": "mcr"
+        },
+        {
+          "id": "250000002",
+          "type": "mcl"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_CapuchaSnoopy",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "180000074",
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_SudaderaSnoopy",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "180000072",
+          "type": "cc"
+        },
+        {
+          "id": "180000073",
+          "type": "cc"
+        },
+        {
+          "id": "180000072",
+          "type": "lc"
+        },
+        {
+          "id": "180000073",
+          "type": "lc"
+        },
+        {
+          "id": "180000072",
+          "type": "rc"
+        },
+        {
+          "id": "180000073",
+          "type": "rc"
         }
       ]
     }
