@@ -79199,62 +79199,6 @@
       ]
     },
     {
-      "id": "misc_U_simpleglovetest",
-      "revision": 0,
-      "parts": [
-        {
-          "id": 7220,
-          "type": "mc"
-        },
-        {
-          "id": 7220,
-          "type": "mcl"
-        },
-        {
-          "id": 7220,
-          "type": "mcr"
-        }
-      ]
-    },
-    {
-      "id": "pet_U_shroomietest",
-      "revision": 0,
-      "parts": [
-        {
-          "id": 7217,
-          "type": "lc"
-        },
-        {
-          "id": 7217,
-          "type": "rc"
-        },
-        {
-          "id": 7218,
-          "type": "lc"
-        },
-        {
-          "id": 7219,
-          "type": "lc"
-        },
-        {
-          "id": 7217,
-          "type": "ptl"
-        },
-        {
-          "id": 7217,
-          "type": "ptr"
-        },
-        {
-          "id": 7218,
-          "type": "ptl"
-        },
-        {
-          "id": 7219,
-          "type": "ptl"
-        }
-      ]
-    },
-    {
       "id": "misc_U_nftbluerose",
       "revision": 0,
       "parts": [
@@ -79491,288 +79435,6 @@
         {
           "id": 6996,
           "type": "ch"
-        }
-      ]
-    },
-    {
-      "id": "jacket_U_shroomie",
-      "revision": 0,
-      "parts": [
-        {
-          "id": 6803,
-          "type": "lc"
-        },
-        {
-          "id": 6803,
-          "type": "rc"
-        },
-        {
-          "id": 6804,
-          "type": "lc"
-        },
-        {
-          "id": 6805,
-          "type": "lc"
-        }
-      ]
-    },
-    {
-      "id": "jacket_U_ghostfriend",
-      "revision": 0,
-      "parts": [
-        {
-          "id": 5888,
-          "type": "cc"
-        },
-        {
-          "id": 5888,
-          "type": "lc"
-        },
-        {
-          "id": 5888,
-          "type": "rc"
-        },
-        {
-          "id": 5889,
-          "type": "cc"
-        }
-      ]
-    },
-    {
-      "id": "jacket_U_nftsnake",
-      "revision": 0,
-      "parts": [
-        {
-          "id": 6577,
-          "type": "cc"
-        },
-        {
-          "id": 6577,
-          "type": "lc"
-        },
-        {
-          "id": 6577,
-          "type": "rc"
-        },
-        {
-          "id": 6578,
-          "type": "cc"
-        },
-        {
-          "id": 6579,
-          "type": "cc"
-        }
-      ]
-    },
-    {
-      "id": "jacket_U_nftshoulderdragon1",
-      "revision": 0,
-      "parts": [
-        {
-          "id": 7148,
-          "type": "cc"
-        },
-        {
-          "id": 7148,
-          "type": "lc"
-        },
-        {
-          "id": 7148,
-          "type": "rc"
-        },
-        {
-          "id": 7149,
-          "type": "cc"
-        }
-      ]
-    },
-    {
-      "id": "jacket_U_nftshiba1",
-      "revision": 0,
-      "parts": [
-        {
-          "id": 5727,
-          "type": "cc"
-        },
-        {
-          "id": 5727,
-          "type": "lc"
-        },
-        {
-          "id": 5727,
-          "type": "rc"
-        },
-        {
-          "id": 5728,
-          "type": "cc"
-        }
-      ]
-    },
-    {
-      "id": "jacket_U_nftshiba2",
-      "revision": 0,
-      "parts": [
-        {
-          "id": 5729,
-          "type": "cc"
-        },
-        {
-          "id": 5729,
-          "type": "lc"
-        },
-        {
-          "id": 5729,
-          "type": "rc"
-        },
-        {
-          "id": 5730,
-          "type": "cc"
-        }
-      ]
-    },
-    {
-      "id": "jacket_U_nftshiba3",
-      "revision": 0,
-      "parts": [
-        {
-          "id": 5731,
-          "type": "cc"
-        },
-        {
-          "id": 5731,
-          "type": "lc"
-        },
-        {
-          "id": 5731,
-          "type": "rc"
-        },
-        {
-          "id": 5732,
-          "type": "cc"
-        }
-      ]
-    },
-    {
-      "id": "jacket_U_cerberuscompanion",
-      "revision": 0,
-      "parts": [
-        {
-          "id": 6834,
-          "type": "cc"
-        },
-        {
-          "id": 6834,
-          "type": "lc"
-        },
-        {
-          "id": 6834,
-          "type": "rc"
-        },
-        {
-          "id": 6835,
-          "type": "cc"
-        }
-      ]
-    },
-    {
-      "id": "jacket_U_yellowaisha",
-      "revision": 0,
-      "parts": [
-        {
-          "id": 6893,
-          "type": "cc"
-        },
-        {
-          "id": 6893,
-          "type": "lc"
-        },
-        {
-          "id": 6893,
-          "type": "rc"
-        }
-      ]
-    },
-    {
-      "id": "jacket_U_nftbabysnowman",
-      "revision": 0,
-      "parts": [
-        {
-          "id": 6236,
-          "type": "cc"
-        },
-        {
-          "id": 6236,
-          "type": "lc"
-        },
-        {
-          "id": 6236,
-          "type": "rc"
-        },
-        {
-          "id": 6237,
-          "type": "cc"
-        },
-        {
-          "id": 6238,
-          "type": "cc"
-        }
-      ]
-    },
-    {
-      "id": "jacket_U_nftsummerbird",
-      "revision": 0,
-      "parts": [
-        {
-          "id": 6047,
-          "type": "cc"
-        },
-        {
-          "id": 6047,
-          "type": "lc"
-        },
-        {
-          "id": 6047,
-          "type": "rc"
-        },
-        {
-          "id": 6048,
-          "type": "cc"
-        }
-      ]
-    },
-    {
-      "id": "jacket_U_nftmonkeyfriend",
-      "revision": 0,
-      "parts": [
-        {
-          "id": 6767,
-          "type": "cc"
-        },
-        {
-          "id": 6767,
-          "type": "lc"
-        },
-        {
-          "id": 6767,
-          "type": "rc"
-        }
-      ]
-    },
-    {
-      "id": "jacket_U_nftbabyrudolf",
-      "revision": 0,
-      "parts": [
-        {
-          "id": 6235,
-          "type": "cc"
-        },
-        {
-          "id": 6235,
-          "type": "lc"
-        },
-        {
-          "id": 6235,
-          "type": "rc"
         }
       ]
     },
@@ -81561,112 +81223,6 @@
         {
           "id": 7389,
           "type": "mc"
-        }
-      ]
-    },
-    {
-      "id": "pet_U_nftsquirrel",
-      "revision": 74893,
-      "parts": [
-        {
-          "id": 7339,
-          "type": "pt"
-        },
-        {
-          "id": 7339,
-          "type": "ptl"
-        },
-        {
-          "id": 7339,
-          "type": "ptr"
-        }
-      ]
-    },
-    {
-      "id": "pet_U_toucan",
-      "revision": 0,
-      "parts": [
-        {
-          "id": 7221,
-          "type": "pt"
-        },
-        {
-          "id": 7221,
-          "type": "ptl"
-        },
-        {
-          "id": 7221,
-          "type": "ptr"
-        },
-        {
-          "id": 7222,
-          "type": "pt"
-        },
-        {
-          "id": 7223,
-          "type": "pt"
-        }
-      ]
-    },
-    {
-      "id": "pet_U_wisp",
-      "revision": 0,
-      "parts": [
-        {
-          "id": 7097,
-          "type": "pt"
-        },
-        {
-          "id": 7097,
-          "type": "ptl"
-        },
-        {
-          "id": 7097,
-          "type": "ptr"
-        }
-      ]
-    },
-    {
-      "id": "pet_U_mysticdragon",
-      "revision": 0,
-      "parts": [
-        {
-          "id": 7048,
-          "type": "pt"
-        },
-        {
-          "id": 7048,
-          "type": "ptl"
-        },
-        {
-          "id": 7048,
-          "type": "ptr"
-        },
-        {
-          "id": 7049,
-          "type": "pt"
-        },
-        {
-          "id": 7050,
-          "type": "pt"
-        }
-      ]
-    },
-    {
-      "id": "pet_U_robotcompanion",
-      "revision": 74629,
-      "parts": [
-        {
-          "id": 7208,
-          "type": "pt"
-        },
-        {
-          "id": 7208,
-          "type": "ptl"
-        },
-        {
-          "id": 7208,
-          "type": "ptr"
         }
       ]
     },
@@ -86848,6 +86404,112 @@
         },
         {
           "id": 6893,
+          "type": "ptr"
+        }
+      ]
+    },
+    {
+      "id": "pet_U_nftsquirrel",
+      "revision": 74893,
+      "parts": [
+        {
+          "id": 7339,
+          "type": "pt"
+        },
+        {
+          "id": 7339,
+          "type": "ptl"
+        },
+        {
+          "id": 7339,
+          "type": "ptr"
+        }
+      ]
+    },
+    {
+      "id": "pet_U_toucan",
+      "revision": 0,
+      "parts": [
+        {
+          "id": 7221,
+          "type": "pt"
+        },
+        {
+          "id": 7221,
+          "type": "ptl"
+        },
+        {
+          "id": 7221,
+          "type": "ptr"
+        },
+        {
+          "id": 7222,
+          "type": "pt"
+        },
+        {
+          "id": 7223,
+          "type": "pt"
+        }
+      ]
+    },
+    {
+      "id": "pet_U_wisp",
+      "revision": 0,
+      "parts": [
+        {
+          "id": 7097,
+          "type": "pt"
+        },
+        {
+          "id": 7097,
+          "type": "ptl"
+        },
+        {
+          "id": 7097,
+          "type": "ptr"
+        }
+      ]
+    },
+    {
+      "id": "pet_U_mysticdragon",
+      "revision": 0,
+      "parts": [
+        {
+          "id": 7048,
+          "type": "pt"
+        },
+        {
+          "id": 7048,
+          "type": "ptl"
+        },
+        {
+          "id": 7048,
+          "type": "ptr"
+        },
+        {
+          "id": 7049,
+          "type": "pt"
+        },
+        {
+          "id": 7050,
+          "type": "pt"
+        }
+      ]
+    },
+    {
+      "id": "pet_U_robotcompanion",
+      "revision": 74629,
+      "parts": [
+        {
+          "id": 7208,
+          "type": "pt"
+        },
+        {
+          "id": 7208,
+          "type": "ptl"
+        },
+        {
+          "id": 7208,
           "type": "ptr"
         }
       ]
