@@ -1628804,6 +1628804,35 @@
         "partcolors": {
           "color": []
         }
+      },
+      {
+        "id": 148909,
+        "classname": "wf_act_user_clothes",
+        "revision": 0,
+        "category": "",
+        "name": "Efecto WIRED: Cambiar ropa",
+        "description": "",
+        "adurl": "",
+        "offerid": 148909,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 0,
+        "furniline": "",
+        "environment": "",
+        "rare": false,
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "partcolors": {
+          "color": []
+        }
       }
     ]
   },
