@@ -2,6 +2,122 @@
   "roomitemtypes": {
     "furnitype": [
       {
+        "id": 886667900,
+        "classname": "ironhotel_gotham_viatura1",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 2,
+        "ydim": 5,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Viatura Policial",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667900,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667899,
+        "classname": "ironhotel_gotham_clock",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 6,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Relógio de Totham",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667899,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667898,
+        "classname": "ironhotel_gotham_batsinal",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Batsinal",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667898,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667897,
+        "classname": "shadow_smallcrackableegg_blue",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "shadow_smallcrackableegg_blue",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667897,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
         "id": 886667896,
         "classname": "VT_Accesorios_Hogwarts",
         "revision": 0,
@@ -14721,7 +14837,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkotub",
+        "name": "Banheira Glukko",
         "description": "",
         "adurl": "",
         "offerid": 886666625,
@@ -14733,7 +14849,7 @@
         "customparams": "",
         "specialtype": 1,
         "canstandon": false,
-        "cansiton": false,
+        "cansiton": true,
         "canlayon": false,
         "furniline": "null",
         "environment": "",
@@ -14750,7 +14866,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkotele",
+        "name": "Teleporte Elevador Glukko",
         "description": "",
         "adurl": "",
         "offerid": 886666624,
@@ -14779,7 +14895,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkostool",
+        "name": "Banqueta Glukko",
         "description": "",
         "adurl": "",
         "offerid": 886666623,
@@ -14791,7 +14907,7 @@
         "customparams": "",
         "specialtype": 1,
         "canstandon": false,
-        "cansiton": false,
+        "cansiton": true,
         "canlayon": false,
         "furniline": "null",
         "environment": "",
@@ -14808,7 +14924,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkoorgan",
+        "name": "Piano Glukko",
         "description": "",
         "adurl": "",
         "offerid": 886666622,
@@ -14837,7 +14953,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkoneonwall",
+        "name": "Placa Glukko de Parede",
         "description": "",
         "adurl": "",
         "offerid": 886666621,
@@ -14866,7 +14982,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkoneonfloor",
+        "name": "Placa Glukko de Chão",
         "description": "",
         "adurl": "",
         "offerid": 886666620,
@@ -14895,7 +15011,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkojar",
+        "name": "Pato em Conserva",
         "description": "",
         "adurl": "",
         "offerid": 886666619,
@@ -14924,7 +15040,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkogate",
+        "name": "Portinha Glukko",
         "description": "",
         "adurl": "",
         "offerid": 886666618,
@@ -14953,7 +15069,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkofishhole",
+        "name": "Esgoto Glukko",
         "description": "",
         "adurl": "",
         "offerid": 886666617,
@@ -14982,7 +15098,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkoevilbottlewall",
+        "name": "Parede de Garrafa ",
         "description": "",
         "adurl": "",
         "offerid": 886666616,
@@ -15011,7 +15127,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkoevilbottleflr",
+        "name": "Parede de Garrafa de Chão",
         "description": "",
         "adurl": "",
         "offerid": 886666615,
@@ -15040,7 +15156,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkoduck",
+        "name": "Pato de líquido Glukko",
         "description": "",
         "adurl": "",
         "offerid": 886666614,
@@ -15069,7 +15185,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkodrinkscrate",
+        "name": "Caixa de Garrafas Glukko",
         "description": "",
         "adurl": "",
         "offerid": 886666613,
@@ -15098,7 +15214,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkodoor",
+        "name": "Teleporte Glukko",
         "description": "",
         "adurl": "",
         "offerid": 886666612,
@@ -15127,7 +15243,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkodivider",
+        "name": "Bar Glukko",
         "description": "",
         "adurl": "",
         "offerid": 886666611,
@@ -15156,7 +15272,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkocupboard",
+        "name": "Armário Glukko",
         "description": "",
         "adurl": "",
         "offerid": 886666610,
@@ -15185,7 +15301,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkocornershelf",
+        "name": "Prateleira de Canto Glukko",
         "description": "",
         "adurl": "",
         "offerid": 886666609,
@@ -15214,7 +15330,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkochair",
+        "name": "Cadeira Clássica Glukko",
         "description": "",
         "adurl": "",
         "offerid": 886666608,
@@ -15226,7 +15342,7 @@
         "customparams": "",
         "specialtype": 1,
         "canstandon": false,
-        "cansiton": false,
+        "cansiton": true,
         "canlayon": false,
         "furniline": "null",
         "environment": "",
@@ -15243,7 +15359,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkocans",
+        "name": "Latinhas Glukko",
         "description": "",
         "adurl": "",
         "offerid": 886666607,
@@ -15272,7 +15388,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkobrewtap",
+        "name": "Torneira de Glukko",
         "description": "",
         "adurl": "",
         "offerid": 886666606,
@@ -15301,7 +15417,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkobrewpump",
+        "name": "Bomba de bebida Glukko",
         "description": "",
         "adurl": "",
         "offerid": 886666605,
@@ -15330,7 +15446,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkobrewlantern",
+        "name": "Lanterna Glukko",
         "description": "",
         "adurl": "",
         "offerid": 886666604,
@@ -15359,7 +15475,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkobrewcrate",
+        "name": "Caixa Glukko Brewworks",
         "description": "",
         "adurl": "",
         "offerid": 886666603,
@@ -15388,7 +15504,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkobrewbarrel",
+        "name": "Barril Glukko",
         "description": "",
         "adurl": "",
         "offerid": 886666602,
@@ -15417,7 +15533,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkobottles",
+        "name": "Garrafas Glukko",
         "description": "",
         "adurl": "",
         "offerid": 886666601,
@@ -15446,7 +15562,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkobook3",
+        "name": "Livro de Literatura Glukko",
         "description": "",
         "adurl": "",
         "offerid": 886666600,
@@ -15475,7 +15591,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkobook2",
+        "name": "Livro Clássico Glukko",
         "description": "",
         "adurl": "",
         "offerid": 886666599,
@@ -15504,7 +15620,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkobook1",
+        "name": "Livro Grande Glukko",
         "description": "",
         "adurl": "",
         "offerid": 886666598,
@@ -15533,7 +15649,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkobook",
+        "name": "Livro Glukko",
         "description": "",
         "adurl": "",
         "offerid": 886666597,
@@ -15562,7 +15678,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkobigtable",
+        "name": "Mesa Grande Glukko",
         "description": "",
         "adurl": "",
         "offerid": 886666596,
@@ -15591,7 +15707,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkobartable",
+        "name": "Mesa de Bar Glukko",
         "description": "",
         "adurl": "",
         "offerid": 886666595,
@@ -15620,7 +15736,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hlive_c26_glukkobarstool",
+        "name": "Banqueta de Bar Glukko",
         "description": "",
         "adurl": "",
         "offerid": 886666594,
@@ -15632,7 +15748,7 @@
         "customparams": "",
         "specialtype": 1,
         "canstandon": false,
-        "cansiton": false,
+        "cansiton": true,
         "canlayon": false,
         "furniline": "null",
         "environment": "",
