@@ -117831,6 +117831,68 @@
           "type": "rc"
         }
       ]
+    },
+    {
+      "id": "misc_U_lightstickbts",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "250000001",
+          "type": "mcl"
+        },
+        {
+          "id": "250000002",
+          "type": "mcr"
+        },
+        {
+          "id": "250000001",
+          "type": "mcr"
+        },
+        {
+          "id": "250000002",
+          "type": "mcl"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_CapuchaSnoopy",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "180000074",
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_SudaderaSnoopy",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "180000072",
+          "type": "cc"
+        },
+        {
+          "id": "180000073",
+          "type": "cc"
+        },
+        {
+          "id": "180000072",
+          "type": "lc"
+        },
+        {
+          "id": "180000073",
+          "type": "lc"
+        },
+        {
+          "id": "180000072",
+          "type": "rc"
+        },
+        {
+          "id": "180000073",
+          "type": "rc"
+        }
+      ]
     }
   ]
 }
