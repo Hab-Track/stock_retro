@@ -1,6 +1,574 @@
 ﻿{
   "libraries": [
     {
+      "id": "shoes_U_nftduckslippers",
+      "revision": 12821,
+      "parts": [
+        {
+          "id": 7779,
+          "type": "sh"
+        },
+        {
+          "id": 7780,
+          "type": "sh"
+        }
+      ]
+    },
+    {
+      "id": "acc_print_U_nftduckchestprint",
+      "revision": 12820,
+      "parts": [
+        {
+          "id": 7763,
+          "type": "cp"
+        },
+        {
+          "id": 7764,
+          "type": "cp"
+        },
+        {
+          "id": 7765,
+          "type": "cp"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_nftduckonesie",
+      "revision": 12819,
+      "parts": [
+        {
+          "id": 7769,
+          "type": "ch"
+        },
+        {
+          "id": 7769,
+          "type": "ls"
+        },
+        {
+          "id": 7769,
+          "type": "rs"
+        },
+        {
+          "id": 7770,
+          "type": "ch"
+        },
+        {
+          "id": 7771,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_nftduckonesiehead",
+      "revision": 12818,
+      "parts": [
+        {
+          "id": 7766,
+          "type": "ha"
+        },
+        {
+          "id": 7767,
+          "type": "ha"
+        },
+        {
+          "id": 7768,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "acc_head_U_nftduckheadband",
+      "revision": 12817,
+      "parts": [
+        {
+          "id": 7759,
+          "type": "he"
+        }
+      ]
+    },
+    {
+      "id": "shoes_U_nftsnowstorm",
+      "revision": 12816,
+      "parts": [
+        {
+          "id": 7793,
+          "type": "sh"
+        },
+        {
+          "id": 7794,
+          "type": "sh"
+        }
+      ]
+    },
+    {
+      "id": "jacket_F_nftsnowstorm",
+      "revision": 12815,
+      "parts": [
+        {
+          "id": 7791,
+          "type": "cc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_M_nftsnowstorm",
+      "revision": 12814,
+      "parts": [
+        {
+          "id": 7789,
+          "type": "cc"
+        },
+        {
+          "id": 7789,
+          "type": "lc"
+        },
+        {
+          "id": 7789,
+          "type": "rc"
+        },
+        {
+          "id": 7790,
+          "type": "cc"
+        }
+      ]
+    },
+    {
+      "id": "misc_U_nftcandycanecane",
+      "revision": 12813,
+      "parts": [
+        {
+          "id": 7795,
+          "type": "cc"
+        },
+        {
+          "id": 7795,
+          "type": "lc"
+        },
+        {
+          "id": 7795,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_nftstarcrown",
+      "revision": 12812,
+      "parts": [
+        {
+          "id": 7788,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_nftpenguinheadband",
+      "revision": 12811,
+      "parts": [
+        {
+          "id": 7754,
+          "type": "ha"
+        },
+        {
+          "id": 7755,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_nft26polarbearhat",
+      "revision": 12810,
+      "parts": [
+        {
+          "id": 7761,
+          "type": "ha"
+        },
+        {
+          "id": 7762,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_nft26nutcrackerhat",
+      "revision": 12809,
+      "parts": [
+        {
+          "id": 7759,
+          "type": "ha"
+        },
+        {
+          "id": 7760,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_nftcandycanehair",
+      "revision": 12808,
+      "parts": [
+        {
+          "id": 7776,
+          "type": "hr"
+        },
+        {
+          "id": 7776,
+          "type": "hrb"
+        },
+        {
+          "id": 7777,
+          "type": "hr"
+        },
+        {
+          "id": 7778,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "face_U_nftnutcracker2",
+      "revision": 12807,
+      "parts": [
+        {
+          "id": 7800,
+          "type": "fc"
+        }
+      ]
+    },
+    {
+      "id": "face_U_nftnutcracker1",
+      "revision": 12806,
+      "parts": [
+        {
+          "id": 7796,
+          "type": "fc"
+        },
+        {
+          "id": 7797,
+          "type": "fc"
+        },
+        {
+          "id": 7798,
+          "type": "ey"
+        }
+      ]
+    },
+    {
+      "id": "acc_print_U_nftstarchestprint",
+      "revision": 12805,
+      "parts": [
+        {
+          "id": 7781,
+          "type": "cp"
+        },
+        {
+          "id": 7782,
+          "type": "cp"
+        },
+        {
+          "id": 7783,
+          "type": "cp"
+        }
+      ]
+    },
+    {
+      "id": "acc_head_U_nftstarfriend",
+      "revision": 12804,
+      "parts": [
+        {
+          "id": 7786,
+          "type": "he"
+        },
+        {
+          "id": 7787,
+          "type": "he"
+        }
+      ]
+    },
+    {
+      "id": "jacket_F_gingerbreadshortcape",
+      "revision": 12803,
+      "parts": [
+        {
+          "id": 7730,
+          "type": "cc"
+        },
+        {
+          "id": 7730,
+          "type": "lc"
+        },
+        {
+          "id": 7730,
+          "type": "rc"
+        },
+        {
+          "id": 7731,
+          "type": "cc"
+        },
+        {
+          "id": 7732,
+          "type": "cc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_M_gingerbreadshortcape",
+      "revision": 12802,
+      "parts": [
+        {
+          "id": 7733,
+          "type": "cc"
+        },
+        {
+          "id": 7733,
+          "type": "lc"
+        },
+        {
+          "id": 7733,
+          "type": "rc"
+        },
+        {
+          "id": 7734,
+          "type": "cc"
+        },
+        {
+          "id": 7735,
+          "type": "cc"
+        }
+      ]
+    },
+    {
+      "id": "shirt_F_gingerbreaddress",
+      "revision": 12801,
+      "parts": [
+        {
+          "id": 7724,
+          "type": "ch"
+        },
+        {
+          "id": 7724,
+          "type": "ls"
+        },
+        {
+          "id": 7724,
+          "type": "rs"
+        },
+        {
+          "id": 7725,
+          "type": "ch"
+        },
+        {
+          "id": 7726,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "shirt_M_gingerbreaddress",
+      "revision": 12800,
+      "parts": [
+        {
+          "id": 7727,
+          "type": "ch"
+        },
+        {
+          "id": 7727,
+          "type": "ls"
+        },
+        {
+          "id": 7727,
+          "type": "rs"
+        },
+        {
+          "id": 7728,
+          "type": "ch"
+        },
+        {
+          "id": 7729,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "pet_U_friendlygingerbread",
+      "revision": 12799,
+      "parts": [
+        {
+          "id": 7750,
+          "type": "cc"
+        },
+        {
+          "id": 7750,
+          "type": "lc"
+        },
+        {
+          "id": 7750,
+          "type": "rc"
+        },
+        {
+          "id": 7751,
+          "type": "cc"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_xmastophat",
+      "revision": 12797,
+      "parts": [
+        {
+          "id": 7717,
+          "type": "ha"
+        },
+        {
+          "id": 7718,
+          "type": "ha"
+        },
+        {
+          "id": 7719,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_winterprincesshair2",
+      "revision": 12796,
+      "parts": [
+        {
+          "id": 7739,
+          "type": "hr"
+        },
+        {
+          "id": 7739,
+          "type": "hrb"
+        },
+        {
+          "id": 7740,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_winterprincesshair",
+      "revision": 12795,
+      "parts": [
+        {
+          "id": 7736,
+          "type": "hr"
+        },
+        {
+          "id": 7736,
+          "type": "hrb"
+        },
+        {
+          "id": 7737,
+          "type": "hr"
+        },
+        {
+          "id": 7738,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "acc_head_U_winterprincesstiara",
+      "revision": 12794,
+      "parts": [
+        {
+          "id": 7741,
+          "type": "he"
+        },
+        {
+          "id": 7742,
+          "type": "he"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_shortshag",
+      "revision": 12793,
+      "parts": [
+        {
+          "id": 7756,
+          "type": "hr"
+        },
+        {
+          "id": 7756,
+          "type": "hrb"
+        },
+        {
+          "id": 7757,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "acc_head_U_themeparkheadband",
+      "revision": 12792,
+      "parts": [
+        {
+          "id": 7714,
+          "type": "he"
+        },
+        {
+          "id": 7715,
+          "type": "he"
+        },
+        {
+          "id": 7716,
+          "type": "he"
+        }
+      ]
+    },
+    {
+      "id": "acc_face_U_santamask",
+      "revision": 12791,
+      "parts": [
+        {
+          "id": 7748,
+          "type": "fa"
+        },
+        {
+          "id": 7749,
+          "type": "fa"
+        }
+      ]
+    },
+    {
+      "id": "acc_chest_U_gingerbreadbackpack",
+      "revision": 12790,
+      "parts": [
+        {
+          "id": 7752,
+          "type": "ca"
+        },
+        {
+          "id": 7753,
+          "type": "ca"
+        }
+      ]
+    },
+    {
+      "id": "pet_U_polarbearcub",
+      "revision": 12789,
+      "parts": [
+        {
+          "id": 7772,
+          "type": "cc"
+        },
+        {
+          "id": 7772,
+          "type": "lc"
+        },
+        {
+          "id": 7772,
+          "type": "rc"
+        },
+        {
+          "id": 7773,
+          "type": "cc"
+        }
+      ]
+    },
+    {
       "id": "misc_U_cyberlimbs",
       "revision": 12787,
       "parts": [
@@ -44335,15 +44903,15 @@
       ]
     },
     {
-      "id": "bsstonino_U_scarpedellanike",
+      "id": "shoes_U_scarpedellanike",
       "revision": 61156444,
       "parts": [
         {
-          "id": 7780,
+          "id": 1337895,
           "type": "sh"
         },
         {
-          "id": 7781,
+          "id": 1337896,
           "type": "sh"
         }
       ]
@@ -65541,15 +66109,15 @@
       ]
     },
     {
-      "id": "hair_M_stylefr",
-      "revision": 77777,
+      "id": "hair_M_stylefrx",
+      "revision": 7305,
       "parts": [
         {
-          "id": 7777,
+          "id": 1337894,
           "type": "hr"
         },
         {
-          "id": 7777,
+          "id": 1337894,
           "type": "hrb"
         }
       ]
@@ -76999,7 +77567,7 @@
       ]
     },
     {
-      "id": "acc_chest_U_gingerbreadbackpack",
+      "id": "acc_chest_U_gingerbreadbackpackx",
       "revision": 990000862,
       "parts": [
         {
