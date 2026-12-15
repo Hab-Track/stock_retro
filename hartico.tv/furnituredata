@@ -1628862,6 +1628862,35 @@
         "partcolors": {
           "color": []
         }
+      },
+      {
+        "id": 148911,
+        "classname": "wf_act_clear_var",
+        "revision": 0,
+        "category": "",
+        "name": "Efecto WIRED: Vaciar variable",
+        "description": "Quita la variable a todos los usuarios o furnis que la tengan.",
+        "adurl": "",
+        "offerid": 148911,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 0,
+        "furniline": "",
+        "environment": "",
+        "rare": false,
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "partcolors": {
+          "color": []
+        }
       }
     ]
   },
