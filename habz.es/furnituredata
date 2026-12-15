@@ -459200,7 +459200,8 @@
         "revision": 63225,
         "specialtype": 1,
         "xdim": 2,
-        "ydim": 2
+        "ydim": 2,
+        "interactiontype": "water_item"
       },
       {
         "adurl": "",
@@ -826320,7 +826321,8 @@
         "canlayon": false,
         "furniline": "phb",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "interactiontype": "fireworks"
       },
       {
         "id": 1996696438,
