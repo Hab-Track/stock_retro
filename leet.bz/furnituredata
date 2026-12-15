@@ -1369060,6 +1369060,39 @@
         "rare": false,
         "tradeable": true,
         "recyclable": false
+      },
+      {
+        "id": 886820007,
+        "classname": "fantasy_c25_bubble",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Fantastik Baloncuk",
+        "description": "",
+        "adurl": "",
+        "offerid": 900610007,
+        "buyout": true,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "bcofferid": -1,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": true,
+        "canlayon": false,
+        "height": 1.6,
+        "furniline": null,
+        "environment": "",
+        "rare": false,
+        "tradeable": true,
+        "recyclable": false
       }
     ]
   },
