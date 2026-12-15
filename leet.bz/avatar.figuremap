@@ -68775,16 +68775,6 @@
       ]
     },
     {
-      "id": "jacket_U_snowwar4_team2",
-      "revision": 38508,
-      "parts": [
-        {
-          "id": 20001,
-          "type": "ch"
-        }
-      ]
-    },
-    {
       "id": "shirt_F_silkytop",
       "revision": 25756,
       "parts": [
@@ -69937,16 +69927,6 @@
         {
           "id": 2118,
           "type": "wa"
-        }
-      ]
-    },
-    {
-      "id": "jacket_U_snowwar4_team1",
-      "revision": 38508,
-      "parts": [
-        {
-          "id": 20000,
-          "type": "ch"
         }
       ]
     },
@@ -89609,6 +89589,94 @@
         {
           "id": 150587,
           "type": "lg"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_forma_ts",
+      "revision": 13000,
+      "parts": [
+        {
+          "id": 151001,
+          "type": "ch"
+        },
+        {
+          "id": 151001,
+          "type": "ls"
+        },
+        {
+          "id": 151001,
+          "type": "rs"
+        },
+        {
+          "id": 151001,
+          "type": "cp"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_forma_bjk2",
+      "revision": 13000,
+      "parts": [
+        {
+          "id": 151002,
+          "type": "ch"
+        },
+        {
+          "id": 151002,
+          "type": "ls"
+        },
+        {
+          "id": 151002,
+          "type": "rs"
+        },
+        {
+          "id": 151002,
+          "type": "cp"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_forma_gs",
+      "revision": 13000,
+      "parts": [
+        {
+          "id": 151003,
+          "type": "ch"
+        },
+        {
+          "id": 151003,
+          "type": "ls"
+        },
+        {
+          "id": 151003,
+          "type": "rs"
+        },
+        {
+          "id": 151003,
+          "type": "cp"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_forma_fb",
+      "revision": 13000,
+      "parts": [
+        {
+          "id": 151004,
+          "type": "ch"
+        },
+        {
+          "id": 151004,
+          "type": "ls"
+        },
+        {
+          "id": 151004,
+          "type": "rs"
+        },
+        {
+          "id": 151004,
+          "type": "cp"
         }
       ]
     }
