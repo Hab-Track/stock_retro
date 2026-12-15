@@ -48640,9 +48640,9 @@
         "excludeddynamic": false,
         "customparams": "",
         "specialtype": 1,
-        "canstandon": true,
+        "canstandon": false,
         "cansiton": false,
-        "canlayon": false,
+        "canlayon": true,
         "furniline": "",
         "environment": "",
         "rare": false
@@ -487200,7 +487200,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Epic Flail",
+        "name": "SFX Glas",
         "description": "By Habbocalyptica",
         "adurl": "",
         "offerid": -1,
