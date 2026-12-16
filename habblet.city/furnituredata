@@ -2,6 +2,296 @@
   "roomitemtypes": {
     "furnitype": [
       {
+        "id": 886667925,
+        "classname": "tv_hobba_26_PeluchePingu",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "tv_hobba_26_PeluchePingu",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667925,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667924,
+        "classname": "tv_hobba_26_PinguAdministrador",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "tv_hobba_26_PinguAdministrador",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667924,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667923,
+        "classname": "tv_hobba_26_PinguConstructor",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "tv_hobba_26_PinguConstructor",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667923,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667922,
+        "classname": "tv_hobba_26_PinguDisenador",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "tv_hobba_26_PinguDisenador",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667922,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667921,
+        "classname": "tv_hobba_26_PinguEventero",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "tv_hobba_26_PinguEventero",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667921,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667920,
+        "classname": "tv_hobba_26_PinguNavidena",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "tv_hobba_26_PinguNavidena",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667920,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667919,
+        "classname": "tv_hobba_26_PinguNavideno",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "tv_hobba_26_PinguNavideno",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667919,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667918,
+        "classname": "tv_hobba_26_PinguReno",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "tv_hobba_26_PinguReno",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667918,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667917,
+        "classname": "tv_hobba_26_PinguReportero",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "tv_hobba_26_PinguReportero",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667917,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886667916,
+        "classname": "tv_hobba_26_PinguTecnico",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "tv_hobba_26_PinguTecnico",
+        "description": "",
+        "adurl": "",
+        "offerid": 886667916,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
         "id": 886667915,
         "classname": "VT_recordadora",
         "revision": 0,
@@ -12,7 +302,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "VT_recordadora",
+        "name": "Lembrol",
         "description": "",
         "adurl": "",
         "offerid": 886667915,
@@ -41,7 +331,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "VT_pizarra_hogwarts",
+        "name": "Quadro Mágico",
         "description": "",
         "adurl": "",
         "offerid": 886667914,
@@ -70,7 +360,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "VT_Mueble_Laboratorio",
+        "name": "Armário de Hospital Grande",
         "description": "",
         "adurl": "",
         "offerid": 886667913,
@@ -99,7 +389,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "VT_mesita_de_noche",
+        "name": "Mesinha da Biblioteca",
         "description": "",
         "adurl": "",
         "offerid": 886667912,
@@ -128,7 +418,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "VT_Estanteria_Hospital",
+        "name": "Estante de Medicamentos",
         "description": "",
         "adurl": "",
         "offerid": 886667911,
@@ -157,7 +447,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "VT_Cortina_Hospital",
+        "name": "Cortina de Hospital",
         "description": "",
         "adurl": "",
         "offerid": 886667910,
@@ -186,7 +476,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "VT_Camilla_Hospital",
+        "name": "Cama de Hospital",
         "description": "",
         "adurl": "",
         "offerid": 886667909,
@@ -215,7 +505,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "VT_Basurero_Hospital",
+        "name": "Lixeira ",
         "description": "",
         "adurl": "",
         "offerid": 886667908,
@@ -244,7 +534,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "VT_Banco_hospital",
+        "name": "Banqueta Hospitalar",
         "description": "",
         "adurl": "",
         "offerid": 886667907,
@@ -256,7 +546,7 @@
         "customparams": "",
         "specialtype": 1,
         "canstandon": false,
-        "cansiton": false,
+        "cansiton": true,
         "canlayon": false,
         "furniline": "null",
         "environment": "",
@@ -273,7 +563,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "VT_Banca_Hospital",
+        "name": "Banco de Hospital",
         "description": "",
         "adurl": "",
         "offerid": 886667906,
@@ -285,7 +575,7 @@
         "customparams": "",
         "specialtype": 1,
         "canstandon": false,
-        "cansiton": false,
+        "cansiton": true,
         "canlayon": false,
         "furniline": "null",
         "environment": "",
@@ -708,7 +998,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "VT_Atril",
+        "name": "Cavalete com Pintura Antiga",
         "description": "",
         "adurl": "",
         "offerid": 886667891,
@@ -737,7 +1027,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "VT_Banquito_acolchado",
+        "name": "Banqueta Rústica",
         "description": "",
         "adurl": "",
         "offerid": 886667890,
@@ -749,7 +1039,7 @@
         "customparams": "",
         "specialtype": 1,
         "canstandon": false,
-        "cansiton": false,
+        "cansiton": true,
         "canlayon": false,
         "furniline": "null",
         "environment": "",
@@ -766,7 +1056,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "VT_Brujas_Ministerio1",
+        "name": "Bruxas do Ministério",
         "description": "",
         "adurl": "",
         "offerid": 886667889,
@@ -795,7 +1085,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "VT_Cajas_Ministeriales",
+        "name": "Caixas de Papelão",
         "description": "",
         "adurl": "",
         "offerid": 886667888,
@@ -824,7 +1114,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "VT_Casillero1",
+        "name": "Armário Antigo",
         "description": "",
         "adurl": "",
         "offerid": 886667887,
@@ -848,12 +1138,12 @@
         "revision": 0,
         "category": "unknown",
         "defaultdir": 0,
-        "xdim": 1,
+        "xdim": 2,
         "ydim": 1,
         "partcolors": {
           "color": []
         },
-        "name": "VT_ChimeneaRU_Casas",
+        "name": "Chaminé Antiga",
         "description": "",
         "adurl": "",
         "offerid": 886667886,
@@ -882,7 +1172,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "VT_ChimeneaRU_Ministerio",
+        "name": "Chaminé de Tijolos",
         "description": "",
         "adurl": "",
         "offerid": 886667885,
@@ -906,12 +1196,12 @@
         "revision": 0,
         "category": "unknown",
         "defaultdir": 0,
-        "xdim": 1,
+        "xdim": 2,
         "ydim": 1,
         "partcolors": {
           "color": []
         },
-        "name": "VT_ChimeneaRU_Tiendas",
+        "name": "Chaminé da Taberna",
         "description": "",
         "adurl": "",
         "offerid": 886667884,
@@ -940,7 +1230,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "VT_ColganteNavidad",
+        "name": "Grande Enfeite Natalino",
         "description": "",
         "adurl": "",
         "offerid": 886667883,
@@ -969,7 +1259,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "VT_Copa_de_Quidditch",
+        "name": "Taça Copa Bruxo",
         "description": "",
         "adurl": "",
         "offerid": 886667882,
@@ -998,7 +1288,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "VT_Elfa_barredora",
+        "name": "Elfa Doméstica",
         "description": "",
         "adurl": "",
         "offerid": 886667881,
@@ -1027,7 +1317,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "VT_Elfo_Limpiador",
+        "name": "Elfo Doméstico",
         "description": "",
         "adurl": "",
         "offerid": 886667880,
@@ -1056,7 +1346,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "VT_Elfo_Limpiavidrios",
+        "name": "Elfo Doméstico",
         "description": "",
         "adurl": "",
         "offerid": 886667879,
@@ -1085,7 +1375,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "VT_Enfermera_SanMungo",
+        "name": "Enfermeira",
         "description": "",
         "adurl": "",
         "offerid": 886667878,
@@ -1114,7 +1404,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "VT_Flores_Ministerio",
+        "name": "Flores Ministério da Magia",
         "description": "",
         "adurl": "",
         "offerid": 886667877,
@@ -15533,7 +15823,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Parede de Garrafa ",
+        "name": "Parede de Garrafa",
         "description": "",
         "adurl": "",
         "offerid": 886666616,
