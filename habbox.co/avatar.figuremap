@@ -10805,50 +10805,6 @@
       ]
     },
     {
-      "id": "shirt_F_workerskimono",
-      "revision": 0,
-      "parts": [
-        {
-          "id": 3724,
-          "type": "ch"
-        },
-        {
-          "id": 3724,
-          "type": "ls"
-        },
-        {
-          "id": 3724,
-          "type": "rs"
-        },
-        {
-          "id": 3725,
-          "type": "ch"
-        }
-      ]
-    },
-    {
-      "id": "zengarden_M_workerskimono",
-      "revision": 0,
-      "parts": [
-        {
-          "id": 3726,
-          "type": "ch"
-        },
-        {
-          "id": 3726,
-          "type": "ls"
-        },
-        {
-          "id": 3726,
-          "type": "rs"
-        },
-        {
-          "id": 3727,
-          "type": "ch"
-        }
-      ]
-    },
-    {
       "id": "shirt_U_grandsari",
       "revision": 0,
       "parts": [
@@ -11129,20 +11085,6 @@
       ]
     },
     {
-      "id": "hat_U_berr",
-      "revision": 0,
-      "parts": [
-        {
-          "id": 7233,
-          "type": "ha"
-        },
-        {
-          "id": 7234,
-          "type": "ha"
-        }
-      ]
-    },
-    {
       "id": "shoes_U_adlv",
       "revision": 0,
       "parts": [
@@ -11210,6 +11152,20 @@
         },
         {
           "id": 2941,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_bear2",
+      "revision": 0,
+      "parts": [
+        {
+          "id": 17233,
+          "type": "ha"
+        },
+        {
+          "id": 17234,
           "type": "ha"
         }
       ]
@@ -11545,23 +11501,23 @@
       ]
     },
     {
-      "id": "shirt_U_rainbowstarjump01",
+      "id": "shirt_U_rainbowstarjumper2",
       "revision": 0,
       "parts": [
         {
-          "id": 7486,
+          "id": 17486,
           "type": "ch"
         },
         {
-          "id": 7486,
+          "id": 17486,
           "type": "ls"
         },
         {
-          "id": 7486,
+          "id": 17486,
           "type": "rs"
         },
         {
-          "id": 7487,
+          "id": 17487,
           "type": "ch"
         }
       ]
@@ -14011,20 +13967,24 @@
       ]
     },
     {
-      "id": "hair_M_brain",
+      "id": "hair_U_brain",
       "revision": 0,
       "parts": [
         {
-          "id": 6902,
+          "id": 16900,
           "type": "hr"
         },
         {
-          "id": 6902,
+          "id": 16901,
           "type": "hrb"
         },
         {
-          "id": 6901,
+          "id": 16902,
           "type": "hr"
+        },
+        {
+          "id": 16902,
+          "type": "hrb"
         }
       ]
     },
@@ -15645,15 +15605,15 @@
       "revision": 0,
       "parts": [
         {
-          "id": 5076,
+          "id": 9975,
           "type": "cc"
         },
         {
-          "id": 5076,
+          "id": 9975,
           "type": "lc"
         },
         {
-          "id": 5076,
+          "id": 9975,
           "type": "rc"
         }
       ]
@@ -17269,11 +17229,11 @@
       "revision": 0,
       "parts": [
         {
-          "id": 7777,
+          "id": 17777,
           "type": "hr"
         },
         {
-          "id": 7777,
+          "id": 17777,
           "type": "hrb"
         }
       ]
@@ -21431,20 +21391,6 @@
         {
           "id": 50021,
           "type": "rs"
-        }
-      ]
-    },
-    {
-      "id": "shirt_F_shirtcombo",
-      "revision": 0,
-      "parts": [
-        {
-          "id": 99999,
-          "type": "ch"
-        },
-        {
-          "id": 100000,
-          "type": "ch"
         }
       ]
     },
@@ -30783,29 +30729,29 @@
       ]
     },
     {
-      "id": "acc_chest_U_pg2sachb",
+      "id": "acc_chest_U_pikachu",
       "revision": 0,
       "parts": [
         {
-          "id": 6377,
+          "id": 17367,
           "type": "ca"
         },
         {
-          "id": 6378,
+          "id": 17368,
           "type": "ca"
         }
       ]
     },
     {
-      "id": "acc_chest_U_pgosachb",
+      "id": "acc_chest_U_pokemon",
       "revision": 0,
       "parts": [
         {
-          "id": 7367,
+          "id": 17369,
           "type": "ca"
         },
         {
-          "id": 7368,
+          "id": 17370,
           "type": "ca"
         }
       ]
@@ -37623,6 +37569,28 @@
         {
           "id": 4052,
           "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "shirt_F_workerskimono",
+      "revision": 0,
+      "parts": [
+        {
+          "id": 3724,
+          "type": "ch"
+        },
+        {
+          "id": 3724,
+          "type": "ls"
+        },
+        {
+          "id": 3724,
+          "type": "rs"
+        },
+        {
+          "id": 3725,
+          "type": "ch"
         }
       ]
     },
