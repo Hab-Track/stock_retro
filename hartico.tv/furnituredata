@@ -1629007,6 +1629007,64 @@
         "partcolors": {
           "color": []
         }
+      },
+      {
+        "id": 148916,
+        "classname": "topo_hueco",
+        "revision": 0,
+        "category": "",
+        "name": "Hueco de Topo",
+        "description": "",
+        "adurl": "",
+        "offerid": 148916,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 0,
+        "furniline": "",
+        "environment": "",
+        "rare": false,
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 148917,
+        "classname": "cascofreezeff",
+        "revision": 0,
+        "category": "",
+        "name": "Casco Freeze",
+        "description": "",
+        "adurl": "",
+        "offerid": 148917,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 0,
+        "furniline": "",
+        "environment": "",
+        "rare": false,
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "partcolors": {
+          "color": []
+        }
       }
     ]
   },
