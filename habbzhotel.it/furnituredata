@@ -1093141,6 +1093141,127 @@
         "specialtype": 1
       },
       {
+        "id": 194900255,
+        "classname": "wf_ui_notification",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Interfaccia WIRED: Notifica",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 194900256,
+        "classname": "wf_ui_warning",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Interfaccia WIRED: Avviso",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 194900257,
+        "classname": "wf_ui_confirmation",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Interfaccia WIRED: Conferma",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 194900258,
+        "classname": "wf_ui_keyboard",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Interfaccia WIRED: Tastiera",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 194900259,
+        "classname": "wf_ui_cutscene_options",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Interfaccia WIRED: Opzioni della scena",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 194900260,
+        "classname": "wf_trg_ui_closed",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "INNESCO: Interfaccia chiusa",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 194900261,
+        "classname": "wf_trg_ui_input",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "INNESCO: Input dell'interfaccia ricevuto",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 194900262,
+        "classname": "wf_act_open_ui",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "EFFETTO: Apri interfaccia",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 194900263,
+        "classname": "wf_act_close_ui",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "EFFETTO: Chiudi interfaccia",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 194900264,
+        "classname": "wf_cnd_ui_is_open",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "CONDIZIONE: L'interfaccia è aperta",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 194900265,
+        "classname": "wf_cnd_ui_not_open",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "CONDIZIONE NEGATIVA: L'interfaccia non è aperta",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
         "id": 194900067,
         "classname": "wf_trg_receive_message",
         "defaultdir": 0,
