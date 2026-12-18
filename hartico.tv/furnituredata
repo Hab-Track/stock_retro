@@ -901132,13 +901132,7 @@
         "classname": "xmas_c22_reindeercrafting",
         "revision": 0,
         "category": "",
-        "defaultdir": 0,
-        "xdim": 1,
-        "ydim": 1,
-        "partcolors": {
-          "color": []
-        },
-        "name": "Reno Habilidoso (mesa de crafteo)",
+        "name": "Reno Habilidoso",
         "description": "xmas_c22_reindeercrafting desc",
         "adurl": "",
         "offerid": 104817,
@@ -901149,12 +901143,18 @@
         "excludeddynamic": false,
         "customparams": "xmas22",
         "specialtype": 1,
+        "furniline": "",
+        "environment": "",
+        "rare": false,
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
         "canstandon": false,
         "cansiton": false,
         "canlayon": false,
-        "furniline": "",
-        "environment": "",
-        "rare": false
+        "partcolors": {
+          "color": []
+        }
       },
       {
         "id": 104818,
@@ -1427318,14 +1427318,8 @@
         "classname": "nft_xmas_r16_owl",
         "revision": 74389,
         "category": "other",
-        "defaultdir": 0,
-        "xdim": 1,
-        "ydim": 1,
-        "partcolors": {
-          "color": []
-        },
         "name": "El Gran Búho Sabio",
-        "description": "nft_xmas_r16_owl desc",
+        "description": "Mesa de crafteo - Loot box",
         "adurl": "",
         "offerid": 141903,
         "buyout": false,
@@ -1427335,12 +1427329,18 @@
         "excludeddynamic": false,
         "customparams": "",
         "specialtype": 1,
+        "furniline": "",
+        "environment": "",
+        "rare": false,
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
         "canstandon": false,
         "cansiton": false,
         "canlayon": false,
-        "furniline": "nftmint",
-        "environment": "",
-        "rare": false
+        "partcolors": {
+          "color": []
+        }
       },
       {
         "id": 141904,
@@ -1629227,6 +1629227,35 @@
         "excludeddynamic": false,
         "customparams": "",
         "specialtype": 1,
+        "furniline": "",
+        "environment": "",
+        "rare": false,
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "partcolors": {
+          "color": []
+        }
+      },
+      {
+        "id": 148924,
+        "classname": "ficha_memoria_2x2",
+        "revision": 0,
+        "category": "",
+        "name": "Ficha de Memoria",
+        "description": "",
+        "adurl": "",
+        "offerid": 148924,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 0,
         "furniline": "",
         "environment": "",
         "rare": false,
