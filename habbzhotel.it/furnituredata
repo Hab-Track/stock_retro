@@ -1117394,6 +1117394,50 @@
         "name": "TV dello Spaventato",
         "customparams": "",
         "specialtype": 1
+      },
+      {
+        "id": 194900266,
+        "classname": "wf_xtra_context_menu_item",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Accessorio globale WIRED: Voce del menu contestuale",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 194900267,
+        "classname": "wf_trg_click_context_menu",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "INNESCO: L'utente fa clic sul menu contestuale",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 194900268,
+        "classname": "wf_act_pet_move",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "EFFETTO: Il cucciolo raggiunge il furni a piedi",
+        "customparams": "",
+        "specialtype": 1
+      },
+      {
+        "id": 194900269,
+        "classname": "conf_pet_movement_disable",
+        "defaultdir": 0,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Disabilitatore del movimento dei cuccioli",
+        "customparams": "",
+        "specialtype": 1
       }
     ]
   },
