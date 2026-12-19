@@ -1016553,7 +1016553,7 @@
         "revision": 0,
         "category": "",
         "name": "Voodoo Congelado",
-        "description": "",
+        "description": "Keine Hitze Kann ihn rette.",
         "adurl": "",
         "offerid": 12038,
         "buyout": false,
@@ -1020960,13 +1020960,7 @@
         "classname": "gru_icecream",
         "revision": 0,
         "category": "",
-        "defaultdir": 0,
-        "xdim": 1,
-        "ydim": 1,
-        "partcolors": {
-          "color": []
-        },
-        "name": "That was our hotel's logos!",
+        "name": "Heladera Rayada Verde",
         "description": "",
         "adurl": "",
         "offerid": 12200,
@@ -1020977,12 +1020971,18 @@
         "excludeddynamic": false,
         "customparams": "",
         "specialtype": 0,
+        "furniline": "",
+        "environment": "",
+        "rare": false,
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
         "canstandon": false,
         "cansiton": false,
         "canlayon": false,
-        "furniline": "",
-        "environment": "",
-        "rare": false
+        "partcolors": {
+          "color": []
+        }
       },
       {
         "id": 12201,
@@ -1021076,13 +1021076,7 @@
         "classname": "rot_icecream",
         "revision": 0,
         "category": "",
-        "defaultdir": 0,
-        "xdim": 1,
-        "ydim": 1,
-        "partcolors": {
-          "color": []
-        },
-        "name": "That was our hotel's logos!",
+        "name": "Heladera Rayada Roja",
         "description": "",
         "adurl": "",
         "offerid": 12204,
@@ -1021093,12 +1021087,18 @@
         "excludeddynamic": false,
         "customparams": "",
         "specialtype": 0,
+        "furniline": "",
+        "environment": "",
+        "rare": false,
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
         "canstandon": false,
         "cansiton": false,
         "canlayon": false,
-        "furniline": "",
-        "environment": "",
-        "rare": false
+        "partcolors": {
+          "color": []
+        }
       },
       {
         "id": 12205,
@@ -1507271,7 +1507271,7 @@
         "classname": "st_icedbaum",
         "revision": 45508,
         "category": "unknown",
-        "name": "Laranjeira Bosque Congelado",
+        "name": "Naranjo Bosque Congelado",
         "description": "Campaña Navidad, Diciembre 2026",
         "adurl": "",
         "offerid": 144690,
