@@ -1,6 +1,3053 @@
 ﻿{
   "libraries": [
     {
+      "id": "acc_chest_U_tv26VibesCinta",
+      "parts": [
+        {
+          "id": 80000408,
+          "type": "ca"
+        },
+        {
+          "id": 80000409,
+          "type": "ca"
+        },
+        {
+          "id": 80000410,
+          "type": "ca"
+        }
+      ]
+    },
+    {
+      "id": "acc_chest_U_26bowbunny",
+      "parts": [
+        {
+          "id": 110000908,
+          "type": "ca"
+        },
+        {
+          "id": 110000909,
+          "type": "ca"
+        }
+      ]
+    },
+    {
+      "id": "acc_chest_U_26MansonCollar",
+      "parts": [
+        {
+          "id": 110000919,
+          "type": "ca"
+        },
+        {
+          "id": 110000920,
+          "type": "ca"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_adidastrackjckt",
+      "parts": [
+        {
+          "id": 100000132,
+          "type": "cc"
+        },
+        {
+          "id": 100000133,
+          "type": "cc"
+        },
+        {
+          "id": 100000132,
+          "type": "lc"
+        },
+        {
+          "id": 100000133,
+          "type": "lc"
+        },
+        {
+          "id": 100000132,
+          "type": "rc"
+        },
+        {
+          "id": 100000133,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_tv26guadananecromantica2",
+      "parts": [
+        {
+          "id": 240000022,
+          "type": "cc"
+        },
+        {
+          "id": 240000023,
+          "type": "cc"
+        },
+        {
+          "id": 240000024,
+          "type": "cc"
+        },
+        {
+          "id": 240000022,
+          "type": "rc"
+        },
+        {
+          "id": 240000022,
+          "type": "lc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_tv26PelucheHangyodon",
+      "parts": [
+        {
+          "id": 90000192,
+          "type": "cc"
+        },
+        {
+          "id": 90000192,
+          "type": "lc"
+        },
+        {
+          "id": 90000192,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_AlasKaisa",
+      "parts": [
+        {
+          "id": 180000062,
+          "type": "cc"
+        },
+        {
+          "id": 180000063,
+          "type": "cc"
+        },
+        {
+          "id": 180000062,
+          "type": "lc"
+        },
+        {
+          "id": 180000063,
+          "type": "lc"
+        },
+        {
+          "id": 180000062,
+          "type": "rc"
+        },
+        {
+          "id": 180000063,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_tv26Akatsuki2HidanTunica",
+      "parts": [
+        {
+          "id": 220000048,
+          "type": "cc"
+        },
+        {
+          "id": 220000049,
+          "type": "cc"
+        },
+        {
+          "id": 220000050,
+          "type": "cc"
+        },
+        {
+          "id": 220000048,
+          "type": "lc"
+        },
+        {
+          "id": 220000049,
+          "type": "lc"
+        },
+        {
+          "id": 220000050,
+          "type": "lc"
+        },
+        {
+          "id": 220000048,
+          "type": "rc"
+        },
+        {
+          "id": 220000049,
+          "type": "rc"
+        },
+        {
+          "id": 220000050,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_GorraNY2",
+      "parts": [
+        {
+          "id": 180000060,
+          "type": "cc"
+        },
+        {
+          "id": 180000061,
+          "type": "cc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_26ChaquetaCuero",
+      "parts": [
+        {
+          "id": 150000143,
+          "type": "cc"
+        },
+        {
+          "id": 150000143,
+          "type": "lc"
+        },
+        {
+          "id": 150000143,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_Flounder",
+      "parts": [
+        {
+          "id": 180000046,
+          "type": "cc"
+        },
+        {
+          "id": 180000046,
+          "type": "lc"
+        },
+        {
+          "id": 180000046,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_tv26balenciagatoni",
+      "parts": [
+        {
+          "id": 260000007,
+          "type": "cc"
+        },
+        {
+          "id": 260000008,
+          "type": "cc"
+        },
+        {
+          "id": 260000007,
+          "type": "lc"
+        },
+        {
+          "id": 260000008,
+          "type": "lc"
+        },
+        {
+          "id": 260000007,
+          "type": "rc"
+        },
+        {
+          "id": 260000008,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_AlasSkypiea",
+      "parts": [
+        {
+          "id": 10000030,
+          "type": "cc"
+        },
+        {
+          "id": 10000030,
+          "type": "rc"
+        },
+        {
+          "id": 10000030,
+          "type": "lc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_ChaquetaKafka",
+      "parts": [
+        {
+          "id": 10000033,
+          "type": "cc"
+        },
+        {
+          "id": 10000034,
+          "type": "cc"
+        },
+        {
+          "id": 10000035,
+          "type": "cc"
+        },
+        {
+          "id": 10000033,
+          "type": "lc"
+        },
+        {
+          "id": 10000034,
+          "type": "lc"
+        },
+        {
+          "id": 10000033,
+          "type": "rc"
+        },
+        {
+          "id": 10000034,
+          "type": "rc"
+        },
+        {
+          "id": 10000035,
+          "type": "rc"
+        },
+        {
+          "id": 10000035,
+          "type": "lc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_26KatanaSasuke",
+      "parts": [
+        {
+          "id": 150000148,
+          "type": "cc"
+        },
+        {
+          "id": 150000149,
+          "type": "cc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_26ChaquetaExodus",
+      "parts": [
+        {
+          "id": 110000870,
+          "type": "cc"
+        },
+        {
+          "id": 110000870,
+          "type": "lc"
+        },
+        {
+          "id": 110000870,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_tv26roberelaxation",
+      "parts": [
+        {
+          "id": 40000116,
+          "type": "cc"
+        },
+        {
+          "id": 40000116,
+          "type": "lc"
+        },
+        {
+          "id": 40000117,
+          "type": "lc"
+        },
+        {
+          "id": 40000116,
+          "type": "rc"
+        },
+        {
+          "id": 40000117,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_tv26VibesHombreras",
+      "parts": [
+        {
+          "id": 80000402,
+          "type": "cc"
+        },
+        {
+          "id": 80000403,
+          "type": "cc"
+        },
+        {
+          "id": 80000402,
+          "type": "lc"
+        },
+        {
+          "id": 80000403,
+          "type": "lc"
+        },
+        {
+          "id": 80000402,
+          "type": "rc"
+        },
+        {
+          "id": 80000403,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_AlasdeHada",
+      "parts": [
+        {
+          "id": 180000054,
+          "type": "cc"
+        },
+        {
+          "id": 180000055,
+          "type": "cc"
+        },
+        {
+          "id": 180000056,
+          "type": "cc"
+        },
+        {
+          "id": 180000054,
+          "type": "lc"
+        },
+        {
+          "id": 180000055,
+          "type": "lc"
+        },
+        {
+          "id": 180000054,
+          "type": "rc"
+        },
+        {
+          "id": 180000055,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_tv26abrigoPomps",
+      "parts": [
+        {
+          "id": 50000494,
+          "type": "cc"
+        },
+        {
+          "id": 50000495,
+          "type": "cc"
+        },
+        {
+          "id": 50000494,
+          "type": "lc"
+        },
+        {
+          "id": 50000494,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_tv26sacoDeSanta",
+      "parts": [
+        {
+          "id": 50000519,
+          "type": "cc"
+        },
+        {
+          "id": 50000520,
+          "type": "cc"
+        },
+        {
+          "id": 50000519,
+          "type": "lc"
+        },
+        {
+          "id": 50000519,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_tv26pelucheDino",
+      "parts": [
+        {
+          "id": 50000516,
+          "type": "cc"
+        },
+        {
+          "id": 50000517,
+          "type": "cc"
+        },
+        {
+          "id": 50000516,
+          "type": "lc"
+        },
+        {
+          "id": 50000517,
+          "type": "lc"
+        },
+        {
+          "id": 50000516,
+          "type": "rc"
+        },
+        {
+          "id": 50000517,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_26ChaquetaCyber",
+      "parts": [
+        {
+          "id": 110000859,
+          "type": "cc"
+        },
+        {
+          "id": 110000860,
+          "type": "cc"
+        },
+        {
+          "id": 110000859,
+          "type": "lc"
+        },
+        {
+          "id": 110000860,
+          "type": "lc"
+        },
+        {
+          "id": 110000859,
+          "type": "rc"
+        },
+        {
+          "id": 110000860,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_tv26ToninoShangrilaBomber",
+      "parts": [
+        {
+          "id": 260000024,
+          "type": "cc"
+        },
+        {
+          "id": 260000025,
+          "type": "cc"
+        },
+        {
+          "id": 260000026,
+          "type": "cc"
+        },
+        {
+          "id": 260000024,
+          "type": "lc"
+        },
+        {
+          "id": 260000025,
+          "type": "lc"
+        },
+        {
+          "id": 260000026,
+          "type": "lc"
+        },
+        {
+          "id": 260000024,
+          "type": "rc"
+        },
+        {
+          "id": 260000025,
+          "type": "rc"
+        },
+        {
+          "id": 260000026,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_tv26HachaGrax",
+      "parts": [
+        {
+          "id": 90000199,
+          "type": "cc"
+        },
+        {
+          "id": 90000200,
+          "type": "cc"
+        },
+        {
+          "id": 90000201,
+          "type": "cc"
+        },
+        {
+          "id": 90000199,
+          "type": "lc"
+        },
+        {
+          "id": 90000200,
+          "type": "lc"
+        },
+        {
+          "id": 90000201,
+          "type": "lc"
+        },
+        {
+          "id": 90000199,
+          "type": "rc"
+        },
+        {
+          "id": 90000200,
+          "type": "rc"
+        },
+        {
+          "id": 90000201,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_26AltonMasonChaqueta",
+      "parts": [
+        {
+          "id": 110000917,
+          "type": "cc"
+        },
+        {
+          "id": 110000918,
+          "type": "cc"
+        },
+        {
+          "id": 110000917,
+          "type": "lc"
+        },
+        {
+          "id": 110000918,
+          "type": "lc"
+        },
+        {
+          "id": 110000917,
+          "type": "rc"
+        },
+        {
+          "id": 110000918,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_SudaderaSnoopy",
+      "parts": [
+        {
+          "id": 180000072,
+          "type": "cc"
+        },
+        {
+          "id": 180000073,
+          "type": "cc"
+        },
+        {
+          "id": 180000072,
+          "type": "lc"
+        },
+        {
+          "id": 180000073,
+          "type": "lc"
+        },
+        {
+          "id": 180000072,
+          "type": "rc"
+        },
+        {
+          "id": 180000073,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_tv26toninoabitodilusso",
+      "parts": [
+        {
+          "id": 260000031,
+          "type": "cc"
+        },
+        {
+          "id": 260000032,
+          "type": "cc"
+        },
+        {
+          "id": 260000033,
+          "type": "cc"
+        },
+        {
+          "id": 260000031,
+          "type": "lc"
+        },
+        {
+          "id": 260000032,
+          "type": "lc"
+        },
+        {
+          "id": 260000033,
+          "type": "lc"
+        },
+        {
+          "id": 260000031,
+          "type": "rc"
+        },
+        {
+          "id": 260000032,
+          "type": "rc"
+        },
+        {
+          "id": 260000033,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_tv26ShangrilaTopShirt",
+      "parts": [
+        {
+          "id": 260000023,
+          "type": "cc"
+        },
+        {
+          "id": 260000023,
+          "type": "lc"
+        },
+        {
+          "id": 260000023,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_tv26RuSkirt",
+      "parts": [
+        {
+          "id": 40000102,
+          "type": "ch"
+        },
+        {
+          "id": 40000103,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_tv26idivashirt",
+      "parts": [
+        {
+          "id": 40000104,
+          "type": "ch"
+        },
+        {
+          "id": 40000105,
+          "type": "ch"
+        },
+        {
+          "id": 40000104,
+          "type": "ls"
+        },
+        {
+          "id": 40000105,
+          "type": "ls"
+        },
+        {
+          "id": 40000104,
+          "type": "rs"
+        },
+        {
+          "id": 40000105,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_tv26iwindbreaker",
+      "parts": [
+        {
+          "id": 40000099,
+          "type": "ch"
+        },
+        {
+          "id": 40000100,
+          "type": "ch"
+        },
+        {
+          "id": 40000099,
+          "type": "ls"
+        },
+        {
+          "id": 40000100,
+          "type": "ls"
+        },
+        {
+          "id": 40000101,
+          "type": "ls"
+        },
+        {
+          "id": 40000099,
+          "type": "rs"
+        },
+        {
+          "id": 40000100,
+          "type": "rs"
+        },
+        {
+          "id": 40000101,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_tv26KakuzuCuerpo",
+      "parts": [
+        {
+          "id": 220000055,
+          "type": "ch"
+        },
+        {
+          "id": 220000056,
+          "type": "ch"
+        },
+        {
+          "id": 220000055,
+          "type": "ls"
+        },
+        {
+          "id": 220000056,
+          "type": "ls"
+        },
+        {
+          "id": 220000055,
+          "type": "rs"
+        },
+        {
+          "id": 220000056,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_26CamisetaSasuke",
+      "parts": [
+        {
+          "id": 150000154,
+          "type": "ch"
+        },
+        {
+          "id": 150000154,
+          "type": "ls"
+        },
+        {
+          "id": 150000154,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_tv26gawrgurashirt",
+      "parts": [
+        {
+          "id": 40000110,
+          "type": "ch"
+        },
+        {
+          "id": 40000111,
+          "type": "ls"
+        },
+        {
+          "id": 40000112,
+          "type": "ls"
+        },
+        {
+          "id": 40000113,
+          "type": "ls"
+        },
+        {
+          "id": 40000111,
+          "type": "rs"
+        },
+        {
+          "id": 40000112,
+          "type": "rs"
+        },
+        {
+          "id": 40000113,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_26TrajeExodus",
+      "parts": [
+        {
+          "id": 110000867,
+          "type": "ch"
+        },
+        {
+          "id": 110000868,
+          "type": "ch"
+        },
+        {
+          "id": 110000869,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "shirt_F_tv26fridaytourcolor",
+      "parts": [
+        {
+          "id": 40000118,
+          "type": "ch"
+        },
+        {
+          "id": 40000119,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "shirt_M_hubbefootballajax",
+      "parts": [
+        {
+          "id": 9108,
+          "type": "ch"
+        },
+        {
+          "id": 9107,
+          "type": "ch"
+        },
+        {
+          "id": 9107,
+          "type": "ls"
+        },
+        {
+          "id": 9107,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_cassFFblousefem",
+      "parts": [
+        {
+          "id": 11812,
+          "type": "ch"
+        },
+        {
+          "id": 11812,
+          "type": "ls"
+        },
+        {
+          "id": 11812,
+          "type": "rs"
+        },
+        {
+          "id": 11813,
+          "type": "ch"
+        },
+        {
+          "id": 11814,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_cassFFblousemasc",
+      "parts": [
+        {
+          "id": 11815,
+          "type": "ch"
+        },
+        {
+          "id": 11815,
+          "type": "ls"
+        },
+        {
+          "id": 11815,
+          "type": "rs"
+        },
+        {
+          "id": 11816,
+          "type": "ch"
+        },
+        {
+          "id": 11817,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_inter",
+      "parts": [
+        {
+          "id": 9777,
+          "type": "ch"
+        },
+        {
+          "id": 9777,
+          "type": "ls"
+        },
+        {
+          "id": 9777,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_lcfc1",
+      "parts": [
+        {
+          "id": 9787,
+          "type": "ch"
+        },
+        {
+          "id": 9787,
+          "type": "ls"
+        },
+        {
+          "id": 9787,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_M_hubbefutesperion",
+      "parts": [
+        {
+          "id": 9123,
+          "type": "ch"
+        },
+        {
+          "id": 9123,
+          "type": "ls"
+        },
+        {
+          "id": 9123,
+          "type": "rs"
+        },
+        {
+          "id": 9124,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "shirt_M_hubbefutmonac",
+      "parts": [
+        {
+          "id": 9128,
+          "type": "ch"
+        },
+        {
+          "id": 9128,
+          "type": "ls"
+        },
+        {
+          "id": 9128,
+          "type": "rs"
+        },
+        {
+          "id": 9129,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "shirt_M_hubbefutsquares",
+      "parts": [
+        {
+          "id": 9130,
+          "type": "ch"
+        },
+        {
+          "id": 9130,
+          "type": "ls"
+        },
+        {
+          "id": 9130,
+          "type": "rs"
+        },
+        {
+          "id": 9131,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "shirt_M_listrafinafut",
+      "parts": [
+        {
+          "id": 9167,
+          "type": "ch"
+        },
+        {
+          "id": 9168,
+          "type": "ls"
+        },
+        {
+          "id": 9168,
+          "type": "rs"
+        },
+        {
+          "id": 9169,
+          "type": "ls"
+        },
+        {
+          "id": 9169,
+          "type": "rs"
+        },
+        {
+          "id": 9170,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "shirt_M_listragrossonafut",
+      "parts": [
+        {
+          "id": 9171,
+          "type": "ch"
+        },
+        {
+          "id": 9171,
+          "type": "ls"
+        },
+        {
+          "id": 9171,
+          "type": "rs"
+        },
+        {
+          "id": 9172,
+          "type": "ch"
+        },
+        {
+          "id": 9173,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "shirt_M_hubbefootballcru",
+      "parts": [
+        {
+          "id": 9110,
+          "type": "ch"
+        },
+        {
+          "id": 9109,
+          "type": "ch"
+        },
+        {
+          "id": 9109,
+          "type": "ls"
+        },
+        {
+          "id": 9109,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_M_hubbefootballfluxo",
+      "parts": [
+        {
+          "id": 9112,
+          "type": "ch"
+        },
+        {
+          "id": 9111,
+          "type": "ch"
+        },
+        {
+          "id": 9111,
+          "type": "ls"
+        },
+        {
+          "id": 9111,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_M_hubbefootballfxv",
+      "parts": [
+        {
+          "id": 9113,
+          "type": "ch"
+        },
+        {
+          "id": 9114,
+          "type": "ch"
+        },
+        {
+          "id": 9114,
+          "type": "ls"
+        },
+        {
+          "id": 9114,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_M_hubbefottbaltexture",
+      "parts": [
+        {
+          "id": 9116,
+          "type": "ch"
+        },
+        {
+          "id": 9115,
+          "type": "ch"
+        },
+        {
+          "id": 9115,
+          "type": "ls"
+        },
+        {
+          "id": 9115,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_M_hubbefutbasic",
+      "parts": [
+        {
+          "id": 9117,
+          "type": "ch"
+        },
+        {
+          "id": 9117,
+          "type": "ls"
+        },
+        {
+          "id": 9117,
+          "type": "rs"
+        },
+        {
+          "id": 9118,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "shirt_M_hubbefutbocajr",
+      "parts": [
+        {
+          "id": 9119,
+          "type": "ch"
+        },
+        {
+          "id": 9119,
+          "type": "ls"
+        },
+        {
+          "id": 9119,
+          "type": "rs"
+        },
+        {
+          "id": 9120,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "shirt_M_hubbefutcutted",
+      "parts": [
+        {
+          "id": 9121,
+          "type": "ch"
+        },
+        {
+          "id": 9121,
+          "type": "ls"
+        },
+        {
+          "id": 9121,
+          "type": "rs"
+        },
+        {
+          "id": 9122,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_26TopKitsune",
+      "parts": [
+        {
+          "id": 150000158,
+          "type": "ch"
+        },
+        {
+          "id": 150000159,
+          "type": "ch"
+        },
+        {
+          "id": 150000158,
+          "type": "ls"
+        },
+        {
+          "id": 150000158,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_26BunnySuit",
+      "parts": [
+        {
+          "id": 110000904,
+          "type": "ch"
+        },
+        {
+          "id": 110000905,
+          "type": "ch"
+        },
+        {
+          "id": 110000906,
+          "type": "ch"
+        },
+        {
+          "id": 110000905,
+          "type": "ls"
+        },
+        {
+          "id": 110000906,
+          "type": "ls"
+        },
+        {
+          "id": 110000905,
+          "type": "rs"
+        },
+        {
+          "id": 110000906,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_tv26vestidoPetalo",
+      "parts": [
+        {
+          "id": 50000507,
+          "type": "ch"
+        },
+        {
+          "id": 50000508,
+          "type": "ch"
+        },
+        {
+          "id": 50000509,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_tv26uglySweater",
+      "parts": [
+        {
+          "id": 50000511,
+          "type": "ch"
+        },
+        {
+          "id": 50000512,
+          "type": "ch"
+        },
+        {
+          "id": 50000513,
+          "type": "ch"
+        },
+        {
+          "id": 50000514,
+          "type": "ch"
+        },
+        {
+          "id": 50000511,
+          "type": "ls"
+        },
+        {
+          "id": 50000511,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_tv26topBucho",
+      "parts": [
+        {
+          "id": 50000506,
+          "type": "ch"
+        },
+        {
+          "id": 50000506,
+          "type": "ls"
+        },
+        {
+          "id": 50000506,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_26SupCyber",
+      "parts": [
+        {
+          "id": 110000856,
+          "type": "ch"
+        },
+        {
+          "id": 110000857,
+          "type": "ch"
+        },
+        {
+          "id": 110000856,
+          "type": "ls"
+        },
+        {
+          "id": 110000856,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_26VestidoSleepy",
+      "parts": [
+        {
+          "id": 110000914,
+          "type": "ch"
+        },
+        {
+          "id": 110000915,
+          "type": "ch"
+        },
+        {
+          "id": 110000916,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_tv26BlusaCottage",
+      "parts": [
+        {
+          "id": 90000195,
+          "type": "ch"
+        },
+        {
+          "id": 90000196,
+          "type": "ch"
+        },
+        {
+          "id": 90000197,
+          "type": "ch"
+        },
+        {
+          "id": 90000195,
+          "type": "ls"
+        },
+        {
+          "id": 90000196,
+          "type": "ls"
+        },
+        {
+          "id": 90000195,
+          "type": "rs"
+        },
+        {
+          "id": 90000196,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_26VestidoHanami",
+      "parts": [
+        {
+          "id": 150000166,
+          "type": "ch"
+        },
+        {
+          "id": 150000167,
+          "type": "ch"
+        },
+        {
+          "id": 150000166,
+          "type": "ls"
+        },
+        {
+          "id": 150000166,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_tv26BlusaCami",
+      "parts": [
+        {
+          "id": 90000198,
+          "type": "ch"
+        },
+        {
+          "id": 90000198,
+          "type": "ls"
+        },
+        {
+          "id": 90000198,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_tv26manekinashirt",
+      "parts": [
+        {
+          "id": 40000121,
+          "type": "ch"
+        },
+        {
+          "id": 40000122,
+          "type": "ch"
+        },
+        {
+          "id": 40000123,
+          "type": "ch"
+        },
+        {
+          "id": 40000121,
+          "type": "ls"
+        },
+        {
+          "id": 40000122,
+          "type": "ls"
+        },
+        {
+          "id": 40000123,
+          "type": "ls"
+        },
+        {
+          "id": 40000124,
+          "type": "ls"
+        },
+        {
+          "id": 40000121,
+          "type": "rs"
+        },
+        {
+          "id": 40000122,
+          "type": "rs"
+        },
+        {
+          "id": 40000123,
+          "type": "rs"
+        },
+        {
+          "id": 40000124,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_tv26marcelineshirt",
+      "parts": [
+        {
+          "id": 40000120,
+          "type": "ch"
+        },
+        {
+          "id": 40000120,
+          "type": "ls"
+        },
+        {
+          "id": 40000120,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_tv26SueterDeNavidad",
+      "parts": [
+        {
+          "id": 90000202,
+          "type": "ch"
+        },
+        {
+          "id": 90000203,
+          "type": "ch"
+        },
+        {
+          "id": 90000202,
+          "type": "ls"
+        },
+        {
+          "id": 90000202,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_26Superiorstreet",
+      "parts": [
+        {
+          "id": 110000928,
+          "type": "ch"
+        },
+        {
+          "id": 110000929,
+          "type": "ch"
+        },
+        {
+          "id": 110000930,
+          "type": "ch"
+        },
+        {
+          "id": 110000928,
+          "type": "ls"
+        },
+        {
+          "id": 110000928,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "acc_print_U_tv26Akatsuki2HidanCollar",
+      "parts": [
+        {
+          "id": 220000053,
+          "type": "cp"
+        }
+      ]
+    },
+    {
+      "id": "acc_print_U_26SelloMaldito",
+      "parts": [
+        {
+          "id": 150000147,
+          "type": "cp"
+        }
+      ]
+    },
+    {
+      "id": "acc_print_U_number12",
+      "parts": [
+        {
+          "id": 2494,
+          "type": "cp"
+        }
+      ]
+    },
+    {
+      "id": "acc_print_U_number13",
+      "parts": [
+        {
+          "id": 2495,
+          "type": "cp"
+        }
+      ]
+    },
+    {
+      "id": "acc_print_U_number14",
+      "parts": [
+        {
+          "id": 2496,
+          "type": "cp"
+        }
+      ]
+    },
+    {
+      "id": "acc_print_U_number15",
+      "parts": [
+        {
+          "id": 2497,
+          "type": "cp"
+        }
+      ]
+    },
+    {
+      "id": "acc_print_U_number16",
+      "parts": [
+        {
+          "id": 2498,
+          "type": "cp"
+        }
+      ]
+    },
+    {
+      "id": "acc_print_U_number17",
+      "parts": [
+        {
+          "id": 2499,
+          "type": "cp"
+        }
+      ]
+    },
+    {
+      "id": "acc_print_U_number18",
+      "parts": [
+        {
+          "id": 2500,
+          "type": "cp"
+        }
+      ]
+    },
+    {
+      "id": "acc_print_U_number19",
+      "parts": [
+        {
+          "id": 2501,
+          "type": "cp"
+        }
+      ]
+    },
+    {
+      "id": "acc_print_U_number20",
+      "parts": [
+        {
+          "id": 2504,
+          "type": "cp"
+        }
+      ]
+    },
+    {
+      "id": "acc_eye_U_tv26gafasGirasol",
+      "parts": [
+        {
+          "id": 50000497,
+          "type": "ea"
+        }
+      ]
+    },
+    {
+      "id": "acc_eye_U_tv26gafasTerrifier",
+      "parts": [
+        {
+          "id": 50000498,
+          "type": "ea"
+        }
+      ]
+    },
+    {
+      "id": "acc_face_U_26MarcasNaruto",
+      "parts": [
+        {
+          "id": 150000144,
+          "type": "fa"
+        }
+      ]
+    },
+    {
+      "id": "acc_face_U_26MascaraKitsune",
+      "parts": [
+        {
+          "id": 150000155,
+          "type": "fa"
+        },
+        {
+          "id": 150000156,
+          "type": "fa"
+        },
+        {
+          "id": 150000157,
+          "type": "fa"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_bsspenguinhat",
+      "parts": [
+        {
+          "id": 10034628,
+          "type": "ha"
+        },
+        {
+          "id": 10034629,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_GorraNY",
+      "parts": [
+        {
+          "id": 180000058,
+          "type": "ha"
+        },
+        {
+          "id": 180000059,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_tv26iwitchat",
+      "parts": [
+        {
+          "id": 40000106,
+          "type": "ha"
+        },
+        {
+          "id": 40000107,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_tv26galaxyhalo",
+      "parts": [
+        {
+          "id": 260000019,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_tv26stormcrown",
+      "parts": [
+        {
+          "id": 260000020,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_tv26coronaalloro",
+      "parts": [
+        {
+          "id": 260000022,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_sombreromisterio",
+      "parts": [
+        {
+          "id": 10000036,
+          "type": "ha"
+        },
+        {
+          "id": 10000037,
+          "type": "ha"
+        },
+        {
+          "id": 10000038,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_tv26gawrgurahat",
+      "parts": [
+        {
+          "id": 40000115,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_tv26gorraKendrickLAmar",
+      "parts": [
+        {
+          "id": 100000153,
+          "type": "ha"
+        },
+        {
+          "id": 100000154,
+          "type": "ha"
+        },
+        {
+          "id": 100000155,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_tv26VeloNovia",
+      "parts": [
+        {
+          "id": 80000411,
+          "type": "ha"
+        },
+        {
+          "id": 80000412,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_tv26VibesCasco",
+      "parts": [
+        {
+          "id": 80000400,
+          "type": "ha"
+        },
+        {
+          "id": 80000401,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_tv26gorritoDeNavidad",
+      "parts": [
+        {
+          "id": 50000499,
+          "type": "ha"
+        },
+        {
+          "id": 50000500,
+          "type": "ha"
+        },
+        {
+          "id": 50000515,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_tv26gorroLazoDeRegalo",
+      "parts": [
+        {
+          "id": 50000501,
+          "type": "ha"
+        },
+        {
+          "id": 50000502,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_tv26gorroOsito",
+      "parts": [
+        {
+          "id": 50000518,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_26OrejasConejoCyber",
+      "parts": [
+        {
+          "id": 110000912,
+          "type": "ha"
+        },
+        {
+          "id": 110000913,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_CapuchaSnoopy",
+      "parts": [
+        {
+          "id": 180000074,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_tv26ToninoShangrilaHat",
+      "parts": [
+        {
+          "id": 260000027,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "face_U_tv26Akatsuki2HidanPiel",
+      "parts": [
+        {
+          "id": 220000054,
+          "type": "hd"
+        },
+        {
+          "id": 220000054,
+          "type": "fc"
+        },
+        {
+          "id": 220000054,
+          "type": "ey"
+        },
+        {
+          "id": 220000054,
+          "type": "rh"
+        },
+        {
+          "id": 220000054,
+          "type": "lh"
+        },
+        {
+          "id": 220000054,
+          "type": "bd"
+        }
+      ]
+    },
+    {
+      "id": "face_U_tv26celestialangel",
+      "parts": [
+        {
+          "id": 260000003,
+          "type": "hd"
+        },
+        {
+          "id": 260000003,
+          "type": "fc"
+        },
+        {
+          "id": 260000003,
+          "type": "ey"
+        },
+        {
+          "id": 260000003,
+          "type": "rh"
+        },
+        {
+          "id": 260000003,
+          "type": "lh"
+        },
+        {
+          "id": 260000003,
+          "type": "bd"
+        }
+      ]
+    },
+    {
+      "id": "face_U_tv26frostwraith",
+      "parts": [
+        {
+          "id": 260000004,
+          "type": "hd"
+        },
+        {
+          "id": 260000004,
+          "type": "fc"
+        },
+        {
+          "id": 260000004,
+          "type": "ey"
+        },
+        {
+          "id": 260000004,
+          "type": "rh"
+        },
+        {
+          "id": 260000004,
+          "type": "lh"
+        },
+        {
+          "id": 260000004,
+          "type": "bd"
+        }
+      ]
+    },
+    {
+      "id": "face_U_tv26lavagolem",
+      "parts": [
+        {
+          "id": 260000000,
+          "type": "hd"
+        },
+        {
+          "id": 260000000,
+          "type": "fc"
+        },
+        {
+          "id": 260000000,
+          "type": "ey"
+        },
+        {
+          "id": 260000000,
+          "type": "rh"
+        },
+        {
+          "id": 260000000,
+          "type": "lh"
+        },
+        {
+          "id": 260000000,
+          "type": "bd"
+        }
+      ]
+    },
+    {
+      "id": "face_U_tv26aurorafox",
+      "parts": [
+        {
+          "id": 260000001,
+          "type": "hd"
+        },
+        {
+          "id": 260000001,
+          "type": "fc"
+        },
+        {
+          "id": 260000001,
+          "type": "ey"
+        },
+        {
+          "id": 260000001,
+          "type": "rh"
+        },
+        {
+          "id": 260000001,
+          "type": "lh"
+        },
+        {
+          "id": 260000001,
+          "type": "bd"
+        }
+      ]
+    },
+    {
+      "id": "face_U_tv26demonlord",
+      "parts": [
+        {
+          "id": 260000002,
+          "type": "hd"
+        },
+        {
+          "id": 260000002,
+          "type": "fc"
+        },
+        {
+          "id": 260000002,
+          "type": "ey"
+        },
+        {
+          "id": 260000002,
+          "type": "rh"
+        },
+        {
+          "id": 260000002,
+          "type": "lh"
+        },
+        {
+          "id": 260000002,
+          "type": "bd"
+        }
+      ]
+    },
+    {
+      "id": "face_U_tv26seacaptain",
+      "parts": [
+        {
+          "id": 260000021,
+          "type": "hd"
+        },
+        {
+          "id": 260000021,
+          "type": "fc"
+        },
+        {
+          "id": 260000021,
+          "type": "ey"
+        },
+        {
+          "id": 260000021,
+          "type": "rh"
+        },
+        {
+          "id": 260000021,
+          "type": "lh"
+        },
+        {
+          "id": 260000021,
+          "type": "bd"
+        }
+      ]
+    },
+    {
+      "id": "acc_head_U_flecocutiefix",
+      "parts": [
+        {
+          "id": 230000003,
+          "type": "he"
+        },
+        {
+          "id": 230000004,
+          "type": "he"
+        }
+      ]
+    },
+    {
+      "id": "acc_head_U_FlorAriel",
+      "parts": [
+        {
+          "id": 180000045,
+          "type": "he"
+        }
+      ]
+    },
+    {
+      "id": "acc_head_U_26bowgyaru",
+      "parts": [
+        {
+          "id": 110000884,
+          "type": "he"
+        },
+        {
+          "id": 110000885,
+          "type": "he"
+        }
+      ]
+    },
+    {
+      "id": "acc_head_U_gafaskafka",
+      "parts": [
+        {
+          "id": 10000041,
+          "type": "he"
+        }
+      ]
+    },
+    {
+      "id": "acc_head_U_26BunnyEars",
+      "parts": [
+        {
+          "id": 110000910,
+          "type": "he"
+        },
+        {
+          "id": 110000911,
+          "type": "he"
+        }
+      ]
+    },
+    {
+      "id": "acc_head_U_tv26audifonoCopo",
+      "parts": [
+        {
+          "id": 50000496,
+          "type": "he"
+        }
+      ]
+    },
+    {
+      "id": "acc_head_U_tv26LoadingClip",
+      "parts": [
+        {
+          "id": 90000204,
+          "type": "he"
+        }
+      ]
+    },
+    {
+      "id": "acc_head_U_tv26ToninoShangrilaUnicorn",
+      "parts": [
+        {
+          "id": 260000029,
+          "type": "he"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_tv26PeloMechonesV1",
+      "parts": [
+        {
+          "id": 90000188,
+          "type": "hr"
+        },
+        {
+          "id": 90000189,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_tv26PeloMechonesV2",
+      "parts": [
+        {
+          "id": 90000190,
+          "type": "hr"
+        },
+        {
+          "id": 90000191,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_PeloSirenita",
+      "parts": [
+        {
+          "id": 180000044,
+          "type": "hr"
+        },
+        {
+          "id": 180000044,
+          "type": "hrb"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_tv26animekrest",
+      "parts": [
+        {
+          "id": 260000009,
+          "type": "hr"
+        },
+        {
+          "id": 260000010,
+          "type": "hr"
+        },
+        {
+          "id": 260000009,
+          "type": "hrb"
+        },
+        {
+          "id": 260000010,
+          "type": "hrb"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_26FlecoSasuke",
+      "parts": [
+        {
+          "id": 150000146,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_26CabelloSasuke",
+      "parts": [
+        {
+          "id": 150000145,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_tv26cabmalehair",
+      "parts": [
+        {
+          "id": 40000114,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_tv26Rigantonahair",
+      "parts": [
+        {
+          "id": 40000109,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_26OjosGyaru",
+      "parts": [
+        {
+          "id": 110000875,
+          "type": "hr"
+        },
+        {
+          "id": 110000876,
+          "type": "hr"
+        },
+        {
+          "id": 110000877,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_26PeinadoGyaru",
+      "parts": [
+        {
+          "id": 110000881,
+          "type": "hr"
+        },
+        {
+          "id": 110000882,
+          "type": "hr"
+        },
+        {
+          "id": 110000883,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_26labiosyruborgyaru",
+      "parts": [
+        {
+          "id": 110000878,
+          "type": "hr"
+        },
+        {
+          "id": 110000879,
+          "type": "hr"
+        },
+        {
+          "id": 110000880,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_25PeinadoMortel",
+      "parts": [
+        {
+          "id": 110000863,
+          "type": "hr"
+        },
+        {
+          "id": 110000864,
+          "type": "hr"
+        },
+        {
+          "id": 110000865,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_PeloKafka",
+      "parts": [
+        {
+          "id": 10000039,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_tv26VibesCabello",
+      "parts": [
+        {
+          "id": 80000406,
+          "type": "hr"
+        },
+        {
+          "id": 80000407,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_PeloJei2",
+      "parts": [
+        {
+          "id": 160000070,
+          "type": "hr"
+        },
+        {
+          "id": 160000071,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_PeloManjiroSano",
+      "parts": [
+        {
+          "id": 160000073,
+          "type": "hr"
+        },
+        {
+          "id": 160000074,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_26PeinadoMinty",
+      "parts": [
+        {
+          "id": 110000871,
+          "type": "hr"
+        },
+        {
+          "id": 110000872,
+          "type": "hr"
+        },
+        {
+          "id": 110000873,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_tv26peloMessyStyle",
+      "parts": [
+        {
+          "id": 50000521,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_PeinadoYuno",
+      "parts": [
+        {
+          "id": 160000075,
+          "type": "hr"
+        },
+        {
+          "id": 160000076,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_PeloJei3",
+      "parts": [
+        {
+          "id": 160000077,
+          "type": "hr"
+        },
+        {
+          "id": 160000078,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_26GorraJotaro",
+      "parts": [
+        {
+          "id": 150000168,
+          "type": "hr"
+        },
+        {
+          "id": 150000169,
+          "type": "hr"
+        },
+        {
+          "id": 150000170,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_26MrFoxHair",
+      "parts": [
+        {
+          "id": 110000933,
+          "type": "hr"
+        },
+        {
+          "id": 110000934,
+          "type": "hr"
+        },
+        {
+          "id": 110000935,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_tv26ConejoFloral2",
+      "parts": [
+        {
+          "id": 240000019,
+          "type": "lc"
+        },
+        {
+          "id": 240000020,
+          "type": "lc"
+        },
+        {
+          "id": 240000021,
+          "type": "lc"
+        },
+        {
+          "id": 240000019,
+          "type": "rc"
+        },
+        {
+          "id": 240000020,
+          "type": "rc"
+        },
+        {
+          "id": 240000021,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_PelucheRei",
+      "parts": [
+        {
+          "id": 180000029,
+          "type": "lc"
+        },
+        {
+          "id": 180000029,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_Snorlax",
+      "parts": [
+        {
+          "id": 160000069,
+          "type": "lc"
+        },
+        {
+          "id": 160000069,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_M_longsleevefbhvd",
+      "parts": [
+        {
+          "id": 70620,
+          "type": "lc"
+        },
+        {
+          "id": 70620,
+          "type": "rc"
+        },
+        {
+          "id": 70630,
+          "type": "lc"
+        },
+        {
+          "id": 70630,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_26Kusarigama",
+      "parts": [
+        {
+          "id": 150000162,
+          "type": "lc"
+        },
+        {
+          "id": 150000162,
+          "type": "rc"
+        },
+        {
+          "id": 150000163,
+          "type": "rc"
+        },
+        {
+          "id": 150000163,
+          "type": "lc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_tv26PelucheSally",
+      "parts": [
+        {
+          "id": 90000193,
+          "type": "lc"
+        },
+        {
+          "id": 90000193,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_tv26PelucheJack",
+      "parts": [
+        {
+          "id": 90000194,
+          "type": "lc"
+        },
+        {
+          "id": 90000194,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_Ditto",
+      "parts": [
+        {
+          "id": 180000064,
+          "type": "lc"
+        },
+        {
+          "id": 180000064,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "trousers_U_26CorsetLovely",
+      "parts": [
+        {
+          "id": 110000853,
+          "type": "lg"
+        },
+        {
+          "id": 110000854,
+          "type": "lg"
+        },
+        {
+          "id": 110000855,
+          "type": "lg"
+        }
+      ]
+    },
+    {
+      "id": "trousers_U_tv26shortsffx",
+      "parts": [
+        {
+          "id": 260000005,
+          "type": "lg"
+        },
+        {
+          "id": 260000006,
+          "type": "lg"
+        }
+      ]
+    },
+    {
+      "id": "trousers_U_26PantalonSasuke",
+      "parts": [
+        {
+          "id": 150000152,
+          "type": "lg"
+        },
+        {
+          "id": 150000153,
+          "type": "lg"
+        }
+      ]
+    },
+    {
+      "id": "trousers_U_StreetPants",
+      "parts": [
+        {
+          "id": 180000065,
+          "type": "lg"
+        },
+        {
+          "id": 180000066,
+          "type": "lg"
+        }
+      ]
+    },
+    {
+      "id": "trousers_U_26FaldaKitsune",
+      "parts": [
+        {
+          "id": 150000160,
+          "type": "lg"
+        },
+        {
+          "id": 150000161,
+          "type": "lg"
+        }
+      ]
+    },
+    {
+      "id": "trousers_U_26TrajeConejita",
+      "parts": [
+        {
+          "id": 110000901,
+          "type": "lg"
+        },
+        {
+          "id": 110000902,
+          "type": "lg"
+        },
+        {
+          "id": 110000903,
+          "type": "lg"
+        }
+      ]
+    },
+    {
+      "id": "trousers_U_tv26shortsStreet",
+      "parts": [
+        {
+          "id": 50000503,
+          "type": "lg"
+        },
+        {
+          "id": 50000504,
+          "type": "lg"
+        },
+        {
+          "id": 50000505,
+          "type": "lg"
+        }
+      ]
+    },
+    {
+      "id": "trousers_U_26PantsStreet",
+      "parts": [
+        {
+          "id": 110000931,
+          "type": "lg"
+        },
+        {
+          "id": 110000932,
+          "type": "lg"
+        },
+        {
+          "id": 110000936,
+          "type": "lg"
+        }
+      ]
+    },
+    {
+      "id": "trousers_U_tv26ToninoShangrilaTrousers",
+      "parts": [
+        {
+          "id": 260000030,
+          "type": "lg"
+        }
+      ]
+    },
+    {
+      "id": "misc_U_tv26ibutterflywings",
+      "parts": [
+        {
+          "id": 40000108,
+          "type": "mc"
+        }
+      ]
+    },
+    {
+      "id": "misc_U_lightstickbts",
+      "parts": [
+        {
+          "id": 250000001,
+          "type": "mcl"
+        },
+        {
+          "id": 250000002,
+          "type": "mcr"
+        },
+        {
+          "id": 250000001,
+          "type": "mcr"
+        },
+        {
+          "id": 250000002,
+          "type": "mcl"
+        }
+      ]
+    },
+    {
+      "id": "misc_U_tv26aurasigillo",
+      "parts": [
+        {
+          "id": 260000014,
+          "type": "mco"
+        },
+        {
+          "id": 260000015,
+          "type": "mco"
+        }
+      ]
+    },
+    {
+      "id": "misc_U_tv26aurafulmine",
+      "parts": [
+        {
+          "id": 260000012,
+          "type": "mco"
+        },
+        {
+          "id": 260000013,
+          "type": "mco"
+        }
+      ]
+    },
+    {
+      "id": "misc_U_tv26aurastelle",
+      "parts": [
+        {
+          "id": 260000016,
+          "type": "mco"
+        },
+        {
+          "id": 260000017,
+          "type": "mco"
+        }
+      ]
+    },
+    {
+      "id": "pet_U_tv26zorroArtico",
+      "parts": [
+        {
+          "id": 50000510,
+          "type": "ptr"
+        },
+        {
+          "id": 50000510,
+          "type": "ptl"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_26FlecoConBanda",
+      "parts": [
+        {
+          "id": 150000164,
+          "type": "rc"
+        },
+        {
+          "id": 150000165,
+          "type": "rc"
+        },
+        {
+          "id": 150000164,
+          "type": "lc"
+        },
+        {
+          "id": 150000165,
+          "type": "lc"
+        }
+      ]
+    },
+    {
+      "id": "shoes_U_26MediasLovely",
+      "parts": [
+        {
+          "id": 110000861,
+          "type": "sh"
+        },
+        {
+          "id": 110000862,
+          "type": "sh"
+        }
+      ]
+    },
+    {
+      "id": "shoes_U_26BotasExodus",
+      "parts": [
+        {
+          "id": 110000865,
+          "type": "sh"
+        },
+        {
+          "id": 110000866,
+          "type": "sh"
+        }
+      ]
+    },
+    {
+      "id": "shoes_U_26MediasBunny",
+      "parts": [
+        {
+          "id": 110000907,
+          "type": "sh"
+        }
+      ]
+    },
+    {
+      "id": "shoes_U_26InferiorTraje",
+      "parts": [
+        {
+          "id": 110000863,
+          "type": "sh"
+        },
+        {
+          "id": 110000864,
+          "type": "sh"
+        }
+      ]
+    },
+    {
+      "id": "acc_waist_U_tv26Akatsuki2HidanBandana",
+      "parts": [
+        {
+          "id": 220000051,
+          "type": "wa"
+        },
+        {
+          "id": 220000052,
+          "type": "wa"
+        }
+      ]
+    },
+    {
+      "id": "acc_waist_U_26BandaCintura",
+      "parts": [
+        {
+          "id": 150000150,
+          "type": "wa"
+        },
+        {
+          "id": 150000151,
+          "type": "wa"
+        }
+      ]
+    },
+    {
+      "id": "acc_waist_U_StreetCalzones",
+      "parts": [
+        {
+          "id": 180000067,
+          "type": "wa"
+        }
+      ]
+    },
+    {
+      "id": "acc_waist_U_tv26VibesFaja",
+      "parts": [
+        {
+          "id": 80000404,
+          "type": "wa"
+        },
+        {
+          "id": 80000405,
+          "type": "wa"
+        }
+      ]
+    },
+    {
+      "id": "acc_waist_U_26Cinturoncadena",
+      "parts": [
+        {
+          "id": 110000922,
+          "type": "wa"
+        },
+        {
+          "id": 110000923,
+          "type": "wa"
+        }
+      ]
+    },
+    {
+      "id": "acc_waist_U_tv26ToninoShangrilaStar",
+      "parts": [
+        {
+          "id": 260000028,
+          "type": "wa"
+        }
+      ]
+    },
+    {
       "id": "shirt_F_PrinkFriday2Tour",
       "parts": [
         {
