@@ -1,6 +1,825 @@
 ﻿{
   "libraries": [
     {
+      "id": "shirt_F_PrinkFriday2Tour",
+      "parts": [
+        {
+          "id": 12131313,
+          "type": "ch"
+        },
+        {
+          "id": 12131313,
+          "type": "ls"
+        },
+        {
+          "id": 12131313,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_ASasAS",
+      "parts": [
+        {
+          "id": 110000922,
+          "type": "hr"
+        },
+        {
+          "id": 110000923,
+          "type": "hr"
+        },
+        {
+          "id": 110000924,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_26Juicyshirt",
+      "parts": [
+        {
+          "id": 110000918,
+          "type": "ch"
+        },
+        {
+          "id": 110000919,
+          "type": "ch"
+        },
+        {
+          "id": 110000918,
+          "type": "ls"
+        },
+        {
+          "id": 110000918,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "trousers_U_26Pantalones",
+      "parts": [
+        {
+          "id": 110000920,
+          "type": "lg"
+        },
+        {
+          "id": 110000921,
+          "type": "lg"
+        }
+      ]
+    },
+    {
+      "id": "acc_chest_U_popbottle",
+      "parts": [
+        {
+          "id": 7828,
+          "type": "ca"
+        },
+        {
+          "id": 7829,
+          "type": "ca"
+        }
+      ]
+    },
+    {
+      "id": "acc_chest_U_popbottlegold",
+      "parts": [
+        {
+          "id": 7830,
+          "type": "ca"
+        }
+      ]
+    },
+    {
+      "id": "acc_chest_U_woodnecklace",
+      "parts": [
+        {
+          "id": 7821,
+          "type": "ca"
+        },
+        {
+          "id": 7822,
+          "type": "ca"
+        },
+        {
+          "id": 7823,
+          "type": "ca"
+        }
+      ]
+    },
+    {
+      "id": "acc_eye_U_nftgeometricglasses",
+      "parts": [
+        {
+          "id": 7845,
+          "type": "ea"
+        }
+      ]
+    },
+    {
+      "id": "acc_head_U_woodearrings",
+      "parts": [
+        {
+          "id": 7809,
+          "type": "he"
+        },
+        {
+          "id": 7810,
+          "type": "he"
+        }
+      ]
+    },
+    {
+      "id": "acc_print_U_nft2027",
+      "parts": [
+        {
+          "id": 7831,
+          "type": "cp"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_nftnordicbun",
+      "parts": [
+        {
+          "id": 7842,
+          "type": "hr"
+        },
+        {
+          "id": 7843,
+          "type": "hr"
+        },
+        {
+          "id": 7844,
+          "type": "hr"
+        },
+        {
+          "id": 7842,
+          "type": "hrb"
+        },
+        {
+          "id": 7843,
+          "type": "hrb"
+        },
+        {
+          "id": 7844,
+          "type": "hrb"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_boxhead",
+      "parts": [
+        {
+          "id": 7811,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_knitearflapcap",
+      "parts": [
+        {
+          "id": 7839,
+          "type": "ha"
+        },
+        {
+          "id": 7840,
+          "type": "ha"
+        },
+        {
+          "id": 7841,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_Espectro",
+      "parts": [
+        {
+          "id": 10001355,
+          "type": "cc"
+        },
+        {
+          "id": 10001355,
+          "type": "lc"
+        },
+        {
+          "id": 10001355,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_SungakureVest",
+      "parts": [
+        {
+          "id": 10001426,
+          "type": "cc"
+        },
+        {
+          "id": 10001426,
+          "type": "lc"
+        },
+        {
+          "id": 10001426,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_tv26infernoroyal",
+      "parts": [
+        {
+          "id": 260000011,
+          "type": "cc"
+        },
+        {
+          "id": 260000011,
+          "type": "lc"
+        },
+        {
+          "id": 260000011,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "shirt_F_MIUbratopF",
+      "parts": [
+        {
+          "id": 5070555,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "shirt_M_MIUbratopM",
+      "parts": [
+        {
+          "id": 5070556,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_tv25chaquetacombo",
+      "parts": [
+        {
+          "id": 10000866,
+          "type": "ch"
+        },
+        {
+          "id": 10000867,
+          "type": "ch"
+        },
+        {
+          "id": 10000868,
+          "type": "ch"
+        },
+        {
+          "id": 10000869,
+          "type": "ls"
+        },
+        {
+          "id": 10000869,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_tv26TopSabrina",
+      "parts": [
+        {
+          "id": 90000079,
+          "type": "ch"
+        },
+        {
+          "id": 90000079,
+          "type": "ls"
+        },
+        {
+          "id": 90000079,
+          "type": "rs"
+        },
+        {
+          "id": 90000080,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "shirt_F_tv26GoldChainTop",
+      "parts": [
+        {
+          "id": 80000355,
+          "type": "ch"
+        },
+        {
+          "id": 80000356,
+          "type": "ch"
+        },
+        {
+          "id": 80000355,
+          "type": "ls"
+        },
+        {
+          "id": 80000356,
+          "type": "ls"
+        },
+        {
+          "id": 80000355,
+          "type": "rs"
+        },
+        {
+          "id": 80000356,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_wolverinemask",
+      "parts": [
+        {
+          "id": 645923456,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_moicanobranco",
+      "parts": [
+        {
+          "id": 19004,
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_26RaikiriNoTake",
+      "parts": [
+        {
+          "id": 110000480,
+          "type": "lc"
+        },
+        {
+          "id": 110000481,
+          "type": "lc"
+        },
+        {
+          "id": 110000482,
+          "type": "lc"
+        },
+        {
+          "id": 110000480,
+          "type": "rc"
+        },
+        {
+          "id": 110000481,
+          "type": "rc"
+        },
+        {
+          "id": 110000482,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_Mjolnir",
+      "parts": [
+        {
+          "id": 160000031,
+          "type": "lc"
+        },
+        {
+          "id": 160000032,
+          "type": "lc"
+        },
+        {
+          "id": 160000031,
+          "type": "rc"
+        },
+        {
+          "id": 160000032,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_PersonajeREPO",
+      "parts": [
+        {
+          "id": 160000033,
+          "type": "lc"
+        },
+        {
+          "id": 160000034,
+          "type": "lc"
+        },
+        {
+          "id": 160000033,
+          "type": "rc"
+        },
+        {
+          "id": 160000034,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "trousers_U_tv24shortscalentador",
+      "parts": [
+        {
+          "id": 10000726,
+          "type": "lg"
+        }
+      ]
+    },
+    {
+      "id": "trousers_U_JaoPants",
+      "parts": [
+        {
+          "id": 820641,
+          "type": "lg"
+        },
+        {
+          "id": 820642,
+          "type": "lg"
+        }
+      ]
+    },
+    {
+      "id": "acc_waist_U_ColaEscorpion",
+      "parts": [
+        {
+          "id": 180000009,
+          "type": "wa"
+        },
+        {
+          "id": 180000010,
+          "type": "wa"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_nftsaunahat",
+      "parts": [
+        {
+          "id": 7846,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_saunahat",
+      "parts": [
+        {
+          "id": 7846,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "jacket_F_knittednordichoodie",
+      "parts": [
+        {
+          "id": 7837,
+          "type": "cc"
+        },
+        {
+          "id": 7838,
+          "type": "cc"
+        },
+        {
+          "id": 7837,
+          "type": "lc"
+        },
+        {
+          "id": 7838,
+          "type": "lc"
+        },
+        {
+          "id": 7837,
+          "type": "rc"
+        },
+        {
+          "id": 7838,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_F_nftmxmas26",
+      "parts": [
+        {
+          "id": 7824,
+          "type": "cc"
+        },
+        {
+          "id": 7825,
+          "type": "cc"
+        },
+        {
+          "id": 7824,
+          "type": "lc"
+        },
+        {
+          "id": 7824,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_M_knittednordichoodie",
+      "parts": [
+        {
+          "id": 7835,
+          "type": "cc"
+        },
+        {
+          "id": 7836,
+          "type": "cc"
+        },
+        {
+          "id": 7835,
+          "type": "lc"
+        },
+        {
+          "id": 7836,
+          "type": "lc"
+        },
+        {
+          "id": 7835,
+          "type": "rc"
+        },
+        {
+          "id": 7836,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_M_nftmxmas26",
+      "parts": [
+        {
+          "id": 7826,
+          "type": "cc"
+        },
+        {
+          "id": 7827,
+          "type": "cc"
+        },
+        {
+          "id": 7826,
+          "type": "lc"
+        },
+        {
+          "id": 7826,
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "misc_U_bouquet",
+      "parts": [
+        {
+          "id": 7812,
+          "type": "mcl"
+        },
+        {
+          "id": 7813,
+          "type": "mcl"
+        },
+        {
+          "id": 7814,
+          "type": "mcl"
+        },
+        {
+          "id": 7812,
+          "type": "mcr"
+        },
+        {
+          "id": 7813,
+          "type": "mcr"
+        },
+        {
+          "id": 7814,
+          "type": "mcr"
+        }
+      ]
+    },
+    {
+      "id": "misc_U_patternumbrella",
+      "parts": [
+        {
+          "id": 7832,
+          "type": "mc"
+        },
+        {
+          "id": 7833,
+          "type": "mc"
+        },
+        {
+          "id": 7834,
+          "type": "mc"
+        },
+        {
+          "id": 7832,
+          "type": "mcl"
+        },
+        {
+          "id": 7833,
+          "type": "mcl"
+        },
+        {
+          "id": 7834,
+          "type": "mcl"
+        },
+        {
+          "id": 7832,
+          "type": "mcr"
+        },
+        {
+          "id": 7833,
+          "type": "mcr"
+        },
+        {
+          "id": 7834,
+          "type": "mcr"
+        }
+      ]
+    },
+    {
+      "id": "pet_U_boxkitty",
+      "parts": [
+        {
+          "id": 7808,
+          "type": "pt"
+        },
+        {
+          "id": 7808,
+          "type": "ptl"
+        },
+        {
+          "id": 7808,
+          "type": "ptr"
+        }
+      ]
+    },
+    {
+      "id": "shirt_F_designerfrock",
+      "parts": [
+        {
+          "id": 7815,
+          "type": "ch"
+        },
+        {
+          "id": 7816,
+          "type": "ch"
+        },
+        {
+          "id": 7817,
+          "type": "ch"
+        },
+        {
+          "id": 7815,
+          "type": "ls"
+        },
+        {
+          "id": 7816,
+          "type": "ls"
+        },
+        {
+          "id": 7817,
+          "type": "ls"
+        },
+        {
+          "id": 7815,
+          "type": "rs"
+        },
+        {
+          "id": 7816,
+          "type": "rs"
+        },
+        {
+          "id": 7817,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_F_stripeshirt",
+      "parts": [
+        {
+          "id": 7806,
+          "type": "ch"
+        },
+        {
+          "id": 7807,
+          "type": "ch"
+        },
+        {
+          "id": 7806,
+          "type": "ls"
+        },
+        {
+          "id": 7807,
+          "type": "ls"
+        },
+        {
+          "id": 7806,
+          "type": "rs"
+        },
+        {
+          "id": 7807,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_M_designerfrock",
+      "parts": [
+        {
+          "id": 7818,
+          "type": "ch"
+        },
+        {
+          "id": 7819,
+          "type": "ch"
+        },
+        {
+          "id": 7820,
+          "type": "ch"
+        },
+        {
+          "id": 7818,
+          "type": "ls"
+        },
+        {
+          "id": 7819,
+          "type": "ls"
+        },
+        {
+          "id": 7820,
+          "type": "ls"
+        },
+        {
+          "id": 7818,
+          "type": "rs"
+        },
+        {
+          "id": 7819,
+          "type": "rs"
+        },
+        {
+          "id": 7820,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_M_stripeshirt",
+      "parts": [
+        {
+          "id": 7804,
+          "type": "ch"
+        },
+        {
+          "id": 7805,
+          "type": "ch"
+        },
+        {
+          "id": 7804,
+          "type": "ls"
+        },
+        {
+          "id": 7805,
+          "type": "ls"
+        },
+        {
+          "id": 7804,
+          "type": "rs"
+        },
+        {
+          "id": 7805,
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "trousers_U_maxiskirt",
+      "parts": [
+        {
+          "id": 7802,
+          "type": "lg"
+        },
+        {
+          "id": 7803,
+          "type": "lg"
+        }
+      ]
+    },
+    {
       "id": "acc_head_U_26OrejaCyber",
       "parts": [
         {
@@ -10,23 +829,6 @@
         {
           "id": 110000857,
           "type": "he"
-        }
-      ]
-    },
-    {
-      "id": "shirt_F_PrinkFriday2Tour",
-      "parts": [
-        {
-          "id": 12131313,
-          "type": "ch"
-        },
-        {
-          "id": 12131313,
-          "type": "rs"
-        },
-        {
-          "id": 12131313,
-          "type": "ls"
         }
       ]
     },
