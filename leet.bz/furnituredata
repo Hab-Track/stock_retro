@@ -1370464,6 +1370464,39 @@
         "rare": false,
         "tradeable": true,
         "recyclable": false
+      },
+      {
+        "id": 886820048,
+        "classname": "wf_trg_pt_goal",
+        "revision": 1,
+        "category": "wired",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "DÜZENEKLİ Tetikleyici: Gol Atıldığında",
+        "description": "Bir oyuncu futbol topuyla kaleye gol attığında çalışır. Kale seçmezsen odadaki her kalede çalışır.",
+        "adurl": "",
+        "offerid": 900610053,
+        "buyout": true,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "bcofferid": -1,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": true,
+        "cansiton": false,
+        "canlayon": false,
+        "height": 0.65,
+        "furniline": "wired",
+        "environment": "",
+        "rare": false,
+        "tradeable": true,
+        "recyclable": false
       }
     ]
   },
