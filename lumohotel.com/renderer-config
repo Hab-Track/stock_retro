@@ -7,16 +7,16 @@
   "gamedata.url": "${asset.url}/gamedata",
   "sounds.url": "${asset.url}/sounds/%sample%.mp3",
   "external.texts.url": [
-    "${gamedata.url}/ExternalTexts.json?v=20260729a",
-    "${gamedata.url}/UITexts.json?v=20260721g"
+    "${gamedata.url}/ExternalTexts.json",
+    "${gamedata.url}/UITexts.json"
   ],
   "external.samples.url": "${hof.furni.url}/mp3/sound_machine_sample_%sample%.mp3",
-  "furnidata.url": "${gamedata.url}/FurnitureData.json?v=20260811a",
-  "productdata.url": "${gamedata.url}/ProductData.json?v=20260721g",
-  "avatar.actions.url": "${gamedata.url}/HabboAvatarActions.json?v=20260721g",
-  "avatar.figuredata.url": "${gamedata.url}/FigureData.json?v=20260811a",
-  "avatar.figuremap.url": "${gamedata.url}/FigureMap.json?v=20260811a",
-  "avatar.effectmap.url": "${gamedata.url}/EffectMap.json?v=20260721g",
+  "furnidata.url": "${gamedata.url}/FurnitureData.json",
+  "productdata.url": "${gamedata.url}/ProductData.json",
+  "avatar.actions.url": "${gamedata.url}/HabboAvatarActions.json",
+  "avatar.figuredata.url": "${gamedata.url}/FigureData.json",
+  "avatar.figuremap.url": "${gamedata.url}/FigureMap.json",
+  "avatar.effectmap.url": "${gamedata.url}/EffectMap.json",
   "avatar.asset.url": "${asset.url}/bundled/figure/%libname%.nitro",
   "avatar.asset.effect.url": "${asset.url}/bundled/effect/%libname%.nitro",
   "furni.asset.url": "${asset.url}/bundled/furniture/%libname%.nitro",
@@ -583,5 +583,7 @@
     "${images.url}/clear_icon.png",
     "${images.url}/big_arrow.png"
   ],
-  "translation.ui.enabled": true
+  "translation.ui.enabled": true,
+  "wired.context_menu.enabled": true,
+  "wired.ui.enabled": true
 }
