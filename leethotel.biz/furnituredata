@@ -198,7 +198,7 @@
         "customparams": "",
         "specialtype": 1,
         "canstandon": false,
-        "cansiton": false,
+        "cansiton": true,
         "canlayon": false,
         "furniline": "null",
         "environment": "",
@@ -670253,6 +670253,1195 @@
         "rare": false
       },
       {
+        "id": 886668061,
+        "classname": "habbox_izakaya_shoyu",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Soya Sosu Şişesi",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668061,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668060,
+        "classname": "habbox_izakaya_bowl",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Seramik Kasesi",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668060,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668059,
+        "classname": "habbox_izakaya_lantern",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Japon El Feneri",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668059,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668058,
+        "classname": "habbox_izakaya_wine_tumblers",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Kokteyl Kadehi 3",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668058,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668057,
+        "classname": "habbox_izakaya_wine_glass",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Kokteyl Kadehi 2",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668057,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668056,
+        "classname": "habbox_izakaya_wine_glasses",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Kokteyl Kadehi",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668056,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668055,
+        "classname": "habbox_izakaya_maki_platter",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Karışık Suşi Tabağı",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668055,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668054,
+        "classname": "habbox_izakaya_bottle4",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Sake Şişesi 4",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668054,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668053,
+        "classname": "habbox_izakaya_lantern1",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Sarkıt Kâğıt Feneri",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668053,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668052,
+        "classname": "habbox_izakaya_rack2",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Büyük Ahşap Çerçeve",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668052,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668051,
+        "classname": "habbox_izakaya_bottle3",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Sake Şişesi 3",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668051,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668050,
+        "classname": "habbox_izakaya_signboard",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 3,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Japon Bar Tabelası",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668050,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668049,
+        "classname": "habbox_izakaya_rack1",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Küçük Ahşap Çerçeve",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668049,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668048,
+        "classname": "habbox_izakaya_sake_barrel",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Geleneksel Sake Fıçısı",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668048,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668047,
+        "classname": "habbox_izakaya_plate_small",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Küçük Seramik Tabağı",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668047,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668046,
+        "classname": "habbox_izakaya_wine_tumbler",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Kokteyl Kadehi 4",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668046,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668045,
+        "classname": "habbox_izakaya_posters2",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 2,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Japon Posteri",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668045,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668044,
+        "classname": "habbox_izakaya_sake_cup",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Japon Bardağı 2",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668044,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668043,
+        "classname": "habbox_izakaya_ginger_wasabi",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Zencefil ve Vasabi",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668043,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668042,
+        "classname": "habbox_izakaya_tea_cup",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Japon Çay Bardağı 2",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668042,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668041,
+        "classname": "habbox_izakaya_plate_big",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Seramik Tabağı",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668041,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668040,
+        "classname": "habbox_izakaya_sake_bottle",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Seramik Sake Sürahisi",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668040,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668039,
+        "classname": "habbox_izakaya_sashimi_platter",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Suşi Servis Tabağ",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668039,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668038,
+        "classname": "habbox_izakaya_painting1",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 2,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Manzara Tablosu",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668038,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668037,
+        "classname": "habbox_izakaya_table_lamp",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Masa Feneri",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668037,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668036,
+        "classname": "habbox_izakaya_menu",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Japon Menü Panosu",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668036,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668035,
+        "classname": "habbox_izakaya_calligraphy",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Japon Duvar Parşömeni",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668035,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668034,
+        "classname": "habbox_izakaya_sake_cups",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Japon Bardaklari",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668034,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668033,
+        "classname": "habbox_izakaya_hanging_lamp",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Japon Sarkıt Feneri",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668033,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668032,
+        "classname": "habbox_izakaya_tea_cups",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Japon Çay Bardağı",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668032,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668031,
+        "classname": "habbox_izakaya_plates_small",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Küçük Dizilmiş Tabaklar",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668031,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668030,
+        "classname": "habbox_izakaya_wooden_plate",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Ahşap Servis Tahtası",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668030,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668029,
+        "classname": "habbox_izakaya_plates_big",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Üst Üste Dizilmiş Tabaklar",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668029,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668028,
+        "classname": "habbox_izakaya_painting2",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 2,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Geleneksel Geyşa Tablosu",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668028,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668027,
+        "classname": "habbox_izakaya_bottle2",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Sake Şişesi 2",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668027,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668026,
+        "classname": "habbox_izakaya_posters1",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Japon Sanat Tablosu",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668026,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668025,
+        "classname": "habbox_izakaya_sign",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Japon Kaligrafi Tablosu",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668025,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668024,
+        "classname": "habbox_izakaya_bowls",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Üst Üste Dizilmiş Kaseler",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668024,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668023,
+        "classname": "habbox_izakaya_bottle1",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Sake Şişesi",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668023,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668022,
+        "classname": "habbox_izakaya_small_paintings",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Küçük Japon Tablosu",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668022,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668021,
+        "classname": "habbox_izakaya_chopsticks",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Japon Yemek Çubukları",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668021,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
         "id": 886668019,
         "classname": "ironhotel_gotham_viatura1",
         "revision": 0,
@@ -670263,7 +671452,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "ironhotel_gotham_viatura1",
+        "name": "Polis Arabası",
         "description": "",
         "adurl": "",
         "offerid": 886668019,
@@ -670292,7 +671481,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "habbox_fenetre_gotham",
+        "name": "Gotham Penceresi",
         "description": "",
         "adurl": "",
         "offerid": 886668018,
@@ -670321,7 +671510,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "ironhotel_gotham_letters",
+        "name": "Gotham Akademisi Tabelası",
         "description": "",
         "adurl": "",
         "offerid": 886668017,
@@ -670350,7 +671539,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "ironhotel_gotham_pisos",
+        "name": "Koyu Taş Zemin",
         "description": "",
         "adurl": "",
         "offerid": 886668016,
@@ -670379,7 +671568,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "ironhotel_gotham_predio",
+        "name": "Gotham Gökdeleni 2",
         "description": "",
         "adurl": "",
         "offerid": 886668015,
@@ -670408,7 +671597,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "ironhotel_gotham_subsolometrog",
+        "name": "Kapalı Metro Girişi",
         "description": "",
         "adurl": "",
         "offerid": 886668014,
@@ -670437,7 +671626,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "ironhotel_gotham_batsinal",
+        "name": "Sinyal Projektörü",
         "description": "",
         "adurl": "",
         "offerid": 886668013,
@@ -670466,7 +671655,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "ironhotel_gotham_clock",
+        "name": "Gotik Dev Saat",
         "description": "",
         "adurl": "",
         "offerid": 886668012,
@@ -670495,7 +671684,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "ironhotel_gotham_grade",
+        "name": "Metal Korkuluk",
         "description": "",
         "adurl": "",
         "offerid": 886668011,
@@ -670524,7 +671713,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "ironhotel_gotham_iceberg",
+        "name": "Iceberg Gece Kulübü",
         "description": "",
         "adurl": "",
         "offerid": 886668010,
@@ -670553,7 +671742,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "ironhotel_gotham_metro",
+        "name": "Gotham Metro Girişi",
         "description": "",
         "adurl": "",
         "offerid": 886668009,
@@ -670582,7 +671771,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "ironhotel_gotham_torre2",
+        "name": "Gotham Gökdeleni",
         "description": "",
         "adurl": "",
         "offerid": 886668008,
@@ -670611,7 +671800,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "ironhotel_gotham_predio9",
+        "name": "Gotham İş Merkezi",
         "description": "",
         "adurl": "",
         "offerid": 886668007,
@@ -670640,7 +671829,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "ironhotel_gotham_piso_6",
+        "name": "Asfalt Zemin",
         "description": "",
         "adurl": "",
         "offerid": 886668006,
@@ -670669,7 +671858,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "ironhotel_gotham_pisoacademia",
+        "name": "Arnavut Kaldırımı",
         "description": "",
         "adurl": "",
         "offerid": 886668005,
@@ -670698,7 +671887,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "ironhotel_gotham_bloco",
+        "name": "Siyah Yapı Bloğu",
         "description": "",
         "adurl": "",
         "offerid": 886668004,
@@ -670727,7 +671916,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "ironhotel_gotham_semaforo",
+        "name": "Trafik Işıkları",
         "description": "",
         "adurl": "",
         "offerid": 886668003,
@@ -670756,7 +671945,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "ironhotel_gotham_planta2",
+        "name": "Dekoratif Saksı Ağacı",
         "description": "",
         "adurl": "",
         "offerid": 886668002,
@@ -670785,7 +671974,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "ironhotel_gotham_planta",
+        "name": "Dekoratif Çalı",
         "description": "",
         "adurl": "",
         "offerid": 886668001,
@@ -670814,7 +672003,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "ironhotel_gotham_placa",
+        "name": "Sokak Tabelası",
         "description": "",
         "adurl": "",
         "offerid": 886668000,
@@ -670843,7 +672032,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "ironhotel_gotham_pisopedras_2",
+        "name": "Desenli Taş Zemin",
         "description": "",
         "adurl": "",
         "offerid": 886667999,
@@ -670872,7 +672061,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "ironhotel_gotham_pisopedras_1",
+        "name": "Kaldırım Zemini",
         "description": "",
         "adurl": "",
         "offerid": 886667998,
@@ -670901,7 +672090,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "ironhotel_gotham_cabine",
+        "name": "Telefon Kulübesi",
         "description": "",
         "adurl": "",
         "offerid": 886667997,
@@ -670930,7 +672119,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "ironhotel_gotham_carro",
+        "name": "Siyah Limuzin",
         "description": "",
         "adurl": "",
         "offerid": 886667996,
@@ -670959,7 +672148,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "ironhotel_gotham_carro1",
+        "name": "Siyah Arazi Aracı",
         "description": "",
         "adurl": "",
         "offerid": 886667995,
@@ -670988,7 +672177,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "ironhotel_gotham_deco",
+        "name": "Gotik Metro Girişi",
         "description": "",
         "adurl": "",
         "offerid": 886667994,
@@ -671017,7 +672206,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "ironhotel_gotham_divisoria",
+        "name": "Gotik Taş Sütun",
         "description": "",
         "adurl": "",
         "offerid": 886667993,
@@ -671046,7 +672235,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "ironhotel_gotham_escada2",
+        "name": "Taş Merdiven",
         "description": "",
         "adurl": "",
         "offerid": 886667992,
@@ -671075,7 +672264,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "ironhotel_gotham_onibus",
+        "name": "Gotham Otobüsü",
         "description": "",
         "adurl": "",
         "offerid": 886667991,
@@ -671423,7 +672612,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_45",
+        "name": "Kurabiye Penceresi",
         "description": "",
         "adurl": "",
         "offerid": 886667979,
@@ -671452,7 +672641,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_44",
+        "name": "Kurabiye Platformu",
         "description": "",
         "adurl": "",
         "offerid": 886667978,
@@ -671481,7 +672670,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_42",
+        "name": "Kurabiye Kapısı",
         "description": "",
         "adurl": "",
         "offerid": 886667977,
@@ -671510,7 +672699,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_41",
+        "name": "Noel Duvarı",
         "description": "",
         "adurl": "",
         "offerid": 886667976,
@@ -671539,7 +672728,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_40",
+        "name": "Noel Duvarı 2",
         "description": "",
         "adurl": "",
         "offerid": 886667975,
@@ -671568,7 +672757,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_39",
+        "name": "Kurabiye Çatısı",
         "description": "",
         "adurl": "",
         "offerid": 886667974,
@@ -671597,7 +672786,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_38",
+        "name": "Çikolatalı Kurabiye Tabağı",
         "description": "",
         "adurl": "",
         "offerid": 886667973,
@@ -671626,7 +672815,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_37",
+        "name": "Çizgili Noel Duvarı",
         "description": "",
         "adurl": "",
         "offerid": 886667972,
@@ -671655,7 +672844,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_36",
+        "name": "Altın Sarmal Süs",
         "description": "",
         "adurl": "",
         "offerid": 886667971,
@@ -671684,7 +672873,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_35",
+        "name": "Noel Çatı",
         "description": "",
         "adurl": "",
         "offerid": 886667970,
@@ -671713,7 +672902,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_34",
+        "name": "Kremalı Kurabiye Sütunu",
         "description": "",
         "adurl": "",
         "offerid": 886667969,
@@ -671742,7 +672931,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_33",
+        "name": "Altın Korkuluk",
         "description": "",
         "adurl": "",
         "offerid": 886667968,
@@ -671771,7 +672960,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_32",
+        "name": "Kurabiye Zemini 2",
         "description": "",
         "adurl": "",
         "offerid": 886667967,
@@ -671800,7 +672989,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_31",
+        "name": "Küçük Kurabiye Zemini",
         "description": "",
         "adurl": "",
         "offerid": 886667966,
@@ -671829,7 +673018,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_30",
+        "name": "Tekli Kurabiye Zemini",
         "description": "",
         "adurl": "",
         "offerid": 886667965,
@@ -671858,7 +673047,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_29",
+        "name": "Büyük Kurabiye Zemini",
         "description": "",
         "adurl": "",
         "offerid": 886667964,
@@ -671887,7 +673076,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_28",
+        "name": "Noel Arabası",
         "description": "",
         "adurl": "",
         "offerid": 886667963,
@@ -671916,7 +673105,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_27",
+        "name": "Patlamış Mısır Kutusu",
         "description": "",
         "adurl": "",
         "offerid": 886667962,
@@ -671945,7 +673134,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_26",
+        "name": "Noel Şeker Çubuğu",
         "description": "",
         "adurl": "",
         "offerid": 886667961,
@@ -671974,7 +673163,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_25",
+        "name": "Yuvarlak Kurabiye Bloğu",
         "description": "",
         "adurl": "",
         "offerid": 886667960,
@@ -672003,7 +673192,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_24",
+        "name": "Kurabiye Duvarı",
         "description": "",
         "adurl": "",
         "offerid": 886667959,
@@ -672032,7 +673221,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_23",
+        "name": "Kurabiye Bloğu",
         "description": "",
         "adurl": "",
         "offerid": 886667958,
@@ -672061,7 +673250,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_22",
+        "name": "Kırmızı Beyaz Noel Tentesi",
         "description": "",
         "adurl": "",
         "offerid": 886667957,
@@ -672090,7 +673279,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_21",
+        "name": "Noel Tezgâhı",
         "description": "",
         "adurl": "",
         "offerid": 886667956,
@@ -672119,7 +673308,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_20",
+        "name": "Nostaljik Noel Vitrini",
         "description": "",
         "adurl": "",
         "offerid": 886667955,
@@ -672148,7 +673337,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_19",
+        "name": "Noel Şeker Sütunu",
         "description": "",
         "adurl": "",
         "offerid": 886667954,
@@ -672177,7 +673366,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_18",
+        "name": "Şekerlemeli Kurabiye Kapısı",
         "description": "",
         "adurl": "",
         "offerid": 886667953,
@@ -672206,7 +673395,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_17",
+        "name": "Kırmızı Şeker Tanesi",
         "description": "",
         "adurl": "",
         "offerid": 886667952,
@@ -672235,7 +673424,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_16",
+        "name": "Kırmızı Noel Kızağı",
         "description": "",
         "adurl": "",
         "offerid": 886667951,
@@ -672264,7 +673453,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_15",
+        "name": "Noel Timsahı",
         "description": "",
         "adurl": "",
         "offerid": 886667950,
@@ -672293,7 +673482,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_14",
+        "name": "Kirazlı Kurabiye Çadırı",
         "description": "",
         "adurl": "",
         "offerid": 886667948,
@@ -672322,7 +673511,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_13",
+        "name": "Minik Kardan Adam",
         "description": "",
         "adurl": "",
         "offerid": 886667947,
@@ -672351,7 +673540,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_12",
+        "name": "Noel Ren Geyiği",
         "description": "",
         "adurl": "",
         "offerid": 886667946,
@@ -672380,7 +673569,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_11",
+        "name": "Kremalı Kurabiye Penceresi",
         "description": "",
         "adurl": "",
         "offerid": 886667945,
@@ -672409,7 +673598,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_10",
+        "name": "Noel Ahşap Kirişi",
         "description": "",
         "adurl": "",
         "offerid": 886667944,
@@ -672438,7 +673627,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_09",
+        "name": "Noel Ahşap Sütunu",
         "description": "",
         "adurl": "",
         "offerid": 886667943,
@@ -672467,7 +673656,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_08",
+        "name": "Noel Panosu",
         "description": "",
         "adurl": "",
         "offerid": 886667942,
@@ -672496,7 +673685,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_07",
+        "name": "Kış Feneri",
         "description": "",
         "adurl": "",
         "offerid": 886667941,
@@ -672525,7 +673714,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_06",
+        "name": "Noel Çatısı",
         "description": "",
         "adurl": "",
         "offerid": 886667940,
@@ -672554,7 +673743,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_05",
+        "name": "Küçük Noel Duvarı",
         "description": "",
         "adurl": "",
         "offerid": 886667939,
@@ -672583,7 +673772,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_04",
+        "name": "Noel Duvarı 3",
         "description": "",
         "adurl": "",
         "offerid": 886667938,
@@ -672612,7 +673801,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_03",
+        "name": "Renkli Şeker Kutusu",
         "description": "",
         "adurl": "",
         "offerid": 886667937,
@@ -672641,7 +673830,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet_natal26_02",
+        "name": "Zencefilli Kurabiye Adam",
         "description": "",
         "adurl": "",
         "offerid": 886667936,
