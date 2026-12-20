@@ -1353848,7 +1353848,7 @@
         "defaultdir": 0,
         "xdim": 1,
         "ydim": 1,
-        "name": "Oeuf VII Noël 2026 ()",
+        "name": "Oeuf IV Noël 2026 (EX)",
         "description": "Ce mobilier n'a pas de description.",
         "adurl": "",
         "offerid": 1425662615,
@@ -1353862,7 +1353862,12 @@
         "enableCursor": false,
         "furniline": "",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "partcolors": {
+          "color": [
+            ""
+          ]
+        }
       },
       {
         "id": 1425659295,
@@ -1386350,6 +1386355,30 @@
         "description": "GTA VI",
         "adurl": "",
         "offerid": 1425663903,
+        "buyout": true,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": true,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 0,
+        "enableCursor": false,
+        "furniline": "",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 1425660583,
+        "classname": "wf_display_youtube",
+        "revision": 500002,
+        "category": "",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "name": "Display WIRED: Youtube",
+        "description": "Ce mobilier n'a pas de description.",
+        "adurl": "",
+        "offerid": 1425663904,
         "buyout": true,
         "rentofferid": -1,
         "rentbuyout": false,
