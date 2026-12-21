@@ -899421,14 +899421,8 @@
         "classname": "nft_h22_bday_diamondhand",
         "revision": 0,
         "category": "",
-        "defaultdir": 0,
-        "xdim": 1,
-        "ydim": 1,
-        "partcolors": {
-          "color": []
-        },
-        "name": "Silla Mano de Diamante",
-        "description": "nft_h22_bday_diamondhand desc",
+        "name": "Habbo Mano Diamante",
+        "description": "Crafteo Ecotrón de Loot box",
         "adurl": "",
         "offerid": 136488,
         "buyout": false,
@@ -899438,12 +899432,18 @@
         "excludeddynamic": false,
         "customparams": "",
         "specialtype": 0,
+        "furniline": "",
+        "environment": "",
+        "rare": false,
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
         "canstandon": false,
         "cansiton": true,
         "canlayon": false,
-        "furniline": "",
-        "environment": "",
-        "rare": false
+        "partcolors": {
+          "color": []
+        }
       },
       {
         "id": 136477,
@@ -1272683,14 +1272683,8 @@
         "classname": "bose_fountain",
         "revision": 0,
         "category": "",
-        "defaultdir": 0,
-        "xdim": 1,
-        "ydim": 1,
-        "partcolors": {
-          "color": []
-        },
-        "name": "Fontana mística maldita",
-        "description": "",
+        "name": "Fontana Mística Maldita",
+        "description": "Crafteo Ecotrón de Loot box",
         "adurl": "",
         "offerid": 136084,
         "buyout": false,
@@ -1272700,12 +1272694,18 @@
         "excludeddynamic": false,
         "customparams": "",
         "specialtype": 0,
+        "furniline": "",
+        "environment": "",
+        "rare": false,
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
         "canstandon": false,
         "cansiton": false,
         "canlayon": false,
-        "furniline": "",
-        "environment": "",
-        "rare": false
+        "partcolors": {
+          "color": []
+        }
       },
       {
         "id": 136085,
@@ -1312907,7 +1312907,7 @@
         "revision": 0,
         "category": "",
         "name": "Estatua Pitufo Dorada",
-        "description": "Marca la diferencia con este trofeo",
+        "description": "Crafteo Ecotrón de Loot box",
         "adurl": "",
         "offerid": 137185,
         "buyout": false,
@@ -1403890,14 +1403890,8 @@
         "classname": "nft_regalblack_r25_dragon",
         "revision": 73986,
         "category": "other",
-        "defaultdir": 0,
-        "xdim": 1,
-        "ydim": 1,
-        "partcolors": {
-          "color": []
-        },
-        "name": "Raro Estatua Huevo de Dragón Negro Regio",
-        "description": "nft_regalblack_r25_dragon desc",
+        "name": "Estatua Huevo de Dragón Lunar Negro",
+        "description": "Crafteo Ecotrón de Loot box",
         "adurl": "",
         "offerid": 141075,
         "buyout": false,
@@ -1403907,12 +1403901,18 @@
         "excludeddynamic": false,
         "customparams": "",
         "specialtype": 1,
+        "furniline": "nftmint",
+        "environment": "",
+        "rare": false,
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
         "canstandon": false,
         "cansiton": false,
         "canlayon": false,
-        "furniline": "nftmint",
-        "environment": "",
-        "rare": false
+        "partcolors": {
+          "color": []
+        }
       },
       {
         "id": 141076,
@@ -1462583,7 +1462583,7 @@
         "revision": 74868,
         "category": "other",
         "name": "Elfo Psicodélico",
-        "description": "nft_h26_trippyelf desc",
+        "description": "Crafteo Ecotrón de Loot box",
         "adurl": "",
         "offerid": 143141,
         "buyout": false,
@@ -1558253,8 +1558253,8 @@
         "classname": "xmas_r26_merryarcade",
         "revision": 76088,
         "category": "vending_machine",
-        "name": "Máquina Espendedora de Cocodrilos",
-        "description": "",
+        "name": "Máquina Expendedora de Cocodrilos",
+        "description": "Crafteo Ecotrón de Loot box",
         "adurl": "",
         "offerid": 146462,
         "buyout": false,
