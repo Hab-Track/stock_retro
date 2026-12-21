@@ -283227,7 +283227,8 @@
         "revision": 48082,
         "specialtype": 1,
         "xdim": 1,
-        "ydim": 1
+        "ydim": 1,
+        "interactiontype": "battlebanzai_gate_blue"
       },
       {
         "adurl": "",
@@ -1293043,6 +1293044,27 @@
         "customparams": "",
         "category": "unknown",
         "specialtype": 0
+      },
+      {
+        "id": 2000018724,
+        "classname": "kairo_percyjackson_bessie",
+        "revision": 1235830,
+        "category": "general",
+        "xdim": 1,
+        "ydim": 1,
+        "name": "Ofiotauro",
+        "description": "Añadido con el importador de furnis",
+        "adurl": "",
+        "offerid": 2000018724,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false
       }
     ]
   },
