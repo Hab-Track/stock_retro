@@ -1,6 +1,30 @@
 ﻿{
   "effects": [
     {
+      "id": "742",
+      "lib": "ElvenYellowStaff",
+      "type": "fx",
+      "revision": 20260602
+    },
+    {
+      "id": "740",
+      "lib": "ElvenGreenStaff",
+      "type": "fx",
+      "revision": 20260301
+    },
+    {
+      "id": "723",
+      "lib": "BiaTridentPoseidon",
+      "type": "fx",
+      "revision": 20240521
+    },
+    {
+      "id": "7279",
+      "lib": "SintStaf1",
+      "type": "fx",
+      "revision": 1337
+    },
+    {
       "id": "dance.1",
       "lib": "Dance1",
       "revision": 59200,
@@ -2470,6 +2494,12 @@
       "id": "7278",
       "lib": "HabboRPMedievalArvore",
       "revision": 69200,
+      "type": "fx"
+    },
+    {
+      "id": "7280",
+      "lib": "HabboRPGunTubarao",
+      "revision": 59200,
       "type": "fx"
     }
   ]
