@@ -42017,8 +42017,8 @@
       ]
     },
     {
-      "id": "hat_U_penguinhat",
-      "revision": 27272727,
+      "id": "hat_U_bsspenguinhat",
+      "revision": 27272728,
       "parts": [
         {
           "id": "10034628",
@@ -106867,8 +106867,8 @@
       ]
     },
     {
-      "id": "hat_U_bananahelmet",
-      "revision": 75855,
+      "id": "hat_U_nftbananahelmet",
+      "revision": 75864,
       "parts": [
         {
           "id": "7696",
@@ -114669,6 +114669,404 @@
         {
           "id": "180000073",
           "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_penguinhat",
+      "revision": 74273,
+      "parts": [
+        {
+          "id": "6914",
+          "type": "ha"
+        },
+        {
+          "id": "6915",
+          "type": "ha"
+        },
+        {
+          "id": "6916",
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "trousers_U_maxiskirt",
+      "revision": 76182,
+      "parts": [
+        {
+          "id": "7802",
+          "type": "lg"
+        },
+        {
+          "id": "7803",
+          "type": "lg"
+        }
+      ]
+    },
+    {
+      "id": "shirt_F_stripeshirt",
+      "revision": 76201,
+      "parts": [
+        {
+          "id": "7806",
+          "type": "ch"
+        },
+        {
+          "id": "7806",
+          "type": "ls"
+        },
+        {
+          "id": "7806",
+          "type": "rs"
+        },
+        {
+          "id": "7807",
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "shirt_M_stripeshirt",
+      "revision": 76201,
+      "parts": [
+        {
+          "id": "7804",
+          "type": "ch"
+        },
+        {
+          "id": "7804",
+          "type": "ls"
+        },
+        {
+          "id": "7804",
+          "type": "rs"
+        },
+        {
+          "id": "7805",
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "misc_U_bouquet",
+      "revision": 76209,
+      "parts": [
+        {
+          "id": "7812",
+          "type": "mc"
+        },
+        {
+          "id": "7812",
+          "type": "mcl"
+        },
+        {
+          "id": "7812",
+          "type": "mcr"
+        },
+        {
+          "id": "7812",
+          "type": "mco"
+        },
+        {
+          "id": "7812",
+          "type": "mcu"
+        },
+        {
+          "id": "7813",
+          "type": "mc"
+        },
+        {
+          "id": "7814",
+          "type": "mc"
+        }
+      ]
+    },
+    {
+      "id": "acc_print_U_nft2027",
+      "revision": 76233,
+      "parts": [
+        {
+          "id": "7831",
+          "type": "cp"
+        }
+      ]
+    },
+    {
+      "id": "pet_U_boxkitty",
+      "revision": 76276,
+      "parts": [
+        {
+          "id": "7808",
+          "type": "pt"
+        },
+        {
+          "id": "7808",
+          "type": "ptl"
+        },
+        {
+          "id": "7808",
+          "type": "ptr"
+        }
+      ]
+    },
+    {
+      "id": "acc_head_U_woodearrings",
+      "revision": 76277,
+      "parts": [
+        {
+          "id": "7809",
+          "type": "he"
+        },
+        {
+          "id": "7810",
+          "type": "he"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_boxhead",
+      "revision": 76276,
+      "parts": [
+        {
+          "id": "7811",
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_saunahat",
+      "revision": 76330,
+      "parts": [
+        {
+          "id": "7846",
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "acc_head_U_tv26LoadingClip",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "90000204",
+          "type": "he"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_tv26SueterDeNavidad",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "90000202",
+          "type": "ch"
+        },
+        {
+          "id": "90000203",
+          "type": "ch"
+        },
+        {
+          "id": "90000202",
+          "type": "ls"
+        },
+        {
+          "id": "90000202",
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_PeloJei3",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "160000077",
+          "type": "hr"
+        },
+        {
+          "id": "160000078",
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_26GorraJotaro",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "150000168",
+          "type": "hr"
+        },
+        {
+          "id": "150000169",
+          "type": "hr"
+        },
+        {
+          "id": "150000170",
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_26MrFoxHair",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "110000933",
+          "type": "hr"
+        },
+        {
+          "id": "110000934",
+          "type": "hr"
+        },
+        {
+          "id": "110000935",
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "trousers_U_26PantsStreet",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "110000931",
+          "type": "lg"
+        },
+        {
+          "id": "110000932",
+          "type": "lg"
+        },
+        {
+          "id": "110000936",
+          "type": "lg"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_26Superiorstreet",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "110000928",
+          "type": "ch"
+        },
+        {
+          "id": "110000929",
+          "type": "ch"
+        },
+        {
+          "id": "110000930",
+          "type": "ch"
+        },
+        {
+          "id": "110000928",
+          "type": "ls"
+        },
+        {
+          "id": "110000928",
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_tv26toninoabitodilusso",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "260000031",
+          "type": "cc"
+        },
+        {
+          "id": "260000032",
+          "type": "cc"
+        },
+        {
+          "id": "260000033",
+          "type": "cc"
+        },
+        {
+          "id": "260000031",
+          "type": "lc"
+        },
+        {
+          "id": "260000032",
+          "type": "lc"
+        },
+        {
+          "id": "260000033",
+          "type": "lc"
+        },
+        {
+          "id": "260000031",
+          "type": "rc"
+        },
+        {
+          "id": "260000032",
+          "type": "rc"
+        },
+        {
+          "id": "260000033",
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_tv26ShangrilaTopShirt",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "260000023",
+          "type": "cc"
+        },
+        {
+          "id": "260000023",
+          "type": "lc"
+        },
+        {
+          "id": "260000023",
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_tv26ToninoShangrilaHat",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "260000027",
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "acc_waist_U_tv26ToninoShangrilaStar",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "260000028",
+          "type": "wa"
+        }
+      ]
+    },
+    {
+      "id": "acc_head_U_tv26ToninoShangrilaUnicorn",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "260000029",
+          "type": "he"
+        }
+      ]
+    },
+    {
+      "id": "trousers_U_tv26ToninoShangrilaTrousers",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "260000030",
+          "type": "lg"
         }
       ]
     }
