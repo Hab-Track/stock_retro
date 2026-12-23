@@ -1222890,7 +1222890,8 @@
         "specialtype": 1,
         "canstandon": false,
         "cansiton": false,
-        "canlayon": false
+        "canlayon": false,
+        "interactiontype": "furniture_recolorable"
       },
       {
         "id": 2000015915,
@@ -1293176,6 +1293177,102 @@
         "category": "unknown",
         "specialtype": 0,
         "interactiontype": "trophy"
+      },
+      {
+        "id": 2000018729,
+        "classname": "bloc_quarter_round",
+        "revision": 886771255,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": [
+            "#0",
+            "#0",
+            "#0"
+          ]
+        },
+        "name": "bloc_quarter_round",
+        "adurl": "",
+        "offerid": 2000018729,
+        "buyout": true,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 2000018730,
+        "classname": "bloc_quarter_round_black",
+        "revision": 886771256,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": [
+            "#0",
+            "#0",
+            "#0"
+          ]
+        },
+        "name": "bloc_quarter_round_black",
+        "adurl": "",
+        "offerid": 2000018730,
+        "buyout": true,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 2000018731,
+        "classname": "habbox_clr_bc_quartercircle",
+        "revision": 886776468,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": [
+            "#0",
+            "#0",
+            "#0"
+          ]
+        },
+        "name": "habboz_clr_bc_quartercircle",
+        "adurl": "",
+        "offerid": 2000018731,
+        "buyout": true,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "",
+        "environment": "",
+        "rare": false
       }
     ]
   },
