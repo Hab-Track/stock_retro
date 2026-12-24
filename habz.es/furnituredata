@@ -459844,7 +459844,8 @@
         "revision": 63225,
         "specialtype": 1,
         "xdim": 2,
-        "ydim": 1
+        "ydim": 1,
+        "interactiontype": "cannon"
       },
       {
         "adurl": "",
@@ -1220317,8 +1220318,7 @@
         "specialtype": 1,
         "canstandon": false,
         "cansiton": false,
-        "canlayon": false,
-        "interactiontype": "roller"
+        "canlayon": false
       },
       {
         "id": 2000015810,
