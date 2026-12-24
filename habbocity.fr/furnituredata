@@ -437233,7 +437233,7 @@
         "defaultdir": 0,
         "xdim": 0,
         "ydim": 0,
-        "name": "Fumigène Inferno",
+        "name": "Fumigène Inferno (C)",
         "description": "City",
         "offerid": 1425622283,
         "buyout": true,
@@ -437248,7 +437248,12 @@
         "canlayon": false,
         "furniline": "",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "partcolors": {
+          "color": [
+            ""
+          ]
+        }
       },
       {
         "id": 1425622284,
@@ -437283,7 +437288,7 @@
         "defaultdir": 0,
         "xdim": 0,
         "ydim": 0,
-        "name": "Trône Inferno (E)",
+        "name": "Trône Inferno (C)",
         "description": "City",
         "offerid": 1425622285,
         "buyout": true,
@@ -437313,7 +437318,7 @@
         "defaultdir": 0,
         "xdim": 0,
         "ydim": 0,
-        "name": "Oeuf Inferno",
+        "name": "Oeuf Inferno (C)",
         "description": "",
         "offerid": 1425622286,
         "buyout": true,
@@ -437328,7 +437333,12 @@
         "canlayon": false,
         "furniline": "",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "partcolors": {
+          "color": [
+            ""
+          ]
+        }
       },
       {
         "id": 1425622287,
@@ -437338,7 +437348,7 @@
         "defaultdir": 0,
         "xdim": 0,
         "ydim": 0,
-        "name": "Dé Magique Inferno (E)",
+        "name": "Dé Magique Inferno (C)",
         "description": "",
         "offerid": 1425622287,
         "buyout": true,
@@ -437368,7 +437378,7 @@
         "defaultdir": 0,
         "xdim": 0,
         "ydim": 0,
-        "name": "Colonne Inferno",
+        "name": "Colonne Inferno (C)",
         "description": "",
         "offerid": 1425622288,
         "buyout": true,
@@ -437383,7 +437393,12 @@
         "canlayon": false,
         "furniline": "",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "partcolors": {
+          "color": [
+            ""
+          ]
+        }
       },
       {
         "id": 1425622289,
@@ -437393,7 +437408,7 @@
         "defaultdir": 0,
         "xdim": 0,
         "ydim": 0,
-        "name": "Sorbetière Inferno (E)",
+        "name": "Sorbetière Inferno (C)",
         "description": "",
         "offerid": 1425622289,
         "buyout": true,
@@ -437448,7 +437463,7 @@
         "defaultdir": 0,
         "xdim": 0,
         "ydim": 0,
-        "name": "Ventilo Inferno",
+        "name": "Ventilo Inferno (C)",
         "description": "",
         "offerid": 1425622291,
         "buyout": true,
@@ -437463,7 +437478,12 @@
         "canlayon": false,
         "furniline": "",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "partcolors": {
+          "color": [
+            ""
+          ]
+        }
       },
       {
         "id": 1425622292,
@@ -1311770,7 +1311790,7 @@
         "defaultdir": 0,
         "xdim": 1,
         "ydim": 1,
-        "name": "Babar Chrysalide (UR)",
+        "name": "Hippo Chrysalide (UR)",
         "description": "",
         "offerid": 1425660894,
         "buyout": true,
@@ -1321566,7 +1321586,7 @@
         "defaultdir": 0,
         "xdim": 1,
         "ydim": 1,
-        "name": "Dragon Jadéon (C)",
+        "name": "Dragon Jadéon (E)",
         "description": "Réalisé par rip.",
         "adurl": "",
         "offerid": 1425661302,
@@ -1321798,7 +1321818,7 @@
         "defaultdir": 0,
         "xdim": 1,
         "ydim": 1,
-        "name": "Colonne Jadéon (C)",
+        "name": "Colonne Jadéon (E)",
         "description": "Réalisé par rip.",
         "adurl": "",
         "offerid": 1425661310,
@@ -1321856,7 +1321876,7 @@
         "defaultdir": 0,
         "xdim": 1,
         "ydim": 1,
-        "name": "Coussin Jadéon (C)",
+        "name": "Coussin Jadéon (E)",
         "description": "Réalisé par rip.",
         "adurl": "",
         "offerid": 1425661312,
@@ -1321914,7 +1321934,7 @@
         "defaultdir": 0,
         "xdim": 1,
         "ydim": 1,
-        "name": "Trône Jadéon (C)",
+        "name": "Trône Jadéon (E)",
         "description": "Réalisé par rip.",
         "adurl": "",
         "offerid": 1425661314,
@@ -1321943,7 +1321963,7 @@
         "defaultdir": 0,
         "xdim": 1,
         "ydim": 1,
-        "name": "Platine Jadéon (C) ",
+        "name": "Platine Jadéon (E) ",
         "description": "Réalisé par rip.",
         "adurl": "",
         "offerid": 1425661315,
@@ -1321996,7 +1322016,7 @@
         "defaultdir": 0,
         "xdim": 1,
         "ydim": 1,
-        "name": "Machine à écrire Jadéon (C)",
+        "name": "Machine à écrire Jadéon (E)",
         "description": "Réalisé par rip",
         "adurl": "",
         "offerid": 1425661317,
