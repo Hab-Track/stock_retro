@@ -632,9 +632,9 @@
     },
     {
       "id": "103",
-      "lib": "RidingSaddle2",
+      "lib": "RidingSaddle2v2",
       "type": "fx",
-      "revision": 59220
+      "revision": 20261223
     },
     {
       "id": "104",
@@ -1330,9 +1330,9 @@
     },
     {
       "id": "293",
-      "lib": "FlechitaOldSchOl",
+      "lib": "FlechitaOldSchOl_293",
       "type": "fx",
-      "revision": 61800
+      "revision": 20261223
     },
     {
       "id": "302",
@@ -1732,9 +1732,9 @@
     },
     {
       "id": "509",
-      "lib": "Trampoline360",
+      "lib": "Trampoline360_509",
       "type": "fx",
-      "revision": 90000
+      "revision": 20261223
     },
     {
       "id": "510",
@@ -1803,28 +1803,28 @@
       "revision": 62457
     },
     {
-      "id": "513",
-      "lib": "MuscleBlan",
+      "id": "1312",
+      "lib": "MuscleBlan_1312",
       "type": "fx",
-      "revision": 14022022
+      "revision": 20261223
     },
     {
-      "id": "514",
-      "lib": "MuscleNoir",
+      "id": "1313",
+      "lib": "MuscleNoir_1313",
       "type": "fx",
-      "revision": 14022022
+      "revision": 20261223
     },
     {
-      "id": "515",
-      "lib": "RidtanKyvess5",
+      "id": "1314",
+      "lib": "RidtanKyvess5_1314",
       "type": "fx",
-      "revision": 14022022
+      "revision": 20261223
     },
     {
-      "id": "517",
-      "lib": "Feteforainee",
+      "id": "1315",
+      "lib": "Feteforainee_1315",
       "type": "fx",
-      "revision": 14022022
+      "revision": 20261223
     },
     {
       "id": "522",
@@ -2002,9 +2002,9 @@
     },
     {
       "id": "569",
-      "lib": "HeroLaurens",
+      "lib": "HeroLaurens_569",
       "type": "fx",
-      "revision": 62457
+      "revision": 20261223
     },
     {
       "id": "571",
@@ -2056,9 +2056,9 @@
     },
     {
       "id": "583",
-      "lib": "UziCP",
+      "lib": "UziCP_583",
       "type": "fx",
-      "revision": 59200
+      "revision": 20261223
     },
     {
       "id": "584",
@@ -2381,12 +2381,6 @@
     {
       "id": "660",
       "lib": "EmojiIn660",
-      "type": "fx",
-      "revision": 59200
-    },
-    {
-      "id": "661",
-      "lib": "EmojiIn661",
       "type": "fx",
       "revision": 59200
     },
@@ -2806,9 +2800,9 @@
     },
     {
       "id": "1061",
-      "lib": "HoloMTGun",
+      "lib": "HoloMTGun_1061",
       "type": "fx",
-      "revision": 59200
+      "revision": 20261223
     },
     {
       "id": "1063",
@@ -4315,6 +4309,72 @@
       "lib": "hsmiletonino_quidditchcorvonero",
       "type": "fx",
       "revision": 59220
+    },
+    {
+      "id": "100",
+      "lib": "Dragon",
+      "type": "fx",
+      "revision": 20261223
+    },
+    {
+      "id": "240",
+      "lib": "ElvenGreenStaff",
+      "type": "fx",
+      "revision": 20261223
+    },
+    {
+      "id": "241",
+      "lib": "ElvenYellowStaff",
+      "type": "fx",
+      "revision": 20261223
+    },
+    {
+      "id": "242",
+      "lib": "LeavesBlown",
+      "type": "fx",
+      "revision": 20261223
+    },
+    {
+      "id": "243",
+      "lib": "Lightning",
+      "type": "fx",
+      "revision": 20261223
+    },
+    {
+      "id": "244",
+      "lib": "Mystic",
+      "type": "fx",
+      "revision": 20261223
+    },
+    {
+      "id": "245",
+      "lib": "DuckGod",
+      "type": "fx",
+      "revision": 20261223
+    },
+    {
+      "id": "248",
+      "lib": "Spin",
+      "type": "fx",
+      "revision": 20261223
+    },
+    {
+      "id": "1309",
+      "lib": "HideBody",
+      "type": "fx",
+      "revision": 20261223
+    },
+    {
+      "id": "1310",
+      "lib": "MagicalBlueOrb",
+      "type": "fx",
+      "revision": 20261223
+    },
+    {
+      "id": "1311",
+      "lib": "MagicalPinkOrb",
+      "type": "fx",
+      "revision": 20261223
     }
   ]
 }
