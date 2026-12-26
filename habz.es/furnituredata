@@ -1191109,7 +1191109,8 @@
         "canlayon": false,
         "furniline": "",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "interactiontype": "dice"
       },
       {
         "id": 2000014538,
@@ -1239809,7 +1239810,8 @@
         "canlayon": false,
         "furniline": "",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "interactiontype": "trophy"
       },
       {
         "id": 2000016724,
@@ -1293117,8 +1293119,7 @@
         "name": "Cotw St Trophy",
         "customparams": "",
         "category": "unknown",
-        "specialtype": 0,
-        "interactiontype": "trophy"
+        "specialtype": 0
       },
       {
         "excludeddynamic": false,
