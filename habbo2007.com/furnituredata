@@ -415365,7 +415365,6 @@
       "c": {
         "ink": 8,
         "blend": 70,
-        "transparent": 1,
         "zshift": [
           20
         ]
@@ -415373,21 +415372,18 @@
       "d": {
         "ink": 8,
         "blend": 70,
-        "transparent": 1,
         "zshift": [
           1020
         ]
       },
       "e": {
         "ink": 8,
-        "transparent": 1,
         "zshift": [
           30
         ]
       },
       "f": {
         "ink": 8,
-        "transparent": 1,
         "zshift": [
           1030
         ]
@@ -415395,7 +415391,6 @@
       "g": {
         "ink": 8,
         "blend": 70,
-        "transparent": 1,
         "zshift": [
           1
         ]
@@ -415403,21 +415398,18 @@
       "h": {
         "ink": 8,
         "blend": 70,
-        "transparent": 1,
         "zshift": [
           1001
         ]
       },
       "i": {
         "ink": 8,
-        "transparent": 1,
         "zshift": [
           10
         ]
       },
       "j": {
         "ink": 8,
-        "transparent": 1,
         "zshift": [
           1010
         ]
@@ -421339,12 +421331,10 @@
       },
       "b": {
         "ink": 36,
-        "blend": 10,
-        "transparent": 1
+        "blend": 10
       },
       "c": {
-        "ink": 33,
-        "transparent": 1
+        "ink": 33
       }
     },
     "country_scarecrow": {
@@ -422023,6 +422013,7 @@
         ]
       },
       "b": {
+        "blend": 80,
         "zshift": [
           -32000
         ]
@@ -422277,18 +422268,23 @@
         ]
       },
       "b": {
+        "ink": 41,
         "zshift": [
           1001
         ]
       }
     },
     "diner_table_2": {
+      "b": {
+        "ink": 41
+      },
       "c": {
         "zshift": [
           1000
         ]
       },
       "d": {
+        "ink": 41,
         "zshift": [
           1000
         ]
@@ -422299,6 +422295,7 @@
         ]
       },
       "f": {
+        "ink": 41,
         "zshift": [
           2000
         ]
@@ -422309,6 +422306,7 @@
         ]
       },
       "h": {
+        "ink": 41,
         "zshift": [
           3000
         ]
@@ -424391,7 +424389,8 @@
     },
     "glass_chair": {
       "a": {
-        "ink": 36
+        "ink": 36,
+        "blend": 80
       },
       "b": {
         "ink": 41
@@ -424411,6 +424410,7 @@
       },
       "d": {
         "ink": 36,
+        "blend": 80,
         "zshift": [
           300,
           0,
@@ -424426,12 +424426,14 @@
     "glass_shelf": {
       "a": {
         "ink": 36,
+        "blend": 80,
         "zshift": [
           600
         ]
       },
       "b": {
         "ink": 36,
+        "blend": 80,
         "zshift": [
           800
         ]
@@ -424440,6 +424442,7 @@
     "glass_sofa": {
       "a": {
         "ink": 36,
+        "blend": 80,
         "zshift": [
           100,
           0,
@@ -424469,6 +424472,7 @@
       },
       "d": {
         "ink": 36,
+        "blend": 80,
         "zshift": [
           200,
           0,
@@ -424482,6 +424486,7 @@
       },
       "e": {
         "ink": 36,
+        "blend": 80,
         "zshift": [
           850,
           0,
@@ -424508,6 +424513,7 @@
       },
       "g": {
         "ink": 36,
+        "blend": 80,
         "zshift": [
           1450,
           0,
@@ -424535,7 +424541,8 @@
     },
     "glass_stool": {
       "a": {
-        "ink": 36
+        "ink": 36,
+        "blend": 80
       },
       "b": {
         "ink": 41
@@ -424543,7 +424550,8 @@
     },
     "glass_table": {
       "a": {
-        "ink": 36
+        "ink": 36,
+        "blend": 80
       },
       "b": {
         "ink": 41
@@ -424576,31 +424584,37 @@
         ]
       },
       "f": {
+        "blend": 80,
         "zshift": [
           110
         ]
       },
       "g": {
+        "blend": 80,
         "zshift": [
           1110
         ]
       },
       "h": {
+        "blend": 80,
         "zshift": [
           2110
         ]
       },
       "i": {
+        "blend": 80,
         "zshift": [
           3110
         ]
       },
       "j": {
+        "blend": 80,
         "zshift": [
           4110
         ]
       },
       "k": {
+        "blend": 26,
         "zshift": [
           -1000
         ]
@@ -427521,11 +427535,7 @@
       }
     },
     "ktchn_dvdr": {
-      "a": {
-        "transparent": 1
-      },
       "c": {
-        "transparent": 1,
         "zshift": [
           1000
         ]
@@ -427637,7 +427647,6 @@
       "c": {
         "ink": 36,
         "blend": 16,
-        "transparent": 1,
         "zshift": [
           -37000
         ]
@@ -432308,8 +432317,7 @@
     },
     "romantique_mirrortabl": {
       "a": {
-        "ink": 36,
-        "transparent": 8
+        "ink": 36
       }
     },
     "romantique_pianochair": {
@@ -435100,7 +435108,6 @@
       "c": {
         "ink": 8,
         "blend": 70,
-        "transparent": 1,
         "zshift": [
           20
         ]
@@ -435108,21 +435115,18 @@
       "d": {
         "ink": 8,
         "blend": 70,
-        "transparent": 1,
         "zshift": [
           1020
         ]
       },
       "e": {
         "ink": 8,
-        "transparent": 1,
         "zshift": [
           30
         ]
       },
       "f": {
         "ink": 8,
-        "transparent": 1,
         "zshift": [
           1030
         ]
@@ -435130,7 +435134,6 @@
       "g": {
         "ink": 8,
         "blend": 70,
-        "transparent": 1,
         "zshift": [
           1
         ]
@@ -435138,21 +435141,18 @@
       "h": {
         "ink": 8,
         "blend": 70,
-        "transparent": 1,
         "zshift": [
           1001
         ]
       },
       "i": {
         "ink": 8,
-        "transparent": 1,
         "zshift": [
           10
         ]
       },
       "j": {
         "ink": 8,
-        "transparent": 1,
         "zshift": [
           1010
         ]
@@ -440362,12 +440362,10 @@
       },
       "b": {
         "ink": 36,
-        "blend": 10,
-        "transparent": 1
+        "blend": 10
       },
       "c": {
-        "ink": 33,
-        "transparent": 1
+        "ink": 33
       }
     },
     "s_country_scarecrow": {
@@ -440949,6 +440947,7 @@
         ]
       },
       "b": {
+        "blend": 80,
         "zshift": [
           -32000
         ]
@@ -441203,18 +441202,23 @@
         ]
       },
       "b": {
+        "ink": 41,
         "zshift": [
           1001
         ]
       }
     },
     "s_diner_table_2": {
+      "b": {
+        "ink": 41
+      },
       "c": {
         "zshift": [
           1000
         ]
       },
       "d": {
+        "ink": 41,
         "zshift": [
           1000
         ]
@@ -441225,6 +441229,7 @@
         ]
       },
       "f": {
+        "ink": 41,
         "zshift": [
           1900
         ]
@@ -441235,6 +441240,7 @@
         ]
       },
       "h": {
+        "ink": 41,
         "zshift": [
           2900
         ]
@@ -443061,7 +443067,8 @@
     },
     "s_glass_chair": {
       "a": {
-        "ink": 36
+        "ink": 36,
+        "blend": 80
       },
       "b": {
         "ink": 41
@@ -443081,6 +443088,7 @@
       },
       "d": {
         "ink": 36,
+        "blend": 80,
         "zshift": [
           300,
           0,
@@ -443096,12 +443104,14 @@
     "s_glass_shelf": {
       "a": {
         "ink": 36,
+        "blend": 80,
         "zshift": [
           600
         ]
       },
       "b": {
         "ink": 36,
+        "blend": 80,
         "zshift": [
           800
         ]
@@ -443110,6 +443120,7 @@
     "s_glass_sofa": {
       "a": {
         "ink": 36,
+        "blend": 80,
         "zshift": [
           100,
           0,
@@ -443139,6 +443150,7 @@
       },
       "d": {
         "ink": 36,
+        "blend": 80,
         "zshift": [
           200,
           0,
@@ -443152,6 +443164,7 @@
       },
       "e": {
         "ink": 36,
+        "blend": 80,
         "zshift": [
           1050,
           0,
@@ -443178,6 +443191,7 @@
       },
       "g": {
         "ink": 36,
+        "blend": 80,
         "zshift": [
           850,
           0,
@@ -443205,7 +443219,8 @@
     },
     "s_glass_stool": {
       "a": {
-        "ink": 36
+        "ink": 36,
+        "blend": 80
       },
       "b": {
         "ink": 41
@@ -443213,7 +443228,8 @@
     },
     "s_glass_table": {
       "a": {
-        "ink": 36
+        "ink": 36,
+        "blend": 80
       },
       "b": {
         "ink": 41
@@ -443246,6 +443262,7 @@
         ]
       },
       "f": {
+        "blend": 26,
         "zshift": [
           -500
         ]
@@ -446034,11 +446051,7 @@
       }
     },
     "s_ktchn_dvdr": {
-      "a": {
-        "transparent": 1
-      },
       "c": {
-        "transparent": 1,
         "zshift": [
           1000
         ]
@@ -446150,7 +446163,6 @@
       "c": {
         "ink": 36,
         "blend": 16,
-        "transparent": 1,
         "zshift": [
           -37000
         ]
@@ -451613,6 +451625,7 @@
         ]
       },
       "d": {
+        "ink": 33,
         "locshift": [
           0,
           0,
@@ -454667,7 +454680,6 @@
     "s_xm09_cocoa": {
       "b": {
         "ink": 33,
-        "transparent": 1,
         "zshift": [
           2000,
           0,
@@ -456607,6 +456619,7 @@
         ]
       },
       "d": {
+        "ink": 33,
         "locshift": [
           0,
           0,
@@ -457963,6 +457976,7 @@
         ]
       },
       "b": {
+        "ink": 41,
         "zshift": [
           1001
         ]
@@ -459841,7 +459855,6 @@
     "xm09_cocoa": {
       "b": {
         "ink": 33,
-        "transparent": 1,
         "zshift": [
           2000,
           0,
@@ -461091,11 +461104,6 @@
         ]
       }
     },
-    "ktchn_cornr": {
-      "a": {
-        "transparent": 1
-      }
-    },
     "rela_rock": {
       "a": {
         "locshift": [
@@ -461120,11 +461128,6 @@
           ],
           0
         ]
-      }
-    },
-    "s_ktchn_cornr": {
-      "a": {
-        "transparent": 1
       }
     },
     "s_rela_rock": {
