@@ -4424,22 +4424,14 @@
     },
     {
       "id": "shirt_F_bikinitopnibzz",
-      "revision": 2710109,
+      "revision": 27272727,
       "parts": [
         {
-          "id": "7726",
+          "id": "77260",
           "type": "ch"
         },
         {
-          "id": "7726",
-          "type": "ls"
-        },
-        {
-          "id": "7726",
-          "type": "rs"
-        },
-        {
-          "id": "7727",
+          "id": "77270",
           "type": "ch"
         }
       ]
@@ -9218,14 +9210,14 @@
     },
     {
       "id": "hair_M_stylefr",
-      "revision": 77777,
+      "revision": 27272727,
       "parts": [
         {
-          "id": "7777",
+          "id": "77277",
           "type": "hr"
         },
         {
-          "id": "7777",
+          "id": "77277",
           "type": "hrb"
         }
       ]
@@ -115067,6 +115059,280 @@
         {
           "id": "260000030",
           "type": "lg"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_tv26iwinterhat",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "40000127",
+          "type": "ha"
+        },
+        {
+          "id": "40000128",
+          "type": "ha"
+        },
+        {
+          "id": "40000127",
+          "type": "mcl"
+        },
+        {
+          "id": "40000128",
+          "type": "mcl"
+        },
+        {
+          "id": "40000127",
+          "type": "mcr"
+        },
+        {
+          "id": "40000128",
+          "type": "mcr"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_Gardevoir",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "160000079",
+          "type": "lc"
+        },
+        {
+          "id": "160000079",
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_tv26iwintercap",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "40000125",
+          "type": "cc"
+        },
+        {
+          "id": "40000126",
+          "type": "cc"
+        },
+        {
+          "id": "40000125",
+          "type": "lc"
+        },
+        {
+          "id": "40000126",
+          "type": "lc"
+        },
+        {
+          "id": "40000125",
+          "type": "rc"
+        },
+        {
+          "id": "40000126",
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_26California",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "110000938",
+          "type": "ch"
+        },
+        {
+          "id": "110000939",
+          "type": "ch"
+        },
+        {
+          "id": "110000940",
+          "type": "ch"
+        },
+        {
+          "id": "110000941",
+          "type": "ch"
+        },
+        {
+          "id": "110000938",
+          "type": "ls"
+        },
+        {
+          "id": "110000938",
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "trousers_U_26InferiorTracksuit",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "110000942",
+          "type": "lg"
+        },
+        {
+          "id": "110000943",
+          "type": "lg"
+        },
+        {
+          "id": "110000944",
+          "type": "lg"
+        },
+        {
+          "id": "110000945",
+          "type": "lg"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_tv26pilusonike",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "100000159",
+          "type": "ha"
+        },
+        {
+          "id": "100000160",
+          "type": "ha"
+        },
+        {
+          "id": "100000161",
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_tv26cortavientosadidasvtg",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "100000162",
+          "type": "ch"
+        },
+        {
+          "id": "100000163",
+          "type": "ch"
+        },
+        {
+          "id": "100000162",
+          "type": "ls"
+        },
+        {
+          "id": "100000163",
+          "type": "ls"
+        },
+        {
+          "id": "100000162",
+          "type": "rs"
+        },
+        {
+          "id": "100000163",
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_tv26polonikevtg",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "100000156",
+          "type": "ch"
+        },
+        {
+          "id": "100000157",
+          "type": "ch"
+        },
+        {
+          "id": "100000158",
+          "type": "ch"
+        },
+        {
+          "id": "100000156",
+          "type": "ls"
+        },
+        {
+          "id": "100000156",
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_M_gingerbreaddress",
+      "revision": 76049,
+      "parts": [
+        {
+          "id": "7727",
+          "type": "ch"
+        },
+        {
+          "id": "7727",
+          "type": "ls"
+        },
+        {
+          "id": "7727",
+          "type": "rs"
+        },
+        {
+          "id": "7728",
+          "type": "ch"
+        },
+        {
+          "id": "7729",
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_nftcandycanehair",
+      "revision": 76112,
+      "parts": [
+        {
+          "id": "7776",
+          "type": "hr"
+        },
+        {
+          "id": "7776",
+          "type": "hrb"
+        },
+        {
+          "id": "7777",
+          "type": "hr"
+        },
+        {
+          "id": "7778",
+          "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "shirt_F_gingerbreaddress",
+      "revision": 76049,
+      "parts": [
+        {
+          "id": "7724",
+          "type": "ch"
+        },
+        {
+          "id": "7724",
+          "type": "ls"
+        },
+        {
+          "id": "7724",
+          "type": "rs"
+        },
+        {
+          "id": "7725",
+          "type": "ch"
+        },
+        {
+          "id": "7726",
+          "type": "ch"
         }
       ]
     }
