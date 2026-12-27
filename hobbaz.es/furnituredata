@@ -1046461,7 +1046461,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Wired condición: Usuario no lleva objeto",
+        "name": "Condición Negativa WIRED: NO Tiene Objeto de Mano",
         "description": "Coincide si el usuario no lleva el handitem indicado",
         "adurl": "",
         "offerid": 920000094,
@@ -1046490,7 +1046490,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Wired condición: Contador No coincidente",
+        "name": "Condición Negativa WIRED: Contador NO Coincide",
         "description": "Esta condición wired permite activar efectos únicamente cuando el tiempo actual de un timer NO cumple una condición específica. El wired compara el tiempo transcurrido del timer activo en la sala con un valor definido en segundos. Cuando el timer llegue al tiempo definido, el condicionante será válido.",
         "adurl": "",
         "offerid": 920000095,
@@ -1046519,7 +1046519,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Wired condición: Altitud No coincide",
+        "name": "Condición Negativa WIRED: Altitud de Furni NO Coincide",
         "description": "Solo coincide si ambos NO tienen una misma altura",
         "adurl": "",
         "offerid": 920000096,
@@ -1046548,7 +1046548,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Wired condición: Usuario no está en la dirección",
+        "name": "Condición Negativa WIRED: Usuario NO está en esa Dirección",
         "description": "Comprueba si el usuario NO está mirando en una dirección específica",
         "adurl": "",
         "offerid": 920000097,
@@ -1046577,7 +1046577,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Wired condición: Fecha coincidente Negativo",
+        "name": "Condición Negativa WIRED: Fecha NO Coincide",
         "description": "Este wired permite activar efectos únicamente cuando la fecha actual NO cumple las condiciones configuradas. Puedes filtrar por días de la semana, día del mes (exacto o rango), meses, años y zona horaria.",
         "adurl": "",
         "offerid": 920000098,
@@ -1046606,7 +1046606,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "Wired condición: Fecha y hora Negativo",
+        "name": "Condición Negativa WIRED: NO está entre esas Fechas",
         "description": "Te permite programar un rango específico de fecha/hora para que el efecto wired funcione.",
         "adurl": "",
         "offerid": 920000099,
