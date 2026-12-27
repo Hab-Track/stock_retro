@@ -2,17 +2,46 @@
   "roomitemtypes": {
     "furnitype": [
       {
+        "id": 886668427,
+        "classname": "Habblet_marshbox",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Habblet_marshbox",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668427,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
         "id": 886668362,
         "classname": "yufex_drdoom_window",
         "revision": 0,
         "category": "unknown",
         "defaultdir": 0,
-        "xdim": 2,
-        "ydim": 1,
+        "xdim": 1,
+        "ydim": 2,
         "partcolors": {
           "color": []
         },
-        "name": "yufex_drdoom_window",
+        "name": "Janela Doomsday",
         "description": "",
         "adurl": "",
         "offerid": 886668362,
@@ -41,7 +70,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "yufex_drdoom_stairs",
+        "name": "Escada Doomsday",
         "description": "",
         "adurl": "",
         "offerid": 886668361,
@@ -70,7 +99,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "yufex_drdoom_stage_l",
+        "name": "Palco Doomsday",
         "description": "",
         "adurl": "",
         "offerid": 886668360,
@@ -99,7 +128,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "yufex_drdoom_sofa",
+        "name": "Sofá Doomsday",
         "description": "",
         "adurl": "",
         "offerid": 886668359,
@@ -128,7 +157,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "yufex_drdoom_ltd27_doomthrone",
+        "name": "Trono Doomsday",
         "description": "",
         "adurl": "",
         "offerid": 886668358,
@@ -140,7 +169,7 @@
         "customparams": "",
         "specialtype": 1,
         "canstandon": false,
-        "cansiton": false,
+        "cansiton": true,
         "canlayon": false,
         "furniline": "null",
         "environment": "",
@@ -157,7 +186,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "yufex_drdoom_gothicchair",
+        "name": "Cadeira Doomsday",
         "description": "",
         "adurl": "",
         "offerid": 886668357,
@@ -169,7 +198,7 @@
         "customparams": "",
         "specialtype": 1,
         "canstandon": false,
-        "cansiton": false,
+        "cansiton": true,
         "canlayon": false,
         "furniline": "null",
         "environment": "",
@@ -186,7 +215,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "yufex_drdoom_gate_1",
+        "name": "Portão de Metal Doomsday",
         "description": "",
         "adurl": "",
         "offerid": 886668356,
@@ -215,7 +244,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "yufex_drdoom_floor2",
+        "name": "Piso Doomsday",
         "description": "",
         "adurl": "",
         "offerid": 886668355,
@@ -226,7 +255,7 @@
         "excludeddynamic": false,
         "customparams": "",
         "specialtype": 1,
-        "canstandon": false,
+        "canstandon": true,
         "cansiton": false,
         "canlayon": false,
         "furniline": "null",
@@ -244,7 +273,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "yufex_drdoom_fence_1",
+        "name": "Cerca de Metal Doomsday",
         "description": "",
         "adurl": "",
         "offerid": 886668354,
@@ -268,12 +297,12 @@
         "revision": 0,
         "category": "unknown",
         "defaultdir": 0,
-        "xdim": 1,
-        "ydim": 2,
+        "xdim": 2,
+        "ydim": 1,
         "partcolors": {
           "color": []
         },
-        "name": "yufex_drdoom_drapes",
+        "name": "Cortina Doomsday",
         "description": "",
         "adurl": "",
         "offerid": 886668353,
@@ -302,7 +331,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "yufex_drdoom_castleturret3",
+        "name": "Topo de Torre Doomsday",
         "description": "",
         "adurl": "",
         "offerid": 886668352,
@@ -331,7 +360,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "yufex_drdoom_castleturret1",
+        "name": "Torre do Castelo Doomsday",
         "description": "",
         "adurl": "",
         "offerid": 886668351,
@@ -355,12 +384,12 @@
         "revision": 0,
         "category": "unknown",
         "defaultdir": 0,
-        "xdim": 1,
-        "ydim": 2,
+        "xdim": 2,
+        "ydim": 1,
         "partcolors": {
           "color": []
         },
-        "name": "yufex_drdoom_castledoor",
+        "name": "Portão do Castelo Doomsday",
         "description": "",
         "adurl": "",
         "offerid": 886668350,
@@ -384,12 +413,12 @@
         "revision": 0,
         "category": "unknown",
         "defaultdir": 0,
-        "xdim": 1,
-        "ydim": 2,
+        "xdim": 2,
+        "ydim": 1,
         "partcolors": {
           "color": []
         },
-        "name": "yufex_drdoom_castleblock1",
+        "name": "Muro do Castelo Doomsday",
         "description": "",
         "adurl": "",
         "offerid": 886668349,
@@ -418,7 +447,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "yufex_drdoom_candle",
+        "name": "Vela Doomsday",
         "description": "",
         "adurl": "",
         "offerid": 886668348,
@@ -442,12 +471,12 @@
         "revision": 0,
         "category": "unknown",
         "defaultdir": 0,
-        "xdim": 1,
-        "ydim": 2,
+        "xdim": 2,
+        "ydim": 1,
         "partcolors": {
           "color": []
         },
-        "name": "yufex_drdoom_banner",
+        "name": "Bandeira Doomsday",
         "description": "",
         "adurl": "",
         "offerid": 886668347,
