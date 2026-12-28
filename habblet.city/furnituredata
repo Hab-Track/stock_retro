@@ -2,6 +2,35 @@
   "roomitemtypes": {
     "furnitype": [
       {
+        "id": 886668462,
+        "classname": "Fundo_Luz_da_Lua_V",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Fundo_Luz_da_Lua_V",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668462,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
         "id": 886668428,
         "classname": "hubba_lizeng_jeongbuch",
         "revision": 0,
@@ -12,7 +41,7 @@
         "partcolors": {
           "color": []
         },
-        "name": "hubba_lizeng_jeongbuch",
+        "name": "Livro de Receitas Doces",
         "description": "",
         "adurl": "",
         "offerid": 886668428,
