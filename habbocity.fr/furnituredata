@@ -634906,7 +634906,7 @@
         "defaultdir": 0,
         "xdim": 1,
         "ydim": 1,
-        "name": "Dragon Jungle (E)",
+        "name": "Dragon Socle Jungle (E)",
         "description": "dsdsds",
         "offerid": 1425633649,
         "buyout": true,
@@ -634921,7 +634921,12 @@
         "canlayon": false,
         "furniline": "",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "partcolors": {
+          "color": [
+            ""
+          ]
+        }
       },
       {
         "id": 1425630300,
@@ -1389705,6 +1389710,30 @@
         "description": "Ce mobilier n'a pas de description.",
         "adurl": "",
         "offerid": 1425664036,
+        "buyout": true,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": true,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 0,
+        "enableCursor": false,
+        "furniline": "",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 1425660716,
+        "classname": "City_Meykun_Moon_Oeuf",
+        "revision": 500002,
+        "category": "",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "name": "Oeuf Moon",
+        "description": "Ce mobilier n'a pas de description.",
+        "adurl": "",
+        "offerid": 1425664037,
         "buyout": true,
         "rentofferid": -1,
         "rentbuyout": false,
