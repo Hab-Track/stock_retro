@@ -1372156,6 +1372156,39 @@
         "environment": "",
         "rare": false,
         "tradeable": true
+      },
+      {
+        "id": 886820125,
+        "classname": "fbi_2026_popje",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "FBI Popje",
+        "description": "Kullandıkça öpücük atar, el sallar, dans eder!",
+        "adurl": "",
+        "offerid": 900610200,
+        "buyout": true,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "bcofferid": -1,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "height": 1,
+        "furniline": null,
+        "environment": "",
+        "rare": false,
+        "tradeable": true,
+        "recyclable": false
       }
     ]
   },
