@@ -980178,6 +980178,35 @@
         "furniline": "Recan",
         "environment": "",
         "rare": false
+      },
+      {
+        "id": 116175,
+        "classname": "tv_hobba_26_sudaderaCereza",
+        "revision": 49500,
+        "category": "unknown",
+        "defaultdir": 2,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "tv_hobba_26_sudaderaCereza",
+        "description": "",
+        "adurl": "",
+        "offerid": 81566,
+        "buyout": true,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": true,
+        "excludeddynamic": false,
+        "customparams": "905412",
+        "specialtype": 23,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "megaupload",
+        "environment": "",
+        "rare": false
       }
     ]
   },
