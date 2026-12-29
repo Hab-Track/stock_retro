@@ -532609,7 +532609,7 @@
         "defaultdir": 0,
         "xdim": 0,
         "ydim": 0,
-        "name": "Oeuf de Saphir",
+        "name": "Oeuf Bleu Saphir (E)",
         "description": "De couleur Saphir evidemment!",
         "offerid": 1425626013,
         "buyout": true,
@@ -532624,7 +532624,12 @@
         "canlayon": false,
         "furniline": "",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "partcolors": {
+          "color": [
+            ""
+          ]
+        }
       },
       {
         "id": 1425626014,
@@ -532634,7 +532639,7 @@
         "defaultdir": 0,
         "xdim": 0,
         "ydim": 0,
-        "name": "Dragon Saphir",
+        "name": "Dragon Bleu Saphir (E)",
         "description": "Crache une flamme Saphir",
         "offerid": 1425626014,
         "buyout": true,
@@ -532649,7 +532654,12 @@
         "canlayon": false,
         "furniline": "",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "partcolors": {
+          "color": [
+            ""
+          ]
+        }
       },
       {
         "id": 1425626015,
@@ -532659,7 +532669,7 @@
         "defaultdir": 0,
         "xdim": 0,
         "ydim": 0,
-        "name": "Ventilo Saphir",
+        "name": "Ventilo Bleu Saphir (E)",
         "description": "Fait avec du Saphir",
         "offerid": 1425626015,
         "buyout": true,
@@ -532674,7 +532684,12 @@
         "canlayon": false,
         "furniline": "",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "partcolors": {
+          "color": [
+            ""
+          ]
+        }
       },
       {
         "id": 1425626016,
@@ -532684,7 +532699,7 @@
         "defaultdir": 0,
         "xdim": 0,
         "ydim": 0,
-        "name": "Tr ne Saphir",
+        "name": "Trône Bleu Saphir (E)",
         "description": "Fait avec du Saphir",
         "offerid": 1425626016,
         "buyout": true,
@@ -532699,7 +532714,12 @@
         "canlayon": false,
         "furniline": "",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "partcolors": {
+          "color": [
+            ""
+          ]
+        }
       },
       {
         "id": 1425626017,
@@ -532709,7 +532729,7 @@
         "defaultdir": 0,
         "xdim": 0,
         "ydim": 0,
-        "name": "Colonne Saphir",
+        "name": "Colonne Bleu Saphir (E)",
         "description": "Fait avec du Saphir",
         "offerid": 1425626017,
         "buyout": true,
@@ -532724,7 +532744,12 @@
         "canlayon": false,
         "furniline": "",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "partcolors": {
+          "color": [
+            ""
+          ]
+        }
       },
       {
         "id": 1425626018,
@@ -532734,7 +532759,7 @@
         "defaultdir": 0,
         "xdim": 0,
         "ydim": 0,
-        "name": "Coussin Saphir",
+        "name": "Coussin Bleu Saphir (E)",
         "description": "Fait avec du Saphir",
         "offerid": 1425626018,
         "buyout": true,
@@ -532749,7 +532774,12 @@
         "canlayon": false,
         "furniline": "",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "partcolors": {
+          "color": [
+            ""
+          ]
+        }
       },
       {
         "id": 1425626019,
@@ -1389734,6 +1389764,30 @@
         "description": "Ce mobilier n'a pas de description.",
         "adurl": "",
         "offerid": 1425664037,
+        "buyout": true,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": true,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 0,
+        "enableCursor": false,
+        "furniline": "",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 1425660717,
+        "classname": "City_meykun_Moon_throne",
+        "revision": 500002,
+        "category": "",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "name": "Throne moon",
+        "description": "Ce mobilier n'a pas de description.",
+        "adurl": "",
+        "offerid": 1425664038,
         "buyout": true,
         "rentofferid": -1,
         "rentbuyout": false,
