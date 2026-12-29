@@ -52782,7 +52782,7 @@
     },
     {
       "id": "hat_U_leafcrown",
-      "revision": 987462863,
+      "revision": 75443,
       "parts": [
         {
           "id": 2988,
@@ -79762,7 +79762,7 @@
     },
     {
       "id": "hair_U_clippedupdo",
-      "revision": 72387,
+      "revision": 75698,
       "parts": [
         {
           "id": 6108,
@@ -81130,7 +81130,7 @@
     },
     {
       "id": "shoes_U_nftcolorsneakers2",
-      "revision": 72816,
+      "revision": 76210,
       "parts": [
         {
           "id": 6274,
@@ -83583,6 +83583,14 @@
         {
           "id": 6735,
           "type": "ch"
+        },
+        {
+          "id": 6735,
+          "type": "ls"
+        },
+        {
+          "id": 6735,
+          "type": "rs"
         }
       ]
     },
@@ -83619,6 +83627,14 @@
         {
           "id": 6733,
           "type": "ch"
+        },
+        {
+          "id": 6733,
+          "type": "ls"
+        },
+        {
+          "id": 6733,
+          "type": "rs"
         }
       ]
     },
@@ -86426,7 +86442,7 @@
     },
     {
       "id": "face_U_goddesseyes",
-      "revision": 73756,
+      "revision": 75430,
       "parts": [
         {
           "id": 6778,
@@ -86700,7 +86716,7 @@
     },
     {
       "id": "face_U_goddesseyesslim",
-      "revision": 73857,
+      "revision": 75431,
       "parts": [
         {
           "id": 6890,
@@ -87684,7 +87700,7 @@
     },
     {
       "id": "hair_U_nftwizardshaircut",
-      "revision": 74226,
+      "revision": 74306,
       "parts": [
         {
           "id": 6997,
@@ -87697,6 +87713,10 @@
         {
           "id": 6998,
           "type": "hr"
+        },
+        {
+          "id": 6998,
+          "type": "hrb"
         }
       ]
     },
@@ -89594,7 +89614,7 @@
     },
     {
       "id": "face_U_mannequin",
-      "revision": 74624,
+      "revision": 75839,
       "parts": [
         {
           "id": 7186,
@@ -92236,7 +92256,7 @@
     },
     {
       "id": "face_U_iridescentskin1",
-      "revision": 74902,
+      "revision": 75840,
       "parts": [
         {
           "id": 7323,
@@ -92266,7 +92286,7 @@
     },
     {
       "id": "face_U_iridescentskin2",
-      "revision": 74902,
+      "revision": 75840,
       "parts": [
         {
           "id": 7324,
@@ -92962,7 +92982,7 @@
     },
     {
       "id": "pet_U_toucan",
-      "revision": 74979,
+      "revision": 75430,
       "parts": [
         {
           "id": 7221,
@@ -93326,7 +93346,7 @@
     },
     {
       "id": "shirt_F_fb26",
-      "revision": 75141,
+      "revision": 75444,
       "parts": [
         {
           "id": 7405,
@@ -130993,7 +131013,7 @@
     },
     {
       "id": "face_U_mafiascars",
-      "revision": 75297,
+      "revision": 75839,
       "parts": [
         {
           "id": 7360,
@@ -131253,7 +131273,7 @@
     },
     {
       "id": "hat_U_nftnewsboycap",
-      "revision": 75341,
+      "revision": 75641,
       "parts": [
         {
           "id": 7394,
@@ -131661,7 +131681,7 @@
     },
     {
       "id": "shirt_F_pinstripesuit",
-      "revision": 75297,
+      "revision": 75886,
       "parts": [
         {
           "id": 7376,
@@ -131959,7 +131979,7 @@
     },
     {
       "id": "shirt_M_pinstripesuit",
-      "revision": 75297,
+      "revision": 75886,
       "parts": [
         {
           "id": 2700000013,
@@ -136897,7 +136917,7 @@
     },
     {
       "id": "acc_face_U_nftstrawmouth",
-      "revision": 12624,
+      "revision": 75550,
       "parts": [
         {
           "id": "7534",
@@ -138859,7 +138879,7 @@
     },
     {
       "id": "hat_U_nftwesternhat",
-      "revision": 12626,
+      "revision": 75709,
       "parts": [
         {
           "id": "7526",
@@ -139528,7 +139548,7 @@
     },
     {
       "id": "jacket_U_tasselvest",
-      "revision": 12623,
+      "revision": 75526,
       "parts": [
         {
           "id": "7511",
@@ -139572,69 +139592,69 @@
     },
     {
       "id": "misc_U_glowingfireflies",
-      "revision": 12622,
+      "revision": 75490,
       "parts": [
         {
-          "id": "7542",
-          "type": "cc"
+          "id": 7542,
+          "type": "mc"
         },
         {
-          "id": "7542",
-          "type": "lc"
+          "id": 7543,
+          "type": "mc"
         },
         {
-          "id": "7542",
-          "type": "rc"
+          "id": 7542,
+          "type": "mcl"
         },
         {
-          "id": "7543",
-          "type": "cc"
+          "id": 7542,
+          "type": "mcr"
         },
         {
-          "id": "7543",
-          "type": "rc"
+          "id": 7543,
+          "type": "mcr"
         }
       ]
     },
     {
       "id": "misc_U_lambplush",
-      "revision": 12666,
+      "revision": 75518,
       "parts": [
         {
-          "id": "7539",
-          "type": "cc"
+          "id": 7539,
+          "type": "mc"
         },
         {
-          "id": "7539",
-          "type": "lc"
+          "id": 7540,
+          "type": "mc"
         },
         {
-          "id": "7539",
-          "type": "rc"
+          "id": 7541,
+          "type": "mc"
         },
         {
-          "id": "7540",
-          "type": "cc"
+          "id": 7539,
+          "type": "mcl"
         },
         {
-          "id": "7541",
-          "type": "cc"
+          "id": 7540,
+          "type": "mcl"
         },
         {
-          "id": "7540",
-          "type": "lc"
+          "id": 7541,
+          "type": "mcl"
         },
         {
-          "id": "7540",
-          "type": "rc"
+          "id": 7539,
+          "type": "mcr"
         },
         {
-          "id": "7541",
-          "type": "lc"
+          "id": 7540,
+          "type": "mcr"
         },
         {
-          "id": "7541",
-          "type": "rc"
+          "id": 7541,
+          "type": "mcr"
         }
       ]
     },
@@ -141250,7 +141270,7 @@
     },
     {
       "id": "misc_U_wand",
-      "revision": 75639,
+      "revision": 75722,
       "parts": [
         {
           "id": "7610",
@@ -149836,7 +149856,7 @@
     },
     {
       "id": "face_U_bloodbath",
-      "revision": 75778,
+      "revision": 75840,
       "parts": [
         {
           "id": "7612",
@@ -149882,7 +149902,7 @@
     },
     {
       "id": "face_U_bloodbath2",
-      "revision": 75778,
+      "revision": 75840,
       "parts": [
         {
           "id": "7615",
@@ -150170,7 +150190,7 @@
     },
     {
       "id": "misc_U_survivalsword",
-      "revision": 75782,
+      "revision": 76274,
       "parts": [
         {
           "id": "7689",
@@ -150212,7 +150232,7 @@
     },
     {
       "id": "misc_U_tomahawk",
-      "revision": 75799,
+      "revision": 75825,
       "parts": [
         {
           "id": "7623",
@@ -150944,42 +150964,42 @@
     },
     {
       "id": "misc_U_nftcottoncandy",
-      "revision": 75841,
+      "revision": 76025,
       "parts": [
         {
-          "id": "0",
+          "id": 7659,
           "type": "mc"
         },
         {
-          "id": "0",
+          "id": 7660,
+          "type": "mc"
+        },
+        {
+          "id": 7661,
+          "type": "mc"
+        },
+        {
+          "id": 7659,
           "type": "mcl"
         },
         {
-          "id": "0",
+          "id": 7660,
+          "type": "mcl"
+        },
+        {
+          "id": 7661,
+          "type": "mcl"
+        },
+        {
+          "id": 7659,
           "type": "mcr"
         },
         {
-          "id": "1",
-          "type": "mc"
-        },
-        {
-          "id": "2",
-          "type": "mc"
-        },
-        {
-          "id": "1",
-          "type": "mcl"
-        },
-        {
-          "id": "2",
-          "type": "mcl"
-        },
-        {
-          "id": "1",
+          "id": 7660,
           "type": "mcr"
         },
         {
-          "id": "2",
+          "id": 7661,
           "type": "mcr"
         }
       ]
@@ -154198,7 +154218,7 @@
     },
     {
       "id": "hat_U_nft26polarbearhat",
-      "revision": 76110,
+      "revision": 76144,
       "parts": [
         {
           "id": 7761,
@@ -158659,6 +158679,280 @@
         {
           "id": "260000030",
           "type": "lg"
+        }
+      ]
+    },
+    {
+      "id": "acc_chest_U_gingerbreadbackpack_h26",
+      "revision": 76098,
+      "parts": [
+        {
+          "id": 2700001300,
+          "type": "ca"
+        },
+        {
+          "id": 2700001301,
+          "type": "ca"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_tv26iwinterhat",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "40000127",
+          "type": "ha"
+        },
+        {
+          "id": "40000128",
+          "type": "ha"
+        },
+        {
+          "id": "40000127",
+          "type": "mcl"
+        },
+        {
+          "id": "40000128",
+          "type": "mcl"
+        },
+        {
+          "id": "40000127",
+          "type": "mcr"
+        },
+        {
+          "id": "40000128",
+          "type": "mcr"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_Gardevoir",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "160000079",
+          "type": "lc"
+        },
+        {
+          "id": "160000079",
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_tv26iwintercap",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "40000125",
+          "type": "cc"
+        },
+        {
+          "id": "40000126",
+          "type": "cc"
+        },
+        {
+          "id": "40000125",
+          "type": "lc"
+        },
+        {
+          "id": "40000126",
+          "type": "lc"
+        },
+        {
+          "id": "40000125",
+          "type": "rc"
+        },
+        {
+          "id": "40000126",
+          "type": "rc"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_26California",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "110000938",
+          "type": "ch"
+        },
+        {
+          "id": "110000939",
+          "type": "ch"
+        },
+        {
+          "id": "110000940",
+          "type": "ch"
+        },
+        {
+          "id": "110000941",
+          "type": "ch"
+        },
+        {
+          "id": "110000938",
+          "type": "ls"
+        },
+        {
+          "id": "110000938",
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "trousers_U_26InferiorTracksuit",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "110000942",
+          "type": "lg"
+        },
+        {
+          "id": "110000943",
+          "type": "lg"
+        },
+        {
+          "id": "110000944",
+          "type": "lg"
+        },
+        {
+          "id": "110000945",
+          "type": "lg"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_tv26pilusonike",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "100000159",
+          "type": "ha"
+        },
+        {
+          "id": "100000160",
+          "type": "ha"
+        },
+        {
+          "id": "100000161",
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_tv26cortavientosadidasvtg",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "100000162",
+          "type": "ch"
+        },
+        {
+          "id": "100000163",
+          "type": "ch"
+        },
+        {
+          "id": "100000162",
+          "type": "ls"
+        },
+        {
+          "id": "100000163",
+          "type": "ls"
+        },
+        {
+          "id": "100000162",
+          "type": "rs"
+        },
+        {
+          "id": "100000163",
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_tv26polonikevtg",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "100000156",
+          "type": "ch"
+        },
+        {
+          "id": "100000157",
+          "type": "ch"
+        },
+        {
+          "id": "100000158",
+          "type": "ch"
+        },
+        {
+          "id": "100000156",
+          "type": "ls"
+        },
+        {
+          "id": "100000156",
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_tv26sudaderaCereza",
+      "revision": 27272728,
+      "parts": [
+        {
+          "id": "900000000",
+          "type": "ch"
+        },
+        {
+          "id": "900000001",
+          "type": "ch"
+        },
+        {
+          "id": "900000000",
+          "type": "ls"
+        },
+        {
+          "id": "900000001",
+          "type": "ls"
+        },
+        {
+          "id": "900000000",
+          "type": "rs"
+        },
+        {
+          "id": "900000001",
+          "type": "rs"
+        }
+      ]
+    },
+    {
+      "id": "shirt_U_26CaliforniaAmanerada",
+      "revision": 27272727,
+      "parts": [
+        {
+          "id": "110000945",
+          "type": "ch"
+        },
+        {
+          "id": "110000946",
+          "type": "ch"
+        },
+        {
+          "id": "110000947",
+          "type": "ch"
+        },
+        {
+          "id": "110000948",
+          "type": "ch"
+        },
+        {
+          "id": "110000945",
+          "type": "ls"
+        },
+        {
+          "id": "110000945",
+          "type": "rs"
         }
       ]
     }
