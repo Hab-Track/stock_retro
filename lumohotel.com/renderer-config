@@ -588,5 +588,12 @@
   "wired.context_menu.enabled": true,
   "wired.ui.enabled": true,
   "wired.cinematic.enabled": true,
-  "trax.composer.enabled": true
+  "trax.composer.enabled": true,
+  "shop.front.url": "${gamedata.url}/shop-front.json",
+  "shop.front.pages": [
+    976,
+    994900006,
+    218
+  ],
+  "shop.pages.url": "${gamedata.url}/shop-pages.json"
 }
