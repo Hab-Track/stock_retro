@@ -2,6 +2,211 @@
   "roomitemtypes": {
     "furnitype": [
       {
+        "id": 886668577,
+        "classname": "Borda_diagonal_2_gold",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Borda_diagonal_2_gold",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668577,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668576,
+        "classname": "Lordh_new_years_eve_table_2x4",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 2,
+        "ydim": 4,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Mesa de Ano Novo",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668576,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668575,
+        "classname": "Mini_border_gold",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Mini_border_gold",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668575,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668574,
+        "classname": "Lordh_new_years_eve_table_2x3",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 2,
+        "ydim": 3,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Mesa de Ano Novo",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668574,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668573,
+        "classname": "Lordh_new_years_eve_table_2x2",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 2,
+        "ydim": 2,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Mesa Clássica de Ano Novo",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668573,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668572,
+        "classname": "habblet_retrospectiva_26",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Retrospectiva Habblet 2026",
+        "description": "Veja suas conquistas e feitos!",
+        "adurl": "",
+        "offerid": 886668572,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 886668571,
+        "classname": "hubba_wice_sternklarplanet*0",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": [
+            "ffffff"
+          ]
+        },
+        "name": "hubba_wice_sternklarplanet*0",
+        "description": "",
+        "adurl": "",
+        "offerid": 886668571,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "null",
+        "environment": "",
+        "rare": false
+      },
+      {
         "id": 886668462,
         "classname": "Fundo_Luz_da_Lua_V",
         "revision": 0,
@@ -1723,8 +1928,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet26_pingu_03",
-        "description": "",
+        "name": "Pinguim Jardineiro",
+        "description": "Natal Doce Diversão - Dez/2026",
         "adurl": "",
         "offerid": 886668020,
         "buyout": false,
@@ -1839,8 +2044,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet26_pingu_02",
-        "description": "",
+        "name": "Pinguim de Verão",
+        "description": "Natal Doce Diversão - Dez/2026",
         "adurl": "",
         "offerid": 886667931,
         "buyout": false,
@@ -1868,8 +2073,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "Habblet26_pingu_01",
-        "description": "",
+        "name": "Pinguim Sonolento",
+        "description": "Natal Doce Diversão - Dez/2026",
         "adurl": "",
         "offerid": 886667930,
         "buyout": false,
@@ -1897,8 +2102,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "tv_hobba_26_PeluchePingu",
-        "description": "",
+        "name": "Pinguim Clássico",
+        "description": "Natal Doce Diversão - Dez/2026",
         "adurl": "",
         "offerid": 886667925,
         "buyout": false,
@@ -1926,8 +2131,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "tv_hobba_26_PinguAdministrador",
-        "description": "",
+        "name": "Pinguim Administrador",
+        "description": "Natal Doce Diversão - Dez/2026",
         "adurl": "",
         "offerid": 886667924,
         "buyout": false,
@@ -1955,8 +2160,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "tv_hobba_26_PinguConstructor",
-        "description": "",
+        "name": "Pinguim Construtor",
+        "description": "Natal Doce Diversão - Dez/2026",
         "adurl": "",
         "offerid": 886667923,
         "buyout": false,
@@ -1984,8 +2189,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "tv_hobba_26_PinguDisenador",
-        "description": "",
+        "name": "Pinguim Artista",
+        "description": "Natal Doce Diversão - Dez/2026",
         "adurl": "",
         "offerid": 886667922,
         "buyout": false,
@@ -2013,8 +2218,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "tv_hobba_26_PinguEventero",
-        "description": "",
+        "name": "Pinguim Gamer",
+        "description": "Natal Doce Diversão - Dez/2026",
         "adurl": "",
         "offerid": 886667921,
         "buyout": false,
@@ -2042,8 +2247,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "tv_hobba_26_PinguNavidena",
-        "description": "",
+        "name": "Pinguim Doce Encanto",
+        "description": "Natal Doce Diversão - Dez/2026",
         "adurl": "",
         "offerid": 886667920,
         "buyout": false,
@@ -2071,8 +2276,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "tv_hobba_26_PinguNavideno",
-        "description": "",
+        "name": "Pinguim Doce Diversão",
+        "description": "Natal Doce Diversão - Dez/2026",
         "adurl": "",
         "offerid": 886667919,
         "buyout": false,
@@ -2100,8 +2305,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "tv_hobba_26_PinguReno",
-        "description": "",
+        "name": "Pinguim Rudolph",
+        "description": "Natal Doce Diversão - Dez/2026",
         "adurl": "",
         "offerid": 886667918,
         "buyout": false,
@@ -2129,8 +2334,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "tv_hobba_26_PinguReportero",
-        "description": "",
+        "name": "Pinguim Réporter",
+        "description": "Natal Doce Diversão - Dez/2026",
         "adurl": "",
         "offerid": 886667917,
         "buyout": false,
@@ -2158,8 +2363,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "tv_hobba_26_PinguTecnico",
-        "description": "",
+        "name": "Pinguim Técnico",
+        "description": "Natal Doce Diversão - Dez/2026",
         "adurl": "",
         "offerid": 886667916,
         "buyout": false,
@@ -7071,7 +7276,7 @@
         "customparams": "",
         "specialtype": 1,
         "canstandon": false,
-        "cansiton": false,
+        "cansiton": true,
         "canlayon": false,
         "furniline": "null",
         "environment": "",
@@ -19825,8 +20030,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "nft_h26_santa3000figure",
-        "description": "",
+        "name": "Bonequinho Santa Claus LTD",
+        "description": "Edição Limitada - Dezembro/2026",
         "adurl": "",
         "offerid": 886666449,
         "buyout": false,
@@ -19854,8 +20059,8 @@
         "partcolors": {
           "color": []
         },
-        "name": "nft_h26_nutcrackerfrank",
-        "description": "",
+        "name": "Raro Frank Quebra-Nozes",
+        "description": "Natal Emblemágico 2026.",
         "adurl": "",
         "offerid": 886666448,
         "buyout": false,
@@ -35497,7 +35702,7 @@
         "customparams": "",
         "specialtype": 1,
         "canstandon": true,
-        "cansiton": true,
+        "cansiton": false,
         "canlayon": false,
         "furniline": "null",
         "environment": "",
