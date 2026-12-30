@@ -1327141,7 +1327141,7 @@
         "defaultdir": 0,
         "xdim": 1,
         "ydim": 1,
-        "name": "Platine Cell DBZ (E)",
+        "name": "Platine Cell (E)",
         "description": "Réalisé par rip",
         "adurl": "",
         "offerid": 1425661507,
@@ -1349112,8 +1349112,8 @@
         "defaultdir": 0,
         "xdim": 1,
         "ydim": 1,
-        "name": "Box Pain d'Épices",
-        "description": "Ce mobilier n'a pas de description.",
+        "name": "\\\\[E5\\\\] CityBox Gingerbread",
+        "description": "Cette box contient un lot aléatoire lié à l’économie. Elle permet de débloquer des récompenses parfois exclusives et très difficiles à obtenir.",
         "adurl": "",
         "offerid": 1425662409,
         "buyout": true,
@@ -1349126,7 +1349126,12 @@
         "enableCursor": false,
         "furniline": "",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "partcolors": {
+          "color": [
+            ""
+          ]
+        }
       },
       {
         "id": 1425659089,
@@ -1389856,8 +1389861,8 @@
         "defaultdir": 0,
         "xdim": 1,
         "ydim": 1,
-        "name": "Box One Piece",
-        "description": "Ce mobilier n'a pas de description.",
+        "name": "\\\\[E6\\\\] CityBox One Piece",
+        "description": "Cette box contient un lot aléatoire lié à l’économie. Elle permet de débloquer des récompenses parfois exclusives et très difficiles à obtenir.",
         "adurl": "",
         "offerid": 1425664040,
         "buyout": true,
@@ -1389870,7 +1389875,12 @@
         "enableCursor": false,
         "furniline": "",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "partcolors": {
+          "color": [
+            ""
+          ]
+        }
       },
       {
         "id": 1425660720,
@@ -1389904,8 +1389914,8 @@
         "defaultdir": 0,
         "xdim": 1,
         "ydim": 1,
-        "name": "Dragon kaido",
-        "description": "Ce mobilier n'a pas de description.",
+        "name": "Dragon Mythique Kaido (MY)",
+        "description": "L'un des dragons mythiques de la légende. Une créature unique dont il n'existe qu'un seul exemplaire sur tout l'hôtel.",
         "adurl": "",
         "offerid": 1425664042,
         "buyout": true,
@@ -1389918,7 +1389928,12 @@
         "enableCursor": false,
         "furniline": "",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "partcolors": {
+          "color": [
+            ""
+          ]
+        }
       },
       {
         "id": 1425660722,
@@ -1389952,8 +1389967,8 @@
         "defaultdir": 0,
         "xdim": 1,
         "ydim": 1,
-        "name": "Dragon Dracule Mihawk",
-        "description": "Ce mobilier n'a pas de description.",
+        "name": "Dragon Dracule Mihawk (MR)",
+        "description": "Dépasse cette lame, dépasse-moi, Roronoa Zoro !",
         "adurl": "",
         "offerid": 1425664044,
         "buyout": true,
@@ -1389966,7 +1389981,41 @@
         "enableCursor": false,
         "furniline": "",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "partcolors": {
+          "color": [
+            ""
+          ]
+        }
+      },
+      {
+        "id": 1425660724,
+        "classname": "City_OnePiece_BigMom",
+        "revision": 500002,
+        "category": "",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "name": "Dragon Big Mom (LR)",
+        "description": "L'imperatrice Linlin...",
+        "adurl": "",
+        "offerid": 1425664045,
+        "buyout": true,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": true,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 0,
+        "enableCursor": false,
+        "furniline": "",
+        "environment": "",
+        "rare": false,
+        "partcolors": {
+          "color": [
+            ""
+          ]
+        }
       }
     ],
     "wallitemtype": [
