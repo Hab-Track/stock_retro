@@ -705162,6 +705162,33 @@
         "ydim": 1,
         "offerid": 2000460448,
         "description": ""
+      },
+      {
+        "id": 2000460449,
+        "classname": "statue_caprisun",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Statue Caprisun",
+        "description": "",
+        "adurl": "",
+        "offerid": 2000460449,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "rare": false,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false
       }
     ]
   },
