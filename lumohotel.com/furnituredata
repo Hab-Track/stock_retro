@@ -704960,6 +704960,208 @@
         "canstandon": false,
         "cansiton": false,
         "canlayon": false
+      },
+      {
+        "id": 2000460426,
+        "classname": "lumo_mimic_chibi",
+        "name": "Mimic Chibi",
+        "xdim": 1,
+        "ydim": 1,
+        "offerid": 2000460426
+      },
+      {
+        "id": 2000460427,
+        "classname": "lumo_mimic_mirror",
+        "name": "Mimic Mirror",
+        "xdim": 2,
+        "ydim": 1,
+        "offerid": 2000460427
+      },
+      {
+        "id": 2000460428,
+        "classname": "lumo_mimic_stand4",
+        "name": "Mimic Stand (4)",
+        "xdim": 3,
+        "ydim": 1,
+        "offerid": 2000460428
+      },
+      {
+        "id": 2000460429,
+        "classname": "lumo_mimic_stand6",
+        "name": "Mimic Stand (6)",
+        "xdim": 4,
+        "ydim": 1,
+        "offerid": 2000460429
+      },
+      {
+        "id": 2000460430,
+        "classname": "lumo_mimic_stand9",
+        "name": "Mimic Stand (9)",
+        "xdim": 4,
+        "ydim": 1,
+        "offerid": 2000460430
+      },
+      {
+        "id": 2000460431,
+        "classname": "lumo_spirit_eternal",
+        "name": "The Eternal",
+        "xdim": 1,
+        "ydim": 1,
+        "offerid": 2000460431,
+        "description": ""
+      },
+      {
+        "id": 2000460432,
+        "classname": "lumo_spirit_wisp",
+        "name": "Wisp",
+        "xdim": 1,
+        "ydim": 1,
+        "offerid": 2000460432,
+        "description": ""
+      },
+      {
+        "id": 2000460433,
+        "classname": "lumo_spirit_night",
+        "name": "Night",
+        "xdim": 1,
+        "ydim": 1,
+        "offerid": 2000460433,
+        "description": ""
+      },
+      {
+        "id": 2000460434,
+        "classname": "lumo_spirit_sprout",
+        "name": "Sprout",
+        "xdim": 1,
+        "ydim": 1,
+        "offerid": 2000460434,
+        "description": ""
+      },
+      {
+        "id": 2000460435,
+        "classname": "lumo_spirit_ember",
+        "name": "Ember",
+        "xdim": 1,
+        "ydim": 1,
+        "offerid": 2000460435,
+        "description": ""
+      },
+      {
+        "id": 2000460436,
+        "classname": "lumo_spirit_tide",
+        "name": "Tide",
+        "xdim": 1,
+        "ydim": 1,
+        "offerid": 2000460436,
+        "description": ""
+      },
+      {
+        "id": 2000460437,
+        "classname": "lumo_spirit_storm",
+        "name": "Storm",
+        "xdim": 1,
+        "ydim": 1,
+        "offerid": 2000460437,
+        "description": ""
+      },
+      {
+        "id": 2000460438,
+        "classname": "lumo_spirit_shroom",
+        "name": "Shroom",
+        "xdim": 1,
+        "ydim": 1,
+        "offerid": 2000460438,
+        "description": ""
+      },
+      {
+        "id": 2000460439,
+        "classname": "lumo_spirit_honey",
+        "name": "Honey",
+        "xdim": 1,
+        "ydim": 1,
+        "offerid": 2000460439,
+        "description": ""
+      },
+      {
+        "id": 2000460440,
+        "classname": "lumo_spirit_bubblegum",
+        "name": "Bubblegum",
+        "xdim": 1,
+        "ydim": 1,
+        "offerid": 2000460440,
+        "description": ""
+      },
+      {
+        "id": 2000460441,
+        "classname": "lumo_spirit_blueflame",
+        "name": "Blue Flame",
+        "xdim": 1,
+        "ydim": 1,
+        "offerid": 2000460441,
+        "description": ""
+      },
+      {
+        "id": 2000460442,
+        "classname": "lumo_spirit_grape",
+        "name": "Grape",
+        "xdim": 1,
+        "ydim": 1,
+        "offerid": 2000460442,
+        "description": ""
+      },
+      {
+        "id": 2000460443,
+        "classname": "lumo_spirit_lagoon",
+        "name": "Lagoon",
+        "xdim": 1,
+        "ydim": 1,
+        "offerid": 2000460443,
+        "description": ""
+      },
+      {
+        "id": 2000460444,
+        "classname": "lumo_spirit_cherry",
+        "name": "Cherry",
+        "xdim": 1,
+        "ydim": 1,
+        "offerid": 2000460444,
+        "description": ""
+      },
+      {
+        "id": 2000460445,
+        "classname": "lumo_spirit_sunset",
+        "name": "Sunset",
+        "xdim": 1,
+        "ydim": 1,
+        "offerid": 2000460445,
+        "description": ""
+      },
+      {
+        "id": 2000460446,
+        "classname": "lumo_spirit_aurora",
+        "name": "Aurora",
+        "xdim": 1,
+        "ydim": 1,
+        "offerid": 2000460446,
+        "description": ""
+      },
+      {
+        "id": 2000460447,
+        "classname": "lumo_spirit_crystal",
+        "name": "Crystal",
+        "xdim": 1,
+        "ydim": 1,
+        "offerid": 2000460447,
+        "description": ""
+      },
+      {
+        "id": 2000460448,
+        "classname": "lumo_spirit_gold",
+        "name": "Gold",
+        "xdim": 1,
+        "ydim": 1,
+        "offerid": 2000460448,
+        "description": ""
       }
     ]
   },
