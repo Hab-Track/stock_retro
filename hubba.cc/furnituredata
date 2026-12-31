@@ -927939,6 +927939,35 @@
         "furniline": "custom",
         "environment": "",
         "rare": false
+      },
+      {
+        "id": 1000022800,
+        "classname": "custom_hubba_jojo_27atm",
+        "revision": 0,
+        "category": "",
+        "defaultdir": 2,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "2027 Neujahrs-Automat",
+        "description": "Versorgt dich mit Party-Supply!",
+        "adurl": "",
+        "offerid": 1000025712,
+        "buyout": true,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "custom",
+        "environment": "",
+        "rare": false
       }
     ]
   },
@@ -951433,8 +951462,8 @@
         "classname": "year2027",
         "revision": 0,
         "category": "wall_decoration",
-        "name": "year2027 name",
-        "description": "year2027 desc",
+        "name": "2027 Countdown",
+        "description": "Frohes Neues!",
         "adurl": "",
         "offerid": 1000022608,
         "buyout": true,
