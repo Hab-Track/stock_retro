@@ -1389838,7 +1389838,7 @@
         "xdim": 1,
         "ydim": 1,
         "name": "Throne moon",
-        "description": "Ce mobilier n'a pas de description.",
+        "description": "Réalisé par Meykun.",
         "adurl": "",
         "offerid": 1425664039,
         "buyout": true,
@@ -1389851,7 +1389851,12 @@
         "enableCursor": false,
         "furniline": "",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "partcolors": {
+          "color": [
+            ""
+          ]
+        }
       },
       {
         "id": 1425660719,
@@ -1389891,7 +1389896,7 @@
         "xdim": 1,
         "ydim": 1,
         "name": "Colonne Moon",
-        "description": "Ce mobilier n'a pas de description.",
+        "description": "Réalisé par Meykun.",
         "adurl": "",
         "offerid": 1425664041,
         "buyout": true,
@@ -1389904,7 +1389909,12 @@
         "enableCursor": false,
         "furniline": "",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "partcolors": {
+          "color": [
+            ""
+          ]
+        }
       },
       {
         "id": 1425660721,
@@ -1389944,7 +1389954,7 @@
         "xdim": 1,
         "ydim": 1,
         "name": "Dés Moon",
-        "description": "Ce mobilier n'a pas de description.",
+        "description": "Réalisé par Meykun.",
         "adurl": "",
         "offerid": 1425664043,
         "buyout": true,
@@ -1389957,7 +1389967,12 @@
         "enableCursor": false,
         "furniline": "",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "partcolors": {
+          "color": [
+            ""
+          ]
+        }
       },
       {
         "id": 1425660723,
@@ -1390016,6 +1390031,30 @@
             ""
           ]
         }
+      },
+      {
+        "id": 1425660725,
+        "classname": "City_meykun_Moon_drag",
+        "revision": 500002,
+        "category": "",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "name": "Dragon moon",
+        "description": "Réalisé par Meykun.",
+        "adurl": "",
+        "offerid": 1425664046,
+        "buyout": true,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": true,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 0,
+        "enableCursor": false,
+        "furniline": "",
+        "environment": "",
+        "rare": false
       }
     ],
     "wallitemtype": [
