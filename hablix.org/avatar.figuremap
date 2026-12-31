@@ -48974,7 +48974,7 @@
     },
     {
       "id": "hh_human_item",
-      "revision": 76072,
+      "revision": 76341,
       "parts": [
         {
           "id": 0,
@@ -50126,6 +50126,10 @@
         },
         {
           "id": 315,
+          "type": "ri"
+        },
+        {
+          "id": 316,
           "type": "ri"
         },
         {
@@ -52943,6 +52947,44 @@
         {
           "id": 50103,
           "type": "hr"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_Bangs",
+      "revision": 1794823788,
+      "parts": [
+        {
+          "id": 2334223,
+          "type": "ha"
+        }
+      ]
+    },
+    {
+      "id": "hair_U_SeaBabyHair",
+      "revision": 1794823784,
+      "parts": [
+        {
+          "id": 1337621,
+          "type": "hr"
+        },
+        {
+          "id": 1337622,
+          "type": "hr"
+        },
+        {
+          "id": 1337623,
+          "type": "hrb"
+        }
+      ]
+    },
+    {
+      "id": "hat_U_saunahat",
+      "revision": 76330,
+      "parts": [
+        {
+          "id": 7846,
+          "type": "ha"
         }
       ]
     }
