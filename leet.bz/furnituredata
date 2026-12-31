@@ -1376701,6 +1376701,38 @@
         "rare": false,
         "tradeable": true,
         "recyclable": false
+      },
+      {
+        "id": 886820271,
+        "classname": "Discord_HabTab_ny_tower2027",
+        "revision": 0,
+        "category": "unknown",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Leet 2027",
+        "description": "2027 Özel Sürüm LTD",
+        "adurl": null,
+        "offerid": 900610346,
+        "buyout": true,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "bcofferid": -1,
+        "customparams": null,
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": null,
+        "environment": "",
+        "rare": false,
+        "tradeable": false,
+        "recyclable": false
       }
     ]
   },
