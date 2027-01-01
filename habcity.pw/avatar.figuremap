@@ -52515,6 +52515,60 @@
           "type": "ca"
         }
       ]
+    },
+    {
+      "id": "shirt_U_tshirdsleevedd",
+      "revision": 1,
+      "parts": [
+        {
+          "id": 807882,
+          "type": "ls"
+        },
+        {
+          "id": 807882,
+          "type": "rs"
+        },
+        {
+          "id": 807883,
+          "type": "ls"
+        },
+        {
+          "id": 807883,
+          "type": "rs"
+        },
+        {
+          "id": 807887,
+          "type": "ch"
+        },
+        {
+          "id": 807888,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "shirt_F_PrinkFriday2Tour",
+      "revision": 1,
+      "parts": [
+        {
+          "id": 12131313,
+          "type": "ch"
+        }
+      ]
+    },
+    {
+      "id": "jacket_U_tv26PetMelody",
+      "revision": 1,
+      "parts": [
+        {
+          "id": 80000253,
+          "type": "lc"
+        },
+        {
+          "id": 80000253,
+          "type": "rc"
+        }
+      ]
     }
   ]
 }
