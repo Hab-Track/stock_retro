@@ -1,0 +1,678 @@
+﻿{
+  "socket.url": "wss://limbbo.com/ws",
+  "api.url": "https://limbbo.com",
+  "crypto.ws.enabled": false,
+  "crypto.ws.signing.enabled": false,
+  "crypto.ws.signing.public_key": "",
+  "asset.url": "https://limbbo.com/hotel-files/assets",
+  "image.library.url": "https://limbbo.com/hotel-files/c_images/",
+  "hof.furni.url": "https://limbbo.com/hotel-files/c_images/hof_furni",
+  "images.url": "https://limbbo.com/hotel-files/images",
+  "gamedata.url": "https://limbbo.com/hotel-files/gamedata",
+  "sounds.url": "${asset.url}/sounds/%sample%.mp3",
+  "soundboard.asset.url": "${asset.url}/sounds/soundboard/%file%",
+  "soundboard.manifest.url": "${gamedata.url}/SoundData.json?t=%timestamp%",
+  "external.texts.url": [
+    "${gamedata.url}/ExternalTexts.json?t=%timestamp%",
+    "${gamedata.url}/UITexts.jsonc?t=%timestamp%",
+    "${gamedata.url}/hotel-texts.json?t=%timestamp%",
+    "${gamedata.url}/wired-texts.json?t=%timestamp%",
+    "${gamedata.url}/introduction-task-texts.json?t=%timestamp%",
+    "/client/configuration/UITexts_es-7b39980dc907.json"
+  ],
+  "base.locale": "es",
+  "external.samples.url": "${hof.furni.url}/mp3/sound_machine_sample_%sample%.mp3",
+  "furnidata.url": "https://limbbo.com/api/gamedata/furnidata",
+  "productdata.url": "${gamedata.url}/ProductData.json?t=%timestamp%",
+  "avatar.actions.url": "${gamedata.url}/HabboAvatarActions.json?t=%timestamp%",
+  "avatar.figuredata.url": "${gamedata.url}/FigureData.json?t=%timestamp%",
+  "avatar.figuremap.url": "${gamedata.url}/FigureMap.json?t=%timestamp%",
+  "avatar.effectmap.url": "${gamedata.url}/EffectMap.json?t=%timestamp%",
+  "avatar.asset.url": "${asset.url}/figure/%libname%.hab",
+  "avatar.asset.effect.url": "${asset.url}/effect/%libname%.hab",
+  "furni.asset.versions": {
+    "landscape": "08c473ea15051a87",
+    "wf_act_set_roller_spd": "5c911c981742321e",
+    "lmb_ventanal": "331907bff4e8d211",
+    "landscape_106_1": "d745e2a7aedddbb7",
+    "landscape_106_2": "e51b8c3ff689dd28",
+    "landscape_106_3": "ffa063ac78d501e3",
+    "landscape_106_4": "bcef86792c251215",
+    "landscape_106_5": "2e35d298f6acefd1",
+    "landscape_106_6": "4099cff2050f52a6",
+    "landscape_106_7": "e52ff71e91d11a08",
+    "landscape_107_1": "5ab1cbb6662ca5fa",
+    "landscape_107_2": "4f1e24a8fd422b5b",
+    "landscape_107_3": "746c0dbb1783e9b2",
+    "landscape_107_4": "07c0933557c1aeed",
+    "landscape_107_5": "d3ee017a47daa75d",
+    "landscape_107_6": "d92f57d0002dc805",
+    "landscape_107_7": "7f88608670fdd542",
+    "landscape_108_1": "f80b5fe1ab2809d4",
+    "landscape_108_2": "49ee94fb7d88b65b",
+    "landscape_108_3": "9f19348b658c171d",
+    "landscape_108_4": "1a08e30b29209bf2",
+    "landscape_108_5": "e92acb5a26808784",
+    "landscape_108_6": "bda4a0bb016a42ec",
+    "landscape_108_7": "c593c9ab00025bfe",
+    "landscape_109_1": "64ec574d5b0d0947",
+    "landscape_109_2": "ac5102f11a557c96",
+    "landscape_109_3": "d1f43372c56f801c",
+    "landscape_109_4": "bdfe2949c6b98572",
+    "landscape_109_5": "72863bd0dfb1a69f",
+    "landscape_109_6": "b773aee38b38b8bc",
+    "landscape_109_7": "639daca023adfb08",
+    "landscape_110_1": "4609a748b2645f27",
+    "landscape_110_2": "2655b11f36ff7047",
+    "landscape_110_3": "3a57eb43305af3ac",
+    "landscape_110_4": "330bc8b30230b302",
+    "landscape_110_5": "c2e1fec0438a6b8d",
+    "landscape_110_6": "a2874affb88e5817",
+    "landscape_110_7": "c9c8cfc6f96d7312",
+    "landscape_111_1": "c16e20212f9855c7",
+    "landscape_111_2": "31a2098540b4ace4",
+    "landscape_111_3": "172eb8992842099d",
+    "landscape_111_4": "102f5751284fa8a4",
+    "landscape_111_5": "2015afd51e071af1",
+    "landscape_111_6": "1027b8a8f8ae4010",
+    "landscape_111_7": "6d5ff8f5741b1dc3",
+    "landscape_112_1": "745ea68d949af9d5",
+    "landscape_112_2": "24642d7639b03203",
+    "landscape_112_3": "9b99e602bc0e5b1d",
+    "landscape_112_4": "5ef869438bdcbbc2",
+    "landscape_112_5": "8f5b955e1f008348",
+    "landscape_112_6": "86b7d5218c0c490a",
+    "landscape_112_7": "ed66f9a71cab712d",
+    "landscape_113_1": "8f0e692b387ab629",
+    "landscape_113_2": "2dc58efb7c6f923a",
+    "landscape_113_3": "888dfdb66b0ec2d1",
+    "landscape_113_4": "e98ec704024075cf",
+    "landscape_113_5": "854028b46c2e1179",
+    "landscape_113_6": "c0d18305aa3fd1f4",
+    "landscape_113_7": "de5088ea2b509ad8",
+    "lmb_roombg_caracas": "fbc7a72abec0975b",
+    "landscape_114_1": "07c0e627740f2670",
+    "landscape_114_2": "1268534f2f590144",
+    "landscape_114_3": "454ce22e15c89a87",
+    "landscape_114_4": "a8985726adea9066",
+    "landscape_114_5": "308b40e211d49ea5",
+    "landscape_114_6": "9e60e9fb6dc057df",
+    "landscape_114_7": "060e0b8fe448807e"
+  },
+  "furni.asset.url": "${asset.url}/furniture/%libname%.hab?hubbly-render=20261123-01",
+  "furni.asset.icon.url": "${hof.furni.url}/icons/%libname%%param%_icon.png",
+  "pet.asset.url": "${asset.url}/pet/%libname%.hab",
+  "generic.asset.url": "${asset.url}/generic/%libname%.hab",
+  "badge.asset.url": "${image.library.url}album1584/%badgename%.gif",
+  "soundboard.url": "${gamedata.url}/soundboard-sounds.jsonc?t=%timestamp%",
+  "furni.rotation.bounce.steps": 20,
+  "furni.rotation.bounce.height": 0.0625,
+  "enable.avatar.arrow": false,
+  "system.log.debug": false,
+  "system.log.warn": true,
+  "system.log.error": true,
+  "system.log.events": false,
+  "system.log.packets": false,
+  "system.fps.animation": 24,
+  "system.fps.max": 60,
+  "system.pong.manually": true,
+  "system.pong.interval.ms": 20000,
+  "room.color.skip.transition": true,
+  "room.landscapes.enabled": true,
+  "room.zoom.enabled": true,
+  "room.camera.follow_user": true,
+  "room.camera.move.speed": 12,
+  "habbicons.enabled": true,
+  "habbicons.asset.root": "/client/habbicons",
+  "habbicons.asset.hash": "default",
+  "timezone.settings": "Europe/Amsterdam",
+  "user.badges.group.slot.enabled": true,
+  "loading.logo.url": "",
+  "loading.background": "",
+  "loading.progress.color": "linear-gradient(90deg,#4f8cff,#2563eb)",
+  "badges.leaderboard.endpoint": "${api.url}/api/badges/leaderboard",
+  "avatar.mandatory.libraries": [
+    "bd:1",
+    "li:0"
+  ],
+  "avatar.mandatory.effect.libraries": [
+    "dance.1",
+    "dance.2",
+    "dance.3",
+    "dance.4"
+  ],
+  "avatar.default.figuredata": {
+    "palettes": [
+      {
+        "id": 1,
+        "colors": [
+          {
+            "id": 99999,
+            "index": 1001,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "DDDDDD"
+          },
+          {
+            "id": 99998,
+            "index": 1001,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "FAFAFA"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "colors": [
+          {
+            "id": 10001,
+            "index": 1001,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "EEEEEE"
+          },
+          {
+            "id": 10002,
+            "index": 1002,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "FA3831"
+          },
+          {
+            "id": 10003,
+            "index": 1003,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "FD92A0"
+          },
+          {
+            "id": 10004,
+            "index": 1004,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "2AC7D2"
+          },
+          {
+            "id": 10005,
+            "index": 1005,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "35332C"
+          },
+          {
+            "id": 10006,
+            "index": 1006,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "EFFF92"
+          },
+          {
+            "id": 10007,
+            "index": 1007,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "C6FF98"
+          },
+          {
+            "id": 10008,
+            "index": 1008,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "FF925A"
+          },
+          {
+            "id": 10009,
+            "index": 1009,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "9D597E"
+          },
+          {
+            "id": 10010,
+            "index": 1010,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "B6F3FF"
+          },
+          {
+            "id": 10011,
+            "index": 1011,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "6DFF33"
+          },
+          {
+            "id": 10012,
+            "index": 1012,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "3378C9"
+          },
+          {
+            "id": 10013,
+            "index": 1013,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "FFB631"
+          },
+          {
+            "id": 10014,
+            "index": 1014,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "DFA1E9"
+          },
+          {
+            "id": 10015,
+            "index": 1015,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "F9FB32"
+          },
+          {
+            "id": 10016,
+            "index": 1016,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "CAAF8F"
+          },
+          {
+            "id": 10017,
+            "index": 1017,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "C5C6C5"
+          },
+          {
+            "id": 10018,
+            "index": 1018,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "47623D"
+          },
+          {
+            "id": 10019,
+            "index": 1019,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "8A8361"
+          },
+          {
+            "id": 10020,
+            "index": 1020,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "FF8C33"
+          },
+          {
+            "id": 10021,
+            "index": 1021,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "54C627"
+          },
+          {
+            "id": 10022,
+            "index": 1022,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "1E6C99"
+          },
+          {
+            "id": 10023,
+            "index": 1023,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "984F88"
+          },
+          {
+            "id": 10024,
+            "index": 1024,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "77C8FF"
+          },
+          {
+            "id": 10025,
+            "index": 1025,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "FFC08E"
+          },
+          {
+            "id": 10026,
+            "index": 1026,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "3C4B87"
+          },
+          {
+            "id": 10027,
+            "index": 1027,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "7C2C47"
+          },
+          {
+            "id": 10028,
+            "index": 1028,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "D7FFE3"
+          },
+          {
+            "id": 10029,
+            "index": 1029,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "8F3F1C"
+          },
+          {
+            "id": 10030,
+            "index": 1030,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "FF6393"
+          },
+          {
+            "id": 10031,
+            "index": 1031,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "1F9B79"
+          },
+          {
+            "id": 10032,
+            "index": 1032,
+            "club": 0,
+            "selectable": false,
+            "hexCode": "FDFF33"
+          }
+        ]
+      }
+    ],
+    "setTypes": [
+      {
+        "type": "hd",
+        "paletteId": 1,
+        "mandatory_f_0": true,
+        "mandatory_f_1": true,
+        "mandatory_m_0": true,
+        "mandatory_m_1": true,
+        "sets": [
+          {
+            "id": 99999,
+            "gender": "U",
+            "club": 0,
+            "colorable": true,
+            "selectable": false,
+            "preselectable": false,
+            "sellable": false,
+            "parts": [
+              {
+                "id": 1,
+                "type": "bd",
+                "colorable": true,
+                "index": 0,
+                "colorindex": 1
+              },
+              {
+                "id": 1,
+                "type": "hd",
+                "colorable": true,
+                "index": 0,
+                "colorindex": 1
+              },
+              {
+                "id": 1,
+                "type": "lh",
+                "colorable": true,
+                "index": 0,
+                "colorindex": 1
+              },
+              {
+                "id": 1,
+                "type": "rh",
+                "colorable": true,
+                "index": 0,
+                "colorindex": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "bds",
+        "paletteId": 1,
+        "mandatory_f_0": false,
+        "mandatory_f_1": false,
+        "mandatory_m_0": false,
+        "mandatory_m_1": false,
+        "sets": [
+          {
+            "id": 10001,
+            "gender": "U",
+            "club": 0,
+            "colorable": true,
+            "selectable": false,
+            "preselectable": false,
+            "sellable": false,
+            "parts": [
+              {
+                "id": 10001,
+                "type": "bds",
+                "colorable": true,
+                "index": 0,
+                "colorindex": 1
+              },
+              {
+                "id": 10001,
+                "type": "lhs",
+                "colorable": true,
+                "index": 0,
+                "colorindex": 1
+              },
+              {
+                "id": 10001,
+                "type": "rhs",
+                "colorable": true,
+                "index": 0,
+                "colorindex": 1
+              }
+            ],
+            "hiddenLayers": [
+              {
+                "partType": "bd"
+              },
+              {
+                "partType": "rh"
+              },
+              {
+                "partType": "lh"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "ss",
+        "paletteId": 3,
+        "mandatory_f_0": false,
+        "mandatory_f_1": false,
+        "mandatory_m_0": false,
+        "mandatory_m_1": false,
+        "sets": [
+          {
+            "id": 10010,
+            "gender": "F",
+            "club": 0,
+            "colorable": true,
+            "selectable": false,
+            "preselectable": false,
+            "sellable": false,
+            "parts": [
+              {
+                "id": 10001,
+                "type": "ss",
+                "colorable": true,
+                "index": 0,
+                "colorindex": 1
+              }
+            ],
+            "hiddenLayers": [
+              {
+                "partType": "ch"
+              },
+              {
+                "partType": "lg"
+              },
+              {
+                "partType": "ca"
+              },
+              {
+                "partType": "wa"
+              },
+              {
+                "partType": "sh"
+              },
+              {
+                "partType": "ls"
+              },
+              {
+                "partType": "rs"
+              },
+              {
+                "partType": "lc"
+              },
+              {
+                "partType": "rc"
+              },
+              {
+                "partType": "cc"
+              },
+              {
+                "partType": "cp"
+              }
+            ]
+          },
+          {
+            "id": 10011,
+            "gender": "M",
+            "club": 0,
+            "colorable": true,
+            "selectable": false,
+            "preselectable": false,
+            "sellable": false,
+            "parts": [
+              {
+                "id": 10002,
+                "type": "ss",
+                "colorable": true,
+                "index": 0,
+                "colorindex": 1
+              }
+            ],
+            "hiddenLayers": [
+              {
+                "partType": "ch"
+              },
+              {
+                "partType": "lg"
+              },
+              {
+                "partType": "ca"
+              },
+              {
+                "partType": "wa"
+              },
+              {
+                "partType": "sh"
+              },
+              {
+                "partType": "ls"
+              },
+              {
+                "partType": "rs"
+              },
+              {
+                "partType": "lc"
+              },
+              {
+                "partType": "rc"
+              },
+              {
+                "partType": "cc"
+              },
+              {
+                "partType": "cp"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "avatar.default.actions": {
+    "actions": [
+      {
+        "id": "Default",
+        "state": "std",
+        "precedence": 1000,
+        "main": true,
+        "isDefault": true,
+        "geometryType": "vertical",
+        "activePartSet": "figure",
+        "assetPartDefinition": "std"
+      }
+    ]
+  },
+  "preload.assets.urls": [
+    "${images.url}/loading_icon.png",
+    "${images.url}/clear_icon.png",
+    "${images.url}/big_arrow.png"
+  ],
+  "asset.bundle.format": "hab",
+  "room.planes.direct": true,
+  "pet.types": [
+    "dog",
+    "cat",
+    "croco",
+    "terrier",
+    "bear",
+    "pig",
+    "lion",
+    "rhino",
+    "spider",
+    "turtle",
+    "chicken",
+    "frog",
+    "dragon",
+    "monster",
+    "monkey",
+    "horse",
+    "monsterplant",
+    "bunnyeaster",
+    "bunnyevil",
+    "bunnydepressed",
+    "bunnylove",
+    "pigeongood",
+    "pigeonevil",
+    "demonmonkey",
+    "bearbaby",
+    "terrierbaby",
+    "gnome",
+    "gnome",
+    "kittenbaby",
+    "puppybaby",
+    "pigletbaby",
+    "haloompa",
+    "fools",
+    "pterosaur",
+    "velociraptor",
+    "cow",
+    "dragondog",
+    "curseddragon"
+  ],
+  "camera.privateRoomPhotos": true
+}
