@@ -539660,7 +539660,7 @@
       {
         "id": 800102,
         "classname": "hablix_roulette",
-        "revision": 2,
+        "revision": 3,
         "category": "table",
         "defaultdir": 2,
         "xdim": 3,
@@ -539689,11 +539689,11 @@
       {
         "id": 800103,
         "classname": "hablix_blackjack",
-        "revision": 1,
+        "revision": 3,
         "category": "table",
         "defaultdir": 2,
-        "xdim": 2,
-        "ydim": 2,
+        "xdim": 1,
+        "ydim": 1,
         "partcolors": {
           "color": []
         },
@@ -539718,7 +539718,7 @@
       {
         "id": 800104,
         "classname": "hablix_blackjack_chair",
-        "revision": 1,
+        "revision": 3,
         "category": "chair",
         "defaultdir": 2,
         "xdim": 1,
@@ -539747,11 +539747,11 @@
       {
         "id": 800105,
         "classname": "hablix_poker",
-        "revision": 1,
+        "revision": 3,
         "category": "table",
         "defaultdir": 0,
-        "xdim": 2,
-        "ydim": 2,
+        "xdim": 1,
+        "ydim": 1,
         "partcolors": {
           "color": []
         },
@@ -539776,7 +539776,7 @@
       {
         "id": 800106,
         "classname": "hablix_poker_chair",
-        "revision": 1,
+        "revision": 3,
         "category": "chair",
         "defaultdir": 2,
         "xdim": 1,
@@ -539805,11 +539805,11 @@
       {
         "id": 800108,
         "classname": "hablix_uno",
-        "revision": 1,
+        "revision": 3,
         "category": "table",
         "defaultdir": 0,
-        "xdim": 2,
-        "ydim": 2,
+        "xdim": 1,
+        "ydim": 1,
         "partcolors": {
           "color": []
         },
@@ -539834,7 +539834,7 @@
       {
         "id": 800109,
         "classname": "hablix_uno_chair",
-        "revision": 1,
+        "revision": 3,
         "category": "chair",
         "defaultdir": 2,
         "xdim": 1,
@@ -539863,7 +539863,7 @@
       {
         "id": 800110,
         "classname": "hablix_pool",
-        "revision": 1,
+        "revision": 3,
         "category": "table",
         "defaultdir": 2,
         "xdim": 2,
