@@ -590120,8 +590120,8 @@
         "defaultdir": 0,
         "xdim": 1,
         "ydim": 1,
-        "name": "lm_drgncit",
-        "description": "lm_drgncit",
+        "name": "Dragon Ailés Fontaine Démon (UR)",
+        "description": "",
         "offerid": 1425628543,
         "buyout": true,
         "rentofferid": -1,
@@ -590135,7 +590135,12 @@
         "canlayon": false,
         "furniline": "",
         "environment": "",
-        "rare": false
+        "rare": false,
+        "partcolors": {
+          "color": [
+            ""
+          ]
+        }
       },
       {
         "id": 1425628544,
@@ -1390044,6 +1390049,30 @@
         "description": "Réalisé par Meykun.",
         "adurl": "",
         "offerid": 1425664046,
+        "buyout": true,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": true,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 0,
+        "enableCursor": false,
+        "furniline": "",
+        "environment": "",
+        "rare": false
+      },
+      {
+        "id": 1425660726,
+        "classname": "dragon_haki",
+        "revision": 500002,
+        "category": "",
+        "defaultdir": 0,
+        "xdim": 1,
+        "ydim": 1,
+        "name": "Dragon Haki",
+        "description": "Ce mobilier n'a pas de description.",
+        "adurl": "",
+        "offerid": 1425664047,
         "buyout": true,
         "rentofferid": -1,
         "rentbuyout": false,
