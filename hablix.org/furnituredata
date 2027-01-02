@@ -539888,6 +539888,35 @@
         "furniline": "",
         "environment": "",
         "rare": false
+      },
+      {
+        "id": 800111,
+        "classname": "hablix_cinema",
+        "revision": 1,
+        "category": "other",
+        "defaultdir": 2,
+        "xdim": 6,
+        "ydim": 1,
+        "partcolors": {
+          "color": []
+        },
+        "name": "Cinema Screen",
+        "description": "Grab a seat, the show is about to start.",
+        "adurl": "",
+        "offerid": 800111,
+        "buyout": false,
+        "rentofferid": -1,
+        "rentbuyout": false,
+        "bc": false,
+        "excludeddynamic": false,
+        "customparams": "",
+        "specialtype": 1,
+        "canstandon": false,
+        "cansiton": false,
+        "canlayon": false,
+        "furniline": "",
+        "environment": "",
+        "rare": false
       }
     ]
   },
